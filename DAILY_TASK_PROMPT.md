@@ -1,6 +1,6 @@
 # 每日任务接入阅读器
 
-把以下要求合并到“每日语言课程”任务中，并在 GitHub 连接完成后替换仓库占位符。
+仓库已配置：`ya3495423471-git/daily-english-reader`。每日任务应遵循本文件，并将合格文章写入 `data/feed.json`。
 
 ## 每日内容
 
@@ -13,7 +13,7 @@
 
 ## 写入 GitHub 内容源
 
-将当天文章以**纯 JSON**格式写入仓库 `OWNER/REPOSITORY` 的 `data/feed.json`，不要把 Markdown 围栏放进文件。保留旧文章作为日期归档，按 `id` 去重，并更新 `updatedAt`。不要提交访问令牌或其他密钥。
+将当天文章以**纯 JSON**格式写入本仓库 `data/feed.json`，不要把 Markdown 围栏放进文件。保留旧文章作为日期归档，按 `id` 去重，并更新 `updatedAt`。不要提交访问令牌或其他密钥。
 
 Feed 外层格式为：
 
@@ -39,5 +39,4 @@ Feed 外层格式为：
 - `expressions`：`[{"phrase":"...","meaning":"..."}]`
 - `questions`：`[{"question":"...","answer":"...","explanation":"..."}]`
 
-阅读器不显示文章原文链接。提交成功后，明确报告入选篇数、每篇许可和 GitHub 文件更新结果。如果 GitHub 未连接、无权写入或提交失败，说明失败，不要声称已同步。
-
+阅读器不显示文章原文链接，feed 中不要加入文章 URL 或链接字段。提交成功后，明确报告入选篇数、每篇许可和 GitHub 文件更新结果。如果 GitHub 未连接、无权写入或提交失败，说明失败，不要声称已同步。
