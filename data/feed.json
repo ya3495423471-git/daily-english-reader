@@ -1,6 +1,671 @@
 {
   "schemaVersion": 1,
-  "updatedAt": null,
-  "articles": []
+  "updatedAt": "2026-12-19T14:58:06Z",
+  "articles": [
+    {
+      "id": "2026-12-19-webb-first-stars",
+      "date": "2026-12-19",
+      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "titleZh": "证据不断累积：韦布望远镜揭示宇宙最早期恒星",
+      "author": "NASA Webb Mission Team",
+      "publisher": "NASA Science",
+      "publishedAt": "2026-12-18",
+      "level": "advanced",
+      "category": "Astronomy",
+      "summaryZh": "韦布望远镜观测到早期星系 Hebe 的光谱证据，显示其中可能存在主要由氢和氦组成的第三星族恒星，帮助研究者理解宇宙最初恒星如何形成并改变周围环境。",
+      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
+      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
+      "body": [
+        "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is based on theory and simulations.",
+        "“When they exploded as supernovae, the first stars scattered heavier chemical elements that went on to be incorporated into later generations of stars,” said Hannah Übler, a lead author of one of the papers detailing the new findings and researcher at the Max Planck Institute for Extraterrestrial Physics in Garching, Germany.",
+        "It’s unlikely that the first stars and galaxies enriched all the pristine gas at the dawn of the universe, however — like polite partygoers, these cosmic titans are thought to have left some tasty “snacks” behind for the next guests.",
+        "Now, Webb has provided compelling evidence of an “after party” with its observations of Hebe, a primordial galaxy that existed when the cosmos was 440 million years old, named for the Greek goddess of youth. New research has shown that Hebe is likely brimming with these Population III stars. They are incredibly bright, massive, and made primarily of hydrogen and helium, with no heavier elements. And, like those first stars, Hebe’s stars also went on to enrich the space around them.",
+        "The researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Übler, the second in the Monthly Notices of the Royal Astronomical Society by Roberto Maiolino, a professor at the University of Cambridge in England, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy.",
+        "“Webb’s observations of Hebe offer the first direct evidence that Population III stars should be massive,” said Stefania Salvadori, a coauthor and associate professor at the University of Florence.",
+        "In fact, their analyses suggest that Hebe’s stars may exceed 100 times the mass of our Sun on average. These massive stars emit incredibly strong ultraviolet light, which would cause a lethal sunburn almost instantly if the Sun were swapped with one of Hebe’s stars.",
+        "The researchers also identified two star clusters in Hebe. Evidence suggests that both are made up of at least 50% of Population III stars. This led them to realize that observations of Hebe support another long-held theory: That the first stars also formed in clusters. “Most models predicted this, but we didn’t have direct evidence until now,” Maiolino said.",
+        "The new papers build on Maiolino and Übler’s discovery of Hebe in 2024 research with Webb. With more details from Webb’s latest observations, the researchers now think that Hebe may orbit the more massive galaxy, GN-z11, much like how some local galaxies of similar mass, called ultra-faint dwarf galaxies, orbit our Milky Way galaxy.",
+        "What set off Hebe’s star formation? The gravitational pull of massive galaxies like GN-z11 is thought to attract nearby gas — like Hebe’s — causing it to compress and produce new stars.",
+        "Hebe existed when the universe was still cloaked in a dense fog during the Era of Reionization, when the gas between stars and galaxies was mostly neutral, making it opaque when viewed in most types of light. Light that could pass through these conditions freely can now be observed from space as infrared light, Webb's specialty. “Webb has revolutionized our studies of the early universe,” Maiolino said. “Hebe was completely undetectable before Webb.”",
+        "Eliminating other explanations",
+        "The team explored several other causes for the bright emission they found in Hebe, but found all to be unsatisfactory. First to be crossed off the list: very hot and very luminous Wolf-Rayet stars. These contenders would produce a different signature for helium, as well as other features, that are not seen in Webb’s data.",
+        "What if Hebe has a very small black hole that is busy “snacking” on surrounding material, making it bright? This also doesn’t match, since the helium and hydrogen detections are too bright.",
+        "And if Hebe was lit up by the active supermassive black hole at the center of neighboring galaxy GN-z11? This doesn’t match either. GN-z11 is too far away from Hebe to produce the observed helium emission.",
+        "Models of Population III stars fit Webb’s data the best, making these stars the most likely explanation.",
+        "Unraveling Hebe’s stellar history",
+        "All stars are made up of hydrogen and helium, and relatively few metals. The amount of metals available when stars form is important, since metals influence how bright stars are, what color they are, and how long they live.",
+        "Population III stars contain the least amount of metals, lower than 0.0001%, and are thought to be the most massive, which means they may live for only a few million years. Many or all Population III stars are thought to have exploded long ago as supernovae, enriching the space around them with more complex elements fused in their cores, like oxygen or carbon, and allowing somewhat less massive stars, like Population II stars, to form.",
+        "Metals provide actively forming stars an efficient way to cool down their gas — and for gas clouds to fragment, which leads to the formation of lower-mass stars. The fact that no metals were detected in Hebe’s star clusters is another reason why the researchers concluded that its stars are likely the heaviest of the heavyweights.",
+        "“We care so much about the mass of these stars because we want to know what effects the stars ultimately had on everything around them,” said Rusta. “The more massive they are initially, the more they can increase chemical enrichment in subsequent generations of stars.”",
+        "The team’s research used data from the JWST Advanced Deep Extragalactic Survey (JADES) and Webb’s Galaxy Assembly with NIRSpec IFS (GA-NIFS) survey."
+      ],
+      "vocabulary": [
+        {
+          "term": "pristine",
+          "meaning": "原始的；未被污染的",
+          "context": "pristine stars without elements heavier than hydrogen and helium"
+        },
+        {
+          "term": "enrich",
+          "meaning": "使丰富；增加某种成分",
+          "context": "the first stars scattered heavier chemical elements"
+        },
+        {
+          "term": "emission",
+          "meaning": "发射；辐射",
+          "context": "the bright emission they found in Hebe"
+        },
+        {
+          "term": "fragment",
+          "meaning": "分裂成小块；碎裂",
+          "context": "for gas clouds to fragment"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is based on theory and simulations.",
+          "structure": "主句 + because 引导的原因状语从句；从句中 what 引导主语从句。",
+          "translation": "研究人员一直在等待有关宇宙最古老恒星的直接证据，因为迄今关于这些“第三星族恒星”的知识都基于理论和模拟。"
+        },
+        {
+          "text": "The gravitational pull of massive galaxies like GN-z11 is thought to attract nearby gas — like Hebe’s — causing it to compress and produce new stars.",
+          "structure": "主语 + be thought to do 被动结构；causing 为结果状语。",
+          "translation": "人们认为，GN-z11 这样的大型星系的引力会吸引附近的气体（例如 Hebe 的气体），使其压缩并形成新恒星。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "build on earlier research",
+          "meaning": "在先前研究的基础上继续推进"
+        },
+        {
+          "phrase": "crossed off the list",
+          "meaning": "从候选清单中排除"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What evidence makes Population III stars a likely explanation for Hebe’s light?",
+          "answer": "The spectrum shows strong hydrogen and helium signals, no detected metal lines, and patterns that fit Population III star models better than the alternatives.",
+          "explanation": "这些特征与由氢、氦构成的原始恒星模型相符。"
+        },
+        {
+          "question": "How can metals affect the formation of later stars?",
+          "answer": "Metals help gas cool and fragment, which can lead to the formation of lower-mass stars.",
+          "explanation": "文章解释了早期恒星如何通过重元素改变后续恒星形成的条件。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-dragonfly-titan-instrument",
+      "date": "2026-12-19",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "titleZh": "NASA 蜻蜓号探测器将逐项分析土卫六元素",
+      "author": "NASA Science Editorial Team",
+      "publisher": "NASA Science",
+      "publishedAt": "2026-12-18",
+      "level": "advanced",
+      "category": "Space Technology",
+      "summaryZh": "NASA 的蜻蜓号正在整合 DraGNS 伽马射线与中子光谱仪。它将在土卫六着陆后分析地表元素、冰层与有机物，为理解这颗卫星的地质过程和生命前化学提供线索。",
+      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
+      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
+      "body": [
+        "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November.",
+        "Dragonfly is scheduled to launch in July 2028 and reach Titan in late 2034.",
+        "From a mounting point on one of Dragonfly’s landing skids and exposed to Titan’s frigid atmosphere, the DraGNS gamma-ray spectrometer uses gamma rays to characterize the ground beneath the rotorcraft each time it lands on Titan’s surface. The DraGNS neutron spectrometer is mounted in Dragonfly’s comparatively cozy interior, where it will measure neutrons reflected from Titan’s surface. Both neutrons and gamma rays allow scientists to assess the surface’s elemental composition and evaluate the best sites for more detailed chemical analyses.",
+        "“The DraGNS instrument gives us a way to study the composition and layering of Titan’s surface materials,” said Jack Wilson, the DraGNS instrument scientist at APL. “We know Titan has complex organic molecules on its surface, but DraGNS can measure the depth of an underlying near-surface water-ice layer, for example. And DraGNS will tell us whether each site is different from what we’ve seen before.”",
+        "Titan’s chemical and geological processes present a picture that is in many ways like a photo negative of those on Earth. Methane and ethane, which exist as lighter-than-air gases on our planet, exist in liquid form on Titan and behave much like water does here – falling as rain, running in rivers, pooling in lakes and seas, and evaporating to form clouds. Over untold millennia these forces have carved Titan’s cryogenic landscape of water ice and organic sediments into its present geological configuration.",
+        "Scientists suspect Titan’s processes may have even formed prebiotic chemistry, the precursors for life, and DraGNS could provide the first clues to the available elemental building blocks.",
+        "A collaboration between APL and Lawrence Livermore National Laboratory (LLNL), DraGNS builds on a long line of similar APL-developed sensors, including instruments launched on NASA’s MESSENGER mission to Mercury in 2004, NASA’s Psyche mission to explore a metal-rich asteroid in 2023, and the MEGANE instrument aboard JAXA’s (Japan Aerospace Exploration Agency’s) Martian Moons Exploration (MMX) mission that launched in October.",
+        "“Even in such a distinguished collection of similar instruments, DraGNS stands out,” said APL’s David Lawrence, science lead on DraGNS, noting that its gamma-ray sensor is equipped with custom electronics capable of operating in Titan’s ultra-cold climate, which hovers around minus 290 degrees Fahrenheit (minus 179 degrees Celsius).",
+        "Those chilly temperatures are also key to DraGNS’ unique cooling system.",
+        "“Most gamma-ray instruments have required a cryocooler to operate, but Titan is cold enough that DraGNS can be chilled simply by convection,” said Morgan Burks, a nuclear physicist at Lawrence Livermore National Laboratory, and leader of DraGNS’s gamma-ray sensor development. “The DraGNS instrument builds upon the use of high-purity germanium detectors, which achieve great resolution at the extremely cold temperatures Dragonfly will encounter on Titan. Relying on passive cooling allowed us to eliminate the need for an electromechanical cryocooler and reduce the size, weight, and power of the instrument.”",
+        "In addition, DraGNS will be carrying its own source of neutrons to make its measurements. “Titan’s thick atmosphere prevents cosmic rays from reaching the surface, so we have to bring our own neutrons to produce gamma rays and reflected neutrons,” Lawrence said.",
+        "To make that possible, DraGNS has an additional component called the Field Illumination with Radioactive Elements, or FIRE. It’s a shielded piece of americium-beryllium, which produces a steady stream of neutrons as it radioactively decays. The team plans to install the FIRE subsystem on Dragonfly in spring 2027.",
+        "Dragonfly is being designed and built under the direction of the Johns Hopkins Applied Physics Laboratory in Laurel, Maryland, which manages the mission for NASA. Elizabeth Turtle of APL is the principal investigator. Dragonfly is the fourth mission in NASA’s New Frontiers Program, managed by NASA’s Marshall Space Flight Center in Huntsville, Alabama, for the agency’s Science Mission Directorate in Washington."
+      ],
+      "vocabulary": [
+        {
+          "term": "spectrometer",
+          "meaning": "光谱仪",
+          "context": "The DraGNS neutron spectrometer is mounted in Dragonfly’s interior"
+        },
+        {
+          "term": "characterize",
+          "meaning": "测定……的特征；描述",
+          "context": "uses gamma rays to characterize the ground"
+        },
+        {
+          "term": "prebiotic",
+          "meaning": "生命出现之前的；生命前的",
+          "context": "prebiotic chemistry, the precursors for life"
+        },
+        {
+          "term": "convection",
+          "meaning": "对流",
+          "context": "DraGNS can be chilled simply by convection"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Both neutrons and gamma rays allow scientists to assess the surface’s elemental composition and evaluate the best sites for more detailed chemical analyses.",
+          "structure": "allow + 宾语 + to do；两个并列不定式作宾语补足语。",
+          "translation": "中子和伽马射线都能帮助科学家评估地表元素组成，并选出适合进一步化学分析的地点。"
+        },
+        {
+          "text": "Methane and ethane, which exist as lighter-than-air gases on our planet, exist in liquid form on Titan and behave much like water does here.",
+          "structure": "which 引导非限制性定语从句；主句中 exist 和 behave 并列。",
+          "translation": "甲烷和乙烷在地球上是比空气轻的气体，在土卫六上却以液体形式存在，其表现很像地球上的水。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "build on a long line of",
+          "meaning": "在一系列既有成果的基础上发展"
+        },
+        {
+          "phrase": "stand out",
+          "meaning": "显得突出；脱颖而出"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What will DraGNS measure on Titan?",
+          "answer": "It will use gamma rays and neutrons to assess surface elements and layering, including the depth of near-surface water ice.",
+          "explanation": "文章介绍了仪器的两个光谱组件及其测量目标。"
+        },
+        {
+          "question": "Why can DraGNS use passive cooling?",
+          "answer": "Titan is so cold that convection can cool its high-purity germanium detectors without an electromechanical cryocooler.",
+          "explanation": "土卫六接近零下 179 摄氏度，低温帮助设备简化冷却系统。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-hubble-supernova",
+      "date": "2026-12-19",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "titleZh": "哈勃望远镜捕捉到一颗爆炸恒星",
+      "author": "NASA Hubble Mission Team",
+      "publisher": "NASA Science",
+      "publishedAt": "2026-12-16",
+      "level": "standard",
+      "category": "Astronomy",
+      "summaryZh": "哈勃望远镜重新观测了超新星 2023ONO 所在的螺旋星系。通过比较爆发前后图像，研究人员希望更准确地测量超新星亮度，并改进对宇宙膨胀速度的估算。",
+      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
+      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
+      "body": [
+        "This new image from NASA’s Hubble Space Telescope builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+        "The observation is part of General Observer Program 17410, which takes advantage of the multiwavelength coverage of Hubble’s instruments to look at exploding stars in different types of light. Called Type Ia supernovae, these exploding stars serve as reliable distance markers (or “standard candles”) that astronomers use to measure the Hubble Constant.",
+        "Because scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far away it is.",
+        "In this program, Hubble is observing 100 supernovae in ultraviolet, visible, and infrared light to help astronomers separate the effects of the galaxy’s dust from the true color, and in turn, true brightness, of the supernova. The goal is to make these stellar explosions more reliable tools for measuring the expansion of the universe.",
+        "This image shows an edge-on view of spiral galaxy ESO 480-G11 with Type Ia supernova 2023ONO—the small blue dot below the galaxy’s bright center. Hubble revisited the galaxy after the supernova faded, providing a reference image that lets astronomers subtract the galaxy’s light from the supernova and measure its true color."
+      ],
+      "vocabulary": [
+        {
+          "term": "expansion rate",
+          "meaning": "膨胀速率",
+          "context": "measuring the expansion rate of the universe"
+        },
+        {
+          "term": "supernova",
+          "meaning": "超新星",
+          "context": "Type Ia supernovae serve as reliable distance markers"
+        },
+        {
+          "term": "apparent brightness",
+          "meaning": "视亮度；观测到的亮度",
+          "context": "compare actual brightness to apparent brightness"
+        },
+        {
+          "term": "reference image",
+          "meaning": "参照图像",
+          "context": "providing a reference image after the supernova faded"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Because scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far away it is.",
+          "structure": "Because 引导原因状语从句；主句含 compare A to B 和 to measure 目的状语。",
+          "translation": "由于科学家知道这类超新星的实际亮度，他们可以将其与图像中的视亮度比较，从而测量它有多远。"
+        },
+        {
+          "text": "Hubble revisited the galaxy after the supernova faded, providing a reference image that lets astronomers subtract the galaxy’s light from the supernova and measure its true color.",
+          "structure": "after 引导时间状语从句；providing 为结果状语；that 引导定语从句。",
+          "translation": "超新星变暗后，哈勃再次观测了这个星系，提供了参照图像，使天文学家能够扣除星系本身的光并测量超新星的真实颜色。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "build on a legacy",
+          "meaning": "在长期积累的成果基础上继续发展"
+        },
+        {
+          "phrase": "serve as a standard candle",
+          "meaning": "充当标准烛光（用已知亮度测距的天体）"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why are Type Ia supernovae useful to astronomers?",
+          "answer": "Their known actual brightness lets astronomers compare it with apparent brightness to estimate distance.",
+          "explanation": "亮度差异可以帮助确定天体距离。"
+        },
+        {
+          "question": "Why did Hubble revisit the galaxy after the supernova faded?",
+          "answer": "The later image provides a reference for separating the galaxy’s light from the supernova’s light.",
+          "explanation": "扣除星系背景光有助于测量超新星的真实颜色和亮度。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-hubble-galactic-bulge",
+      "date": "2026-12-19",
+      "title": "NASA’s Hubble Views Ocean of Stars in Groundwork for Roman",
+      "titleZh": "哈勃拍摄银河中心星海，为罗曼望远镜观测做准备",
+      "author": "NASA Hubble Mission Team",
+      "publisher": "NASA Science",
+      "publishedAt": "2026-11-25",
+      "level": "advanced",
+      "category": "Astronomy",
+      "summaryZh": "哈勃对银河系中央隆起区域进行高分辨率观测，为即将开展的罗曼望远镜巡天建立参照。两台望远镜的数据可帮助研究者识别恒星、寻找系外行星，并理解银河系的演化。",
+      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
+      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
+      "body": [
+        "An expanse of stars gleams in a rainbow of colors in these NASA Hubble Space Telescope images of the Milky Way. The images focus on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations as they seek to characterize the stars and search for exoplanets in this busy region of our galaxy.",
+        "Astronomers study the Milky Way’s galactic bulge because it holds nearly a quarter of the galaxy’s stellar mass, and its proximity allows them to examine the region in greater detail. Although we can see the glow from these crowded spheres of stars in other galaxies, they are too jam-packed and far away to resolve individual stars. By studying the Milky Way’s galactic bulge, researchers hope to find new planets and better understand how galaxies form, evolve, and interact over billions of years.",
+        "Hubble views the universe primarily in ultraviolet, visible, and near-infrared light, while Roman collects data in near-infrared light and some visible light. Because researchers wish to compare Hubble’s observations to future Roman observations, Hubble looked at the region in wavelengths that overlap with Roman’s areas of sensitivity, the red end of the visible spectrum and near-infrared wavelengths.",
+        "Hubble’s high resolution allows its instruments to collect data on the brightness, ages, composition, and motion of stars over time. With this knowledge, astronomers can search for potential exoplanets, determine the location of black holes or dark matter, and better understand our galaxy’s environment and evolution.",
+        "A key component of Roman’s future observations is the search for exoplanets by capturing microlensing events, a type of gravitational lensing that occurs when light from a more distant object is magnified and distorted by the mass of a closer object along the line of sight. The way light from the distant star is distorted and magnified can reveal clues to the nature of the foreground star and any planets it may have.",
+        "Hubble's observations will help characterize stars in the region before they undergo a lensing event. Months or years in the future, when Roman captures a microlensing event, researchers can compare Hubble data to Roman data of the event, making it easier to interpret. These microlensing events are on a much smaller scale, that of stars and planets, than larger gravitational lenses that occur around galaxies and galaxy clusters.",
+        "Over Hubble’s lifetime, it has observed our galaxy’s central bulge many times. These legacy surveys include the WFC3 Galactic Bulge Treasury Program that used Hubble’s Wide Field Camera 3 to study the brightness, precise positions, and motions of stars in this congested part of our galaxy. It also includes the Sagittarius Window Eclipsing Extrasolar Planet Search (SWEEPS) that used Hubble’s Advanced Camera for Surveys to look at 180,000 stars in the bulge of our galaxy. These new observations come from an observing program designed to aid Roman in its search for exoplanets, black holes, neutron stars, and more. The data also adds to Hubble’s continuing legacy of high-precision observations of stars in the galactic bulge."
+      ],
+      "vocabulary": [
+        {
+          "term": "galactic bulge",
+          "meaning": "银河系中央隆起",
+          "context": "a densely packed, spherical region of stars"
+        },
+        {
+          "term": "resolve",
+          "meaning": "分辨；解析",
+          "context": "too far away to resolve individual stars"
+        },
+        {
+          "term": "microlensing",
+          "meaning": "微引力透镜效应",
+          "context": "search for exoplanets by capturing microlensing events"
+        },
+        {
+          "term": "foreground",
+          "meaning": "前景的；位于较近处的",
+          "context": "the nature of the foreground star"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Although we can see the glow from these crowded spheres of stars in other galaxies, they are too jam-packed and far away to resolve individual stars.",
+          "structure": "Although 让步状语从句；too...to... 表示“太……以至于不能……”。",
+          "translation": "虽然我们能看到其他星系中这些密集恒星群发出的光，但它们过于拥挤且距离太远，无法分辨单颗恒星。"
+        },
+        {
+          "text": "The way light from the distant star is distorted and magnified can reveal clues to the nature of the foreground star and any planets it may have.",
+          "structure": "The way 作主语；is distorted and magnified 为并列被动；can reveal 谓语。",
+          "translation": "远处恒星的光被扭曲和放大的方式，可以揭示前景恒星及其可能拥有的行星的特征。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "in greater detail",
+          "meaning": "更详细地"
+        },
+        {
+          "phrase": "lay the groundwork for",
+          "meaning": "为……打基础"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why are Hubble’s observations useful for Roman’s future survey?",
+          "answer": "They provide high-resolution measurements of stars in the same region, helping researchers interpret Roman’s later observations.",
+          "explanation": "先建立恒星特征参照，后续更容易解释罗曼望远镜发现的变化。"
+        },
+        {
+          "question": "How can a microlensing event help reveal an exoplanet?",
+          "answer": "A foreground object magnifies and distorts light from a more distant star, and the pattern can reveal clues about the foreground star and its planets.",
+          "explanation": "文章解释了微引力透镜如何让行星线索体现在光线变化中。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-nasa-citizen-science-authors",
+      "date": "2026-12-19",
+      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+      "titleZh": "超过一千名 NASA 志愿者参与署名科学论文",
+      "author": "NASA Science Editorial Team",
+      "publisher": "NASA Science",
+      "publishedAt": "2026-12-10",
+      "level": "standard",
+      "category": "Citizen Science",
+      "summaryZh": "NASA 统计显示，超过一千名公民科学项目志愿者与研究团队共同发表了同行评审论文。文章介绍了参与 NASA 公民科学、与研究人员合作并逐步参与论文写作的方法。",
+      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
+      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
+      "body": [
+        "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like:",
+        "Spotting comets, gamma-ray bursts, and brown dwarfs in data collected by space telescopes.",
+        "Observing auroras, sprites, and noctilucent clouds from here on Earth.",
+        "Using their backyard telescopes to gather data on exoplanets or their cell phones to report mosquito breeding habitat.",
+        "Using their ham radios to study Earth’s ionosphere.",
+        "And all of them saw their passion and dedication translated into lasting contributions to the scientific literature that will inform generations of researchers to come.",
+        "Explore these frequently asked questions and discover how you, too, can be a part of scientific discovery and become a co-author.",
+        "Why do peer-reviewed research papers matter?",
+        "When scientists make a discovery, they write up the details of their research and its results in a manuscript and submit it to a scientific journal. The journal’s editors subject the manuscript to the ‘peer-review’ process, in which they invite other scientists to verify and validate the methods used and the novelty and importance of the results. Peer-reviewed research papers are the primary way scientists document what they discover or learn and share it with each other and the world.",
+        "Once a paper passes the peer-review process, it is published where other scientists can read it, criticize it, and build on it.",
+        "Contributing to published scientific literature is an important and celebrated part of a scientific career – for PhD scientists and citizen scientists alike. A list of published papers is the core of any scientist’s resume, and any budding scientist’s first publication is widely considered a milestone worth celebrating. Three cheers for each and every one of the over 1000 published citizen science project volunteers!",
+        "How can I get involved in writing a scientific paper through NASA citizen science?",
+        "Don't email NASA directly to ask for help writing a paper. We're already flooded with requests. There's a better way.",
+        "First, find a project that interests you. In the words of citizen scientist Michael Primm, “pick one or more projects that appeal to you, and try them out for size. If you don’t like them, try other ones.” Once you have a project you like, do the task frequently enough to get comfortable and confident. Read all the project material you can, including any frequently asked questions and blog posts the team may have written.",
+        "Many of the extraordinary breakthroughs in these projects come from participants noticing patterns in the data that are unusual – you can’t do this unless you’ve developed a good sense of what’s “normal.”",
+        "“Find a project where you can communicate directly with the scientists involved,” said Marc Kuchner, citizen science officer, NASA Headquarters in Washington. “That way, you can get the coaching and mentorship you need to learn the paper-writing process.” A good place to start is with the projects listed on NASA’s publications by citizen scientists page, since these projects have track records of involving volunteers in papers.",
+        "“After you’ve followed the instructions and participated in a project, it’s all about asking questions!” said Kuchner. “Ask other participants first, and read the project’s FAQ and Research pages. Dig into scientific journal articles, if you can. Before long, you’ll find yourself with a novel and meaningful question nobody knows the answer to. Then you’ll have an excellent reason to start a conversation with the science team.”",
+        "Second, look for ways to interact with project scientists and teams and stay informed and involved. Many NASA citizen science project teams have regular calls or meetings with participants. They also sometimes give participants the option to sign up for an email list, through which they share additional opportunities to interact with the scientists leading the projects.",
+        "“Don’t be afraid to ask for help, either from your fellow citizen scientists or even the pros of the project you're working on,” said citizen scientist Les Hamlet, co-author of three papers and counting.",
+        "NASA partner SciStarter also hosts a series of Do NASA Science Live virtual events, which offer another way to meet scientists. These events, held roughly once a month, feature experts from NASA citizen science projects who are eager to interact with volunteers. NASA-hosted citizen-science projects also have virtual bulletin boards that can facilitate discussions with the science team. You can reach out to a science team by finding its team page; remember that teams are busy, so do your homework first by reading the project materials.",
+        "NASA volunteer Michiharu Hyogo offered some tips to help others get started on the journey toward becoming a published author. There are also numerous online resources and guides for anyone new to writing scientific papers.",
+        "What if I’m still a student? Can I get involved in writing a paper?",
+        "Yes, the same advice above applies to students. There’s no better way to explore whether or not you’d like to pursue a career in science or a new scientific field of study than to do the work of a scientist and get involved in the process of publishing your findings. If you become a published co-author, you’ll also have the added advantage of listing your publication on your resume for internship, undergraduate, or graduate school applications.",
+        "Several high school students and many undergraduate or graduate students have written papers with NASA citizen-science project teams, including Matteo Kimura, Emily Burns-Kaurin, Darcy Wenn, and Michaela B. Allen.",
+        "Ride the rollercoaster!",
+        "Science can be unpredictable, which can make writing papers feel like a roller-coaster ride at times. “Don't give up if your first try was not successful,” said published citizen scientist Michael Hunnekuhl. Most projects take years to produce results. Sometimes, nature doesn’t cooperate, and a science team must change directions instead of writing the paper they initially imagined. With 42 citizen-science projects online, NASA has plenty of room for your science ambitions.",
+        "Go to NASA Citizen Science, pick a project, and start your science journey today."
+      ],
+      "vocabulary": [
+        {
+          "term": "peer-reviewed",
+          "meaning": "经过同行评审的",
+          "context": "peer-reviewed research papers"
+        },
+        {
+          "term": "co-author",
+          "meaning": "共同署名作者",
+          "context": "volunteers have co-authored research papers"
+        },
+        {
+          "term": "novelty",
+          "meaning": "新颖性",
+          "context": "verify the methods and the novelty of the results"
+        },
+        {
+          "term": "mentor",
+          "meaning": "指导；辅导",
+          "context": "coaching and mentorship for the paper-writing process"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "The journal’s editors subject the manuscript to the peer-review process, in which they invite other scientists to verify and validate the methods used and the novelty and importance of the results.",
+          "structure": "subject A to B 表示“使 A 经历 B”；in which 引导定语从句。",
+          "translation": "期刊编辑会让稿件接受同行评审，在这一过程中，他们邀请其他科学家核查所用方法以及研究结果的新颖性和重要性。"
+        },
+        {
+          "text": "There’s no better way to explore whether or not you’d like to pursue a career in science than to do the work of a scientist and get involved in the process of publishing your findings.",
+          "structure": "There’s no better way...than... 比较结构；whether or not 引导宾语从句。",
+          "translation": "要探索自己是否想从事科学事业，没有比亲自做科学研究并参与发表成果更好的方法。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "try it out for size",
+          "meaning": "先试试看是否适合自己"
+        },
+        {
+          "phrase": "build on",
+          "meaning": "在……基础上继续发展"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What kinds of work have NASA citizen-science volunteers contributed to?",
+          "answer": "They have spotted objects in telescope data, observed atmospheric phenomena, collected exoplanet data, and used radios to study Earth’s ionosphere.",
+          "explanation": "文章开头列出志愿者参与研究的多种方式。"
+        },
+        {
+          "question": "What does the article recommend before contacting a project’s science team?",
+          "answer": "Read the project materials, FAQs, research pages, and related journal articles first, then ask focused questions.",
+          "explanation": "提前熟悉项目背景能帮助志愿者提出有价值的问题。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-perseverance-radio",
+      "date": "2026-12-19",
+      "title": "NASA’s Perseverance Returns to Normal Radio Operations",
+      "titleZh": "NASA 毅力号火星车恢复正常无线电运行",
+      "author": "NASA Science Editorial Team",
+      "publisher": "NASA Science",
+      "publishedAt": "2026-12-11",
+      "level": "standard",
+      "category": "Space Exploration",
+      "summaryZh": "毅力号火星车的主 UHF 无线电经过检查和中继测试后于 12 月 9 日恢复正常使用。科学团队正准备分析新的岩石目标，备用电台仍可在需要时使用。",
+      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
+      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
+      "body": [
+        "After resuming use of its primary UHF radio, NASA’s Perseverance Mars rover now is planning new science activities.",
+        "Perseverance’s science operations were paused when its primary UHF radio, which sends data to Mars orbiters to relay to Earth, did not send the usual series of electronic ping “heartbeats” to its main computer. Following late-November checkouts, the backup UHF radio was cleared for limited use, allowing science operations to resume on Dec. 1. Limited use of the primary UHF resumed after engineers executed a full relay test with the primary UHF and NASA’s Mars Reconnaissance Orbiter on Dec. 3. Normal use began on Dec. 9.",
+        "The science team is preparing to grind away a small patch of the surface of a new rock target to analyze its composition. Scientists use these patches to study a rock’s mineral makeup and geological history before deciding whether to drill a core sample. The rover’s backup UHF radio, which it used in the interim, will still be available if needed.",
+        "Perseverance also received a command to send a symbolic message on Dec. 8 to NASA’s 2001 Mars Odyssey spacecraft, thanking it for more than 25 years of Mars exploration after the orbiter ceased operations the previous day."
+      ],
+      "vocabulary": [
+        {
+          "term": "relay",
+          "meaning": "转发；中继",
+          "context": "Mars orbiters relay data to Earth"
+        },
+        {
+          "term": "checkout",
+          "meaning": "检查；测试",
+          "context": "Following late-November checkouts"
+        },
+        {
+          "term": "composition",
+          "meaning": "组成；成分",
+          "context": "analyze a rock target’s composition"
+        },
+        {
+          "term": "interim",
+          "meaning": "过渡期间",
+          "context": "the backup UHF radio, which it used in the interim"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Following late-November checkouts, the backup UHF radio was cleared for limited use, allowing science operations to resume on Dec. 1.",
+          "structure": "Following 为介词，表示“在……之后”；allowing 为结果状语。",
+          "translation": "在 11 月下旬完成检查后，备用 UHF 无线电获准有限使用，使科学观测于 12 月 1 日恢复。"
+        },
+        {
+          "text": "Scientists use these patches to study a rock’s mineral makeup and geological history before deciding whether to drill a core sample.",
+          "structure": "before 引导时间状语；whether 引导 deciding 的宾语从句。",
+          "translation": "科学家利用这些磨蚀小块研究岩石的矿物组成和地质历史，然后再决定是否钻取岩芯样本。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "return to normal operations",
+          "meaning": "恢复正常运行"
+        },
+        {
+          "phrase": "in the interim",
+          "meaning": "在此期间；在过渡阶段"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why were Perseverance’s science operations paused?",
+          "answer": "Its primary UHF radio stopped sending the expected electronic heartbeat signals to the rover’s main computer.",
+          "explanation": "主无线电异常后，火星车切换到备用系统并暂停非必要活动。"
+        },
+        {
+          "question": "What will the science team do next?",
+          "answer": "It plans to abrade a small patch on a new rock target and study the rock before deciding whether to drill a core sample.",
+          "explanation": "分析磨出的表面区域有助于确定岩石成分和地质历史。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-skyfall-wind-tunnel",
+      "date": "2026-12-19",
+      "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
+      "titleZh": "NASA SkyFall 火星直升机完成首轮风洞旋翼测试",
+      "author": "NASA Science Editorial Team",
+      "publisher": "NASA Science",
+      "publishedAt": "2026-12-16",
+      "level": "advanced",
+      "category": "Space Technology",
+      "summaryZh": "SkyFall 团队在低压风洞中测试火星直升机旋翼，模拟下降、悬停和前飞条件。未来三架飞行器计划在进入火星大气层时空中释放，自主寻找安全着陆点并勘察地下冰。",
+      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
+      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
+      "body": [
+        "Demonstrating new capabilities for autonomous aerial exploration on Mars, NASA’s SkyFall mission has entered its next phase of development. Over the course of several weeks in October and November, a multi-institutional team of engineers and technicians performed critical rotorcraft wind-tunnel testing inside the Transonic Dynamics Tunnel at NASA’s Langley Research Center in Hampton, Virginia. These tests mark a major milestone for the Mars helicopter mission, which will deploy Ingenuity-class rotorcraft during atmospheric descent for the first time.",
+        "This series of tests represents SkyFall’s first opportunity to evaluate its rotor design in the full set of intended Mars flight conditions. The results will help validate the mission’s aerial-release strategy and ensure safe, controlled landings for the three rotorcraft when they arrive at Mars.",
+        "SkyFall represents an evolution of Mars rotorcraft technology first introduced by Ingenuity, but with a new approach. Instead of being delivered to the Martian surface by a lander, SkyFall’s three helicopters will be released during their entry into Mars’ atmosphere and autonomously navigate to the planet’s surface. During this maneuver, the helicopters will fly at a significantly wider range of aerodynamic conditions than Ingenuity, requiring extensive wind tunnel testing to ensure the mission’s success.",
+        "Phase 1 wind tunnel testing measured rotor performance and control authority at the high-speed descent conditions necessary to execute the mid-air deployment maneuver, as well as hover and forward flight conditions. The tunnel’s ability to generate wind at extremely low pressures makes it uniquely suited for getting close to replicating the thin Martian atmosphere — an essential requirement for validating SkyFall’s descent and landing approach.",
+        "Jointly developed by NASA’s Jet Propulsion Laboratory and AeroVironment of Arlington, Virginia, SkyFall’s trio of rotorcraft will scout Martian subsurface ice, map terrain, and assess weather patterns. The mission will also demonstrate the ability to identify safe and resource-rich targets for future astronaut explorers.",
+        "A second series of wind tunnel testing at NASA Langley is planned for 2027. These efforts will refine the mission’s aerodynamic models and deliver essential data to finalize SkyFall’s autonomous-flight algorithms."
+      ],
+      "vocabulary": [
+        {
+          "term": "autonomous",
+          "meaning": "自主的；自动运行的",
+          "context": "autonomously navigate to the planet’s surface"
+        },
+        {
+          "term": "descent",
+          "meaning": "下降；下行",
+          "context": "high-speed descent conditions"
+        },
+        {
+          "term": "control authority",
+          "meaning": "控制能力；控制效能",
+          "context": "measured rotor performance and control authority"
+        },
+        {
+          "term": "aerodynamic",
+          "meaning": "空气动力学的",
+          "context": "a wider range of aerodynamic conditions"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Instead of being delivered to the Martian surface by a lander, SkyFall’s three helicopters will be released during their entry into Mars’ atmosphere and autonomously navigate to the planet’s surface.",
+          "structure": "Instead of + 动名词；will be released 为被动语态；and 连接并列谓语。",
+          "translation": "SkyFall 的三架直升机不会由着陆器送到火星表面，而会在进入火星大气层时释放，并自主飞向地表。"
+        },
+        {
+          "text": "The tunnel’s ability to generate wind at extremely low pressures makes it uniquely suited for getting close to replicating the thin Martian atmosphere.",
+          "structure": "主语 ability + makes + 宾语 + 形容词；for 引出用途。",
+          "translation": "风洞能够在极低压力下制造气流，这使它特别适合近似模拟稀薄的火星大气。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "enter the next phase",
+          "meaning": "进入下一阶段"
+        },
+        {
+          "phrase": "be uniquely suited for",
+          "meaning": "特别适合于"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why does SkyFall require extensive wind-tunnel testing?",
+          "answer": "Its helicopters will be released in the Martian atmosphere and must fly under a wider range of aerodynamic conditions than Ingenuity.",
+          "explanation": "空中释放与自主着陆方式带来了新的飞行条件。"
+        },
+        {
+          "question": "What are SkyFall’s rotorcraft expected to investigate?",
+          "answer": "They will scout subsurface ice, map terrain, assess weather, and identify safe, resource-rich targets.",
+          "explanation": "这些数据可为未来火星探索和宇航员任务提供准备。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-parker-30th-encounter",
+      "date": "2026-12-19",
+      "title": "NASA’s Parker Solar Probe Marks 30th Solar Encounter",
+      "titleZh": "NASA 帕克太阳探测器完成第三十次近太阳飞掠",
+      "author": "NASA Science Editorial Team",
+      "publisher": "NASA Science",
+      "publishedAt": "2026-12-09",
+      "level": "standard",
+      "category": "Solar Science",
+      "summaryZh": "帕克太阳探测器完成第 30 次近太阳飞掠，这是它第 9 次接近太阳表面约 380 万英里。探测器在太阳日冕内收集数据，并将在后续数周陆续传回科学观测结果。",
+      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
+      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
+      "body": [
+        "On Dec. 1, NASA’s Parker Solar Probe completed its 30th close approach to the Sun.",
+        "The spacecraft checked in with flight controllers at the Johns Hopkins Applied Physics Laboratory, where Parker Solar Probe was also designed and built, on Dec. 5, transmitting a beacon tone indicating that its systems were operating normally. Zooming around the Sun on a trajectory that limited communications with Earth, Parker had been out of contact and operating autonomously, as planned, for 11 days around closest approach.",
+        "Parker’s orbit brings the spacecraft to within just 3.8 million miles from the solar surface for the ninth time. During the prime phase of the mission, Parker achieved the first four encounters at this distance. With the ninth, the spacecraft has more than doubled the scientifically valuable time it has spent this close to the Sun within 15 months of Parker’s extended mission phase. During this solar encounter, which started Nov. 27 and ended Dec. 6, Parker’s four scientific instrument packages gathered data from inside the Sun’s atmosphere, or corona. Parker began returning detailed spacecraft telemetry on Dec. 7, with science data transmission set for Monday, Jan. 4, through Tuesday, Jan. 26.",
+        "Parker Solar Probe launched in August 2018. At the time, the Sun was near the minimum of its 11-year activity cycle, and in 2024 scientists determined that the Sun had reached its solar maximum period. Parker’s 30 encounters with the Sun reflect this change over time, sampling the Sun’s atmosphere from quiet to very active periods.",
+        "Its mission recently extended through 2029, Parker Solar Probe will remain in this orbit around the Sun and continue making observations into the declining phase of solar activity."
+      ],
+      "vocabulary": [
+        {
+          "term": "close approach",
+          "meaning": "近距离飞掠；最近接近",
+          "context": "completed its 30th close approach to the Sun"
+        },
+        {
+          "term": "autonomously",
+          "meaning": "自主地；自动地",
+          "context": "operating autonomously for 11 days"
+        },
+        {
+          "term": "corona",
+          "meaning": "日冕",
+          "context": "inside the Sun’s atmosphere, or corona"
+        },
+        {
+          "term": "telemetry",
+          "meaning": "遥测数据",
+          "context": "returning detailed spacecraft telemetry"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Zooming around the Sun on a trajectory that limited communications with Earth, Parker had been out of contact and operating autonomously, as planned, for 11 days around closest approach.",
+          "structure": "现在分词短语作状语；that 引导定语从句；had been out of contact 为过去完成时。",
+          "translation": "帕克沿着限制其与地球通信的轨道绕太阳运行，在最接近太阳前后按计划失去联系并自主运行了 11 天。"
+        },
+        {
+          "text": "Parker’s 30 encounters with the Sun reflect this change over time, sampling the Sun’s atmosphere from quiet to very active periods.",
+          "structure": "reflect 为谓语；sampling 为伴随/结果状语。",
+          "translation": "帕克与太阳的 30 次近距离接触反映了太阳活动随时间的变化，并采集了从平静期到活跃期的太阳大气数据。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "check in with",
+          "meaning": "向……报到；与……确认状态"
+        },
+        {
+          "phrase": "out of contact",
+          "meaning": "失去联络"
+        }
+      ],
+      "questions": [
+        {
+          "question": "How close does Parker Solar Probe get to the Sun?",
+          "answer": "It comes within about 3.8 million miles of the solar surface.",
+          "explanation": "这是探测器第九次达到这一距离。"
+        },
+        {
+          "question": "What does the mission’s 30th encounter help scientists study?",
+          "answer": "It adds observations of the Sun’s corona and helps sample solar conditions across different phases of the Sun’s activity cycle.",
+          "explanation": "不同周期阶段的观测有助于比较太阳活动变化。"
+        }
+      ]
+    }
+  ]
 }
-
