@@ -1,98 +1,626 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:58:06Z",
+  "updatedAt": "2026-12-19T15:11:49Z",
   "articles": [
     {
-      "id": "2026-12-19-webb-first-stars",
+      "id": "2026-12-19-nih-neuron-circuitry",
       "date": "2026-12-19",
-      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
-      "titleZh": "证据不断累积：韦布望远镜揭示宇宙最早期恒星",
-      "author": "NASA Webb Mission Team",
-      "publisher": "NASA Science",
-      "publishedAt": "2026-12-18",
+      "title": "Expansive Blueprint of Neuronal Circuitry Reveals Hidden Rules of Brain Architecture",
+      "titleZh": "神经元线路图揭示大脑结构中的隐藏规律",
+      "author": "National Institutes of Health (NIH)",
+      "publisher": "NIH",
+      "publishedAt": "2026-12-16",
       "level": "advanced",
-      "category": "Astronomy",
-      "summaryZh": "韦布望远镜观测到早期星系 Hebe 的光谱证据，显示其中可能存在主要由氢和氦组成的第三星族恒星，帮助研究者理解宇宙最初恒星如何形成并改变周围环境。",
-      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
-      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
+      "category": "Neuroscience",
+      "summaryZh": "NIH 支持的研究团队发布了小鼠脑回路的大规模开放数据集，追踪两万五千多个神经元，帮助科学家研究脑区连接、记忆和行为。",
+      "license": "Public domain NIH.gov text unless otherwise noted",
+      "rightsNote": "NIH 网站政策说明，NIH.gov 内容通常属于公共领域，除非页面另有标注；署名 NIH。只保留 NIH 新闻稿正文，未复制图片或原文链接。",
       "body": [
-        "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is based on theory and simulations.",
-        "“When they exploded as supernovae, the first stars scattered heavier chemical elements that went on to be incorporated into later generations of stars,” said Hannah Übler, a lead author of one of the papers detailing the new findings and researcher at the Max Planck Institute for Extraterrestrial Physics in Garching, Germany.",
-        "It’s unlikely that the first stars and galaxies enriched all the pristine gas at the dawn of the universe, however — like polite partygoers, these cosmic titans are thought to have left some tasty “snacks” behind for the next guests.",
-        "Now, Webb has provided compelling evidence of an “after party” with its observations of Hebe, a primordial galaxy that existed when the cosmos was 440 million years old, named for the Greek goddess of youth. New research has shown that Hebe is likely brimming with these Population III stars. They are incredibly bright, massive, and made primarily of hydrogen and helium, with no heavier elements. And, like those first stars, Hebe’s stars also went on to enrich the space around them.",
-        "The researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Übler, the second in the Monthly Notices of the Royal Astronomical Society by Roberto Maiolino, a professor at the University of Cambridge in England, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy.",
-        "“Webb’s observations of Hebe offer the first direct evidence that Population III stars should be massive,” said Stefania Salvadori, a coauthor and associate professor at the University of Florence.",
-        "In fact, their analyses suggest that Hebe’s stars may exceed 100 times the mass of our Sun on average. These massive stars emit incredibly strong ultraviolet light, which would cause a lethal sunburn almost instantly if the Sun were swapped with one of Hebe’s stars.",
-        "The researchers also identified two star clusters in Hebe. Evidence suggests that both are made up of at least 50% of Population III stars. This led them to realize that observations of Hebe support another long-held theory: That the first stars also formed in clusters. “Most models predicted this, but we didn’t have direct evidence until now,” Maiolino said.",
-        "The new papers build on Maiolino and Übler’s discovery of Hebe in 2024 research with Webb. With more details from Webb’s latest observations, the researchers now think that Hebe may orbit the more massive galaxy, GN-z11, much like how some local galaxies of similar mass, called ultra-faint dwarf galaxies, orbit our Milky Way galaxy.",
-        "What set off Hebe’s star formation? The gravitational pull of massive galaxies like GN-z11 is thought to attract nearby gas — like Hebe’s — causing it to compress and produce new stars.",
-        "Hebe existed when the universe was still cloaked in a dense fog during the Era of Reionization, when the gas between stars and galaxies was mostly neutral, making it opaque when viewed in most types of light. Light that could pass through these conditions freely can now be observed from space as infrared light, Webb's specialty. “Webb has revolutionized our studies of the early universe,” Maiolino said. “Hebe was completely undetectable before Webb.”",
-        "Eliminating other explanations",
-        "The team explored several other causes for the bright emission they found in Hebe, but found all to be unsatisfactory. First to be crossed off the list: very hot and very luminous Wolf-Rayet stars. These contenders would produce a different signature for helium, as well as other features, that are not seen in Webb’s data.",
-        "What if Hebe has a very small black hole that is busy “snacking” on surrounding material, making it bright? This also doesn’t match, since the helium and hydrogen detections are too bright.",
-        "And if Hebe was lit up by the active supermassive black hole at the center of neighboring galaxy GN-z11? This doesn’t match either. GN-z11 is too far away from Hebe to produce the observed helium emission.",
-        "Models of Population III stars fit Webb’s data the best, making these stars the most likely explanation.",
-        "Unraveling Hebe’s stellar history",
-        "All stars are made up of hydrogen and helium, and relatively few metals. The amount of metals available when stars form is important, since metals influence how bright stars are, what color they are, and how long they live.",
-        "Population III stars contain the least amount of metals, lower than 0.0001%, and are thought to be the most massive, which means they may live for only a few million years. Many or all Population III stars are thought to have exploded long ago as supernovae, enriching the space around them with more complex elements fused in their cores, like oxygen or carbon, and allowing somewhat less massive stars, like Population II stars, to form.",
-        "Metals provide actively forming stars an efficient way to cool down their gas — and for gas clouds to fragment, which leads to the formation of lower-mass stars. The fact that no metals were detected in Hebe’s star clusters is another reason why the researchers concluded that its stars are likely the heaviest of the heavyweights.",
-        "“We care so much about the mass of these stars because we want to know what effects the stars ultimately had on everything around them,” said Rusta. “The more massive they are initially, the more they can increase chemical enrichment in subsequent generations of stars.”",
-        "The team’s research used data from the JWST Advanced Deep Extragalactic Survey (JADES) and Webb’s Galaxy Assembly with NIRSpec IFS (GA-NIFS) survey."
+        "NIH-funded consortium maps mouse brain networks in unprecedented detail.",
+        "A multi-institutional consortium supported by the National Institutes of Health (NIH) has released a massive collection of data that comprehensively maps circuits of the mouse brain. This work shows how scientists precisely traced the wiring of thousands of individual neurons both within and between brain regions, providing a schematic of the brain’s information highways in an unmatched resolution. It is the latest foundational achievement of the NIH Brain Research through Advancing Innovative Neurotechnologies® Initiative, or The BRAIN Initiative®.",
+        "“Traditionally, we’ve linked behaviors and functions to coarsely defined brain regions, but these resources will empower researchers to dive deeper into those regions and disentangle the roles of cells and structures within,” said John Ngai, Ph.D., director of the NIH BRAIN Initiative. “This new release represents a major advance in how we study the brain and forms a strong foundation by which we can pursue new treatments for neurologic and neuropsychiatric disease.”",
+        "A new series of studies describes an expansive array of open-access datasets, research tools, and analyses produced by the BRAIN Initiative Cell Census Network (BICCN) in recent years, all of which relate to the laboratory mouse, the primary mammalian model for understanding the highly complex biology of neurodevelopmental, neurological, mental, and behavioral disorders.",
+        "The BICCN data contains the results of numerous tracing and single-neuron morphology experiments in which tracer dyes and fluorescent proteins highlight branching projections of neuronal populations all at once. This work revealed how brain regions, such as the visual cortex, connect with the rest of the brain and established the existence of an entirely new functional area in the visceromotor cortex, which acts as a control center for involuntary bodily functions. Researchers were able to inspect individual cells as well, thanks to recent advances in whole-brain imaging and automated analysis.",
+        "A central component of the new data is a collection of more than 25,000 digitally traced, or reconstructed, neurons. Of these, 10,000 reconstructions from nearly 100 different brain regions have been manually reviewed by human hands. While many of these 3D shapes begin and end within a single brain region, others span multiple regions, potentially extending for several centimeters.",
+        "In one instance, BICCN researchers used these reconstructions to train a machine learning model to accurately predict the location of untraced neuronal connections. Examining the model’s synthetic maps, they identified consistent nonrandom motifs in how neurons were organized. Notably, patterns of neuron placement seemed to follow patterns in gene expression. Another analysis of reconstructions in the presubiculum, a region often associated with navigation and memory, placed projection neurons into five distinct classes associated with a neuron’s function and location.",
+        "Another study made use of the BICCN pipeline to reveal tremendous complexity within the underexplored thalamic nuclei, which could help explain how damage to this region causes amnesia.",
+        "“The staggering number and variety of neurons and connections make it a truly daunting task to even begin to understand precisely how the brain gives rise to complex behavior, both in health and disease,” explains Andrea Beckel-Mitchener, Ph.D., acting director of the National Institute of Mental Health (NIMH). “The BICCN is a powerful example of how we can tackle this extraordinary challenge using new tools and approaches to understand how neural networks are connected.”",
+        "Every byte of data from BICCN’s mouse tracer studies, reconstructions, and analyses as well as various tools used to conduct them are freely available online.",
+        "NIH supported this research through The BRAIN Initiative, which is co-led by NIMH and the National Institute of Neurological Disorders and Stroke (NINDS).",
+        "Reference",
+        "Partha Mitra, Carolina Tecuatl, Linus Manubens-Gil et al. The Neuronal Circuit Architecture of Mouse Brains. Nature. December 16, 2026. DOI: 10.1038/s41586-026-11381-y"
       ],
       "vocabulary": [
         {
-          "term": "pristine",
-          "meaning": "原始的；未被污染的",
-          "context": "pristine stars without elements heavier than hydrogen and helium"
+          "term": "consortium",
+          "meaning": "联合体；合作研究组织",
+          "context": "A multi-institutional consortium supported by NIH"
         },
         {
-          "term": "enrich",
-          "meaning": "使丰富；增加某种成分",
-          "context": "the first stars scattered heavier chemical elements"
+          "term": "circuitry",
+          "meaning": "神经回路；线路系统",
+          "context": "maps circuits of the mouse brain"
         },
         {
-          "term": "emission",
-          "meaning": "发射；辐射",
-          "context": "the bright emission they found in Hebe"
+          "term": "reconstruction",
+          "meaning": "重建；复原出的结构",
+          "context": "10,000 reconstructions from nearly 100 brain regions"
         },
         {
-          "term": "fragment",
-          "meaning": "分裂成小块；碎裂",
-          "context": "for gas clouds to fragment"
+          "term": "underexplored",
+          "meaning": "研究不足的；尚未充分探索的",
+          "context": "underexplored thalamic nuclei"
         }
       ],
       "sentences": [
         {
-          "text": "Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is based on theory and simulations.",
-          "structure": "主句 + because 引导的原因状语从句；从句中 what 引导主语从句。",
-          "translation": "研究人员一直在等待有关宇宙最古老恒星的直接证据，因为迄今关于这些“第三星族恒星”的知识都基于理论和模拟。"
+          "text": "While many of these 3D shapes begin and end within a single brain region, others span multiple regions.",
+          "structure": "While 引导让步状语从句；主句中的 others 指代前文的神经元形态。",
+          "translation": "虽然许多三维形态起止于同一个脑区，另一些却跨越多个脑区。"
         },
         {
-          "text": "The gravitational pull of massive galaxies like GN-z11 is thought to attract nearby gas — like Hebe’s — causing it to compress and produce new stars.",
-          "structure": "主语 + be thought to do 被动结构；causing 为结果状语。",
-          "translation": "人们认为，GN-z11 这样的大型星系的引力会吸引附近的气体（例如 Hebe 的气体），使其压缩并形成新恒星。"
+          "text": "Examining the model’s synthetic maps, they identified consistent nonrandom motifs in how neurons were organized.",
+          "structure": "现在分词短语作状语；how 引导宾语从句。",
+          "translation": "研究人员检查模型生成的图谱后，发现神经元排列方式中存在稳定且非随机的模式。"
         }
       ],
       "expressions": [
         {
-          "phrase": "build on earlier research",
-          "meaning": "在先前研究的基础上继续推进"
+          "phrase": "dive deeper into",
+          "meaning": "深入研究；进一步探究"
         },
         {
-          "phrase": "crossed off the list",
-          "meaning": "从候选清单中排除"
+          "phrase": "lay a foundation for",
+          "meaning": "为……奠定基础"
         }
       ],
       "questions": [
         {
-          "question": "What evidence makes Population III stars a likely explanation for Hebe’s light?",
-          "answer": "The spectrum shows strong hydrogen and helium signals, no detected metal lines, and patterns that fit Population III star models better than the alternatives.",
-          "explanation": "这些特征与由氢、氦构成的原始恒星模型相符。"
+          "question": "How large is the collection of reconstructed neurons?",
+          "answer": "It contains more than 25,000 digitally traced neurons, including 10,000 manually reviewed reconstructions.",
+          "explanation": "文章介绍了数据库规模和人工复核的数量。"
         },
         {
-          "question": "How can metals affect the formation of later stars?",
-          "answer": "Metals help gas cool and fragment, which can lead to the formation of lower-mass stars.",
-          "explanation": "文章解释了早期恒星如何通过重元素改变后续恒星形成的条件。"
+          "question": "What might the new maps help researchers understand?",
+          "answer": "They may help explain how brain regions connect and how circuits relate to memory, behavior, and disease.",
+          "explanation": "数据覆盖脑区连接、记忆相关区域和疾病研究。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-noaa-reef-buoys",
+      "date": "2026-12-19",
+      "title": "Scientists at AOML Monitor the Impacts of Ocean Acidification on Reefs with New Buoys",
+      "titleZh": "NOAA 科学家用新浮标监测珊瑚礁海洋酸化",
+      "author": "AOML Communications",
+      "publisher": "NOAA Atlantic Oceanographic and Meteorological Laboratory",
+      "publishedAt": "2026-04-27",
+      "level": "advanced",
+      "category": "Ocean Science",
+      "summaryZh": "NOAA 科学家在佛罗里达群礁部署浮标，结合水面气象观测、海底温度和 pH 传感器，实时追踪海洋酸化及其对珊瑚礁的影响。",
+      "license": "NOAA-produced U.S. Government text; public domain unless otherwise noted",
+      "rightsNote": "保留 AOML Communications 署名并注明 NOAA 来源。依据 NOAA 政府网站内容的公共领域说明；仅同步正文，未复制图片、图片说明或原文链接。",
+      "body": [
+        "Divers drop over the gunnel. Tanks, weights, divers, and a mesh bag full of tools all descend in emerald waters beneath grey skies. Off the vessel’s bow, a yellow beacon blinks with a red flashing light and a thin data cable stretching to the seafloor, all connected to a suite of sensors twenty feet below – a new real-time monitoring system for tracking one of the greatest threats to coral reefs: Ocean Acidification.",
+        "As seen in a new study, a series of Sofar “Spotter” buoys at four of the seven Mission: Iconic Reef sites within the Florida Keys National Marine Sanctuary (FKNMS) are providing real-time ocean acidification data to support the research of scientists at NOAA’s Atlantic Oceanographic and Meteorological Laboratory (AOML) and the Cooperative Institute for Marine and Atmospheric Sciences (CIMAS).",
+        "Deployed in 2025, the Sofar buoy at the surface measures wave energy, wind speed, sea surface temperature, and pressure. Below the surface, integrated sensors measure pH and seafloor temperature in near-real time – actively monitoring ocean acidification on crucial reefs.",
+        "Global ocean acidification is impacting the integrity and hard, calcium carbonate structure that comprises entire coral reefs. The decrease in pH across marine ecosystems due to the ocean’s increasing uptake of atmospheric carbon dioxide accelerates the erosion of reefs and decreases their ability to grow (i.e. calcify). Together, these threats contribute to loss of crucial habitat that provide shelter to the highest concentration of marine biodiversity.",
+        "The global impacts of ocean acidification are well-known. But a decade-long study led by scientists at AOML revealed that there are spatial gradients in how acidification progresses across the Florida Keys, and some sites in the Upper Keys may act as refugia able to mitigate a decrease in pH – potentially due to the higher abundance of seagrass beds and other benthic communities.",
+        "The Florida Keys National Marine Sanctuary consists of 350 miles of the only North American barrier reef – the Florida Coral Reef – stretching from the Dry Tortugas to Port St. Lucie. An estimated 5 million visitors travel to the Florida Keys every year where 54% of jobs are tied directly to the marine ecosystems – along with billions in economic contributions to the state of Florida from tourism alone.",
+        "The NOAA-led, partner driven project Mission: Iconic Reefs was launched in 2019 to restore seven strategically-selected reefs covering three million square feet – or 52 football fields – within the Florida Keys to self-sustaining levels over 20 years. However, as ocean acidification and other environmental stressors threaten this crucial ecosystem, the need to monitor changing ocean conditions becomes more essential.",
+        "“We needed a new, cost-effective way to accurately monitor ocean acidification in real time,” explains Ian Enochs, Ph.D., Principal Investigator of AOML’s Coral Program.",
+        "Collecting and transmitting data below the surface has always been a challenge. Current methodologies are often limited by labor-intensive deployments, requiring heavy machinery, highly trained personnel, and larger vessels, resulting in costly and time-consuming field operations. Additionally, many existing systems rely on satellite-based data transmission, which, due to cost constraints, often sends data at longer intervals to minimize expenses. This delay in transmission impacts data availability and resolution, limiting the ability to monitor rapid environmental changes in real time.",
+        "Investigating conditions on coral reefs below the surface usually depended on field operations, deployable instrumentation and seawater sampling complicated by weather conditions, costs, and potential data loss due to unmonitored instrumentation. Satellites provide high-resolution observations of ocean conditions in near-real time – but they can’t see below the surface or provide information on the environmental conditions the reefs are experiencing, specifically key environmental factors affecting reef growth, such as pH.",
+        "With these Sofar buoys and a newly-developed online application, scientists with AOML’s Coral Program are now actively seeing how conditions fluctuate and monitoring instrument functionality in real-time at four of the seven Mission: Iconic Reefs: Carysfort, Horseshoe, Cheeca Rocks and Sombrero Reefs.",
+        "“With this new system,” explains Enochs, “we can detect issues when they happen, so we can ensure instrument performance and respond accordingly.”",
+        "However, the true advantage that set the Sofar “Spotter” buoy for the team came with their ability to customly integrate an advanced sensor monitoring changes in pH across these reefs. While probes and pH electrodes are often strapped to buoys and other deployable instrumentation in the marine environment, these sensors may not be of sufficient quality to monitor the gradual progression of ocean acidification. Over time they degrade, leading to drifting data that can compromise a monitoring program. Scientists with AOML’s Coral Program have instead taken a different approach.",
+        "Integrating a Sami-pH logger at the base of each buoy, the team uses a colorometric system where seawater enters the device – comprised of micro pumps, injector valves and reactor cells – and undergoes a chemical reaction when exposed to reagents.",
+        "This reaction changes the water’s color. A change that the Sami-pH measures and quantifies as a pH reading, it is sent via the cable to the buoy and over satellite or cellular to the Coral Program’s online application, providing a high-resolution pH measurement of a reef in near-real time.",
+        "With the Sami-pH’s ability to perform this process consistently for up to ~6 months without maintenance, the Coral Program can more accurately monitor whether coral reefs are exposed to more acidic (i.e. lower pH) waters.",
+        "“The durable and easily customizable design of these buoys allows for easy deployment in a variety of environments. It’s amazing not only being able to see what is happening on the reef in real-time, but also being able to make sure all instruments are working properly and providing a continuous dataset.” – Taylor Gill, AOML Coral Program’s Mission Iconic Reef Environmental Monitoring Coordinator",
+        "As hurricanes, tropical storms and severe weather brush the Florida Keys, scientists at AOML will also be able to see how these storms influence coral reefs as they hit – and whether they provide relief when water temperatures are peaking or exacerbate the impacts of other stressors.",
+        "Ultimately, deploying these novel integrated systems is the beginning of an easily – scalable solution to monitor marine environments and fill gaps in ocean acidification research by providing better data collection both spatially and temporally.",
+        "As part of the large-scale Mission: Iconic Reefs restoration effort comprised of various multiple groups implementing different stages of restoration, AOML’s Coral Program oversees the environmental monitoring initiative. However, understanding the environmental conditions at these reefs in real-time and managing instrument functionality will also help scientists at AOML build on crucial ongoing experiments that seek to enhance coral resiliency."
+      ],
+      "vocabulary": [
+        {
+          "term": "acidification",
+          "meaning": "酸化",
+          "context": "tracking one of the greatest threats to coral reefs"
+        },
+        {
+          "term": "refugia",
+          "meaning": "避难所；庇护区",
+          "context": "some sites in the Upper Keys may act as refugia"
+        },
+        {
+          "term": "benthic",
+          "meaning": "海底的；底栖的",
+          "context": "seagrass beds and other benthic communities"
+        },
+        {
+          "term": "resiliency",
+          "meaning": "恢复力；韧性",
+          "context": "experiments that seek to enhance coral resiliency"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "The decrease in pH across marine ecosystems due to the ocean’s increasing uptake of atmospheric carbon dioxide accelerates the erosion of reefs.",
+          "structure": "主语中心词是 decrease；due to 短语解释原因。",
+          "translation": "由于海洋吸收的大气二氧化碳不断增加，海洋生态系统 pH 值下降会加速珊瑚礁侵蚀。"
+        },
+        {
+          "text": "With these Sofar buoys and a newly-developed online application, scientists with AOML’s Coral Program are now actively seeing how conditions fluctuate.",
+          "structure": "With 短语表示借助的工具；how 引导宾语从句。",
+          "translation": "借助这些 Sofar 浮标和新开发的在线应用，AOML 珊瑚项目的科学家如今可以实时观察环境状况如何变化。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "in near-real time",
+          "meaning": "近实时地"
+        },
+        {
+          "phrase": "fill gaps in",
+          "meaning": "弥补……方面的空白"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What measurements do the Sofar buoy system collect?",
+          "answer": "The surface buoy measures wave energy, wind speed, sea-surface temperature, and pressure, while underwater sensors measure pH and seafloor temperature.",
+          "explanation": "文章介绍了浮标和海底传感器分别采集的数据。"
+        },
+        {
+          "question": "Why is real-time pH monitoring valuable for coral reefs?",
+          "answer": "It helps scientists observe changing acidity, detect instrument problems, and study how storms and other stressors affect reefs.",
+          "explanation": "连续数据可支持及时响应与长期研究。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-usgs-pfas-sensor",
+      "date": "2026-12-19",
+      "title": "New Research Advances PFAS Sensor Technology for Water Monitoring",
+      "titleZh": "新研究推动 PFAS 水质传感器技术进步",
+      "author": "Water Resources Mission Area",
+      "publisher": "U.S. Geological Survey",
+      "publishedAt": "2026-12-07",
+      "level": "advanced",
+      "category": "Environment",
+      "summaryZh": "USGS 与普渡大学研究人员发现，酸性环境和电化学信号介质会影响传感器检测 PFOA 的稳定性，研究有助于开发更快、成本更低的水样筛查工具。",
+      "license": "U.S. public domain; USGS-authored or produced information",
+      "rightsNote": "USGS 说明其自撰或制作的信息属于美国公共领域，并请求注明来源；署名 U.S. Geological Survey。未复制媒体图片、说明或原文链接。",
+      "body": [
+        "Detecting per- and polyfluoroalkyl substances (PFAS) in water is a growing challenge for water resource managers across the United States. New USGS-led research found that acidic conditions and the chemicals used to carry electrical signals can affect how well a promising PFAS sensor detects PFOA. The findings could help improve faster, lower-cost tools for screening water samples for PFAS.",
+        "New USGS research provide guidance for developing more reliable screening tools for PFAS in environmental waters. PFAS are persistent contaminants that are widespread in the environment and have been detected in water, soil, air, wildlife and people. Because laboratory analysis of PFAS typically relies on liquid chromatography tandem mass spectrometry, a powerful but costly and time-intensive method, researchers are seeking screening technologies that can provide faster, more affordable assessments of water quality.",
+        "New research led by Larry B. Barber, a research geologist in the U.S. Geological Survey, in collaboration with researchers from Purdue University, provides important insights that could help advance rapid, lower-cost screening methods for PFAS contamination in environmental waters.",
+        "Published in Analytical Chemistry, the study, “Low pH exposure alters mediator-dependent response in poly(o-phenylenediamine)-based molecularly imprinted polymer electrochemical sensors (MIP-ES),” examines how molecularly imprinted polymer electrochemical sensors respond to perfluorooctanoic acid (PFOA), one of the most widely studied PFAS compounds.",
+        "The research team evaluated molecularly imprinted polymer electrochemical sensors (MIP-ES), a promising technology that detects PFOA through changes in an electrical signal generated by an electron mediator. The study focused on understanding how brief exposure of the sensor's polymer surface to strong acidic conditions affects sensor performance.",
+        "Results showed that sensor reproducibility is strongly influenced by complex interactions among the PFOA molecule, the electron mediator, and the molecularly imprinted polymer. These interactions changed when the sensor material was exposed to low-pH conditions, affecting measurement consistency.",
+        "Researchers also found that mediator selection plays a critical role in sensor performance. Among the mediators tested, the neutral mediator ferrocenemethanol produced the most consistent and reliable responses, suggesting a practical path forward for improving environmental sensor designs.",
+        "The findings advance understanding of the processes occurring at the water-sensor interface and provide guidance for developing more reliable screening tools for PFAS in environmental waters. Such tools could help water managers identify potentially contaminated water supplies more quickly and prioritize samples for laboratory analysis.",
+        "As PFAS contamination continues to present water-quality challenges, improved screening methods could support more efficient environmental investigations and help inform decisions about water-resource management and monitoring.",
+        "This research was supported by the USGS Water Mission Area's Next Generation Water Observing System and the USGS Ecosystem Mission Area’s Environmental Health Program. The work contributes to ongoing efforts to develop innovative technologies for monitoring contaminants that affect water quality and water resource management."
+      ],
+      "vocabulary": [
+        {
+          "term": "persistent",
+          "meaning": "持久存在的；难以降解的",
+          "context": "PFAS are persistent contaminants"
+        },
+        {
+          "term": "screening",
+          "meaning": "筛查；初步检测",
+          "context": "screening tools for PFAS"
+        },
+        {
+          "term": "reproducibility",
+          "meaning": "可重复性；重现性",
+          "context": "sensor reproducibility is strongly influenced"
+        },
+        {
+          "term": "mediator",
+          "meaning": "介质；媒介物",
+          "context": "the neutral mediator ferrocenemethanol"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Because laboratory analysis of PFAS typically relies on liquid chromatography tandem mass spectrometry, researchers are seeking screening technologies.",
+          "structure": "Because 引导原因状语从句；主句现在进行时表示当前趋势。",
+          "translation": "由于 PFAS 实验室分析通常依赖液相色谱串联质谱，研究人员正在寻找筛查技术。"
+        },
+        {
+          "text": "Among the mediators tested, the neutral mediator ferrocenemethanol produced the most consistent and reliable responses.",
+          "structure": "Among 短语作状语；主语后含同位语解释 mediator。",
+          "translation": "在受测介质中，中性介质二茂铁甲醇产生的响应最稳定、最可靠。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "provide guidance for",
+          "meaning": "为……提供指导"
+        },
+        {
+          "phrase": "play a critical role in",
+          "meaning": "在……中起关键作用"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Which conditions affected the sensor’s ability to detect PFOA?",
+          "answer": "Low-pH exposure and the choice of electron mediator affected sensor performance and measurement consistency.",
+          "explanation": "研究重点是酸性条件与信号介质的交互作用。"
+        },
+        {
+          "question": "Why could these sensors be useful to water managers?",
+          "answer": "They may allow faster, lower-cost screening so potentially contaminated samples can be prioritized for laboratory analysis.",
+          "explanation": "传感器可作为昂贵实验室检测前的快速筛查手段。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-usgs-aquifer-viewer",
+      "date": "2026-12-19",
+      "title": "New Principal Aquifer Viewer Connects Users to Groundwater Information Across the Nation",
+      "titleZh": "全新主要含水层地图汇集全国地下水信息",
+      "author": "Water Resources Mission Area",
+      "publisher": "U.S. Geological Survey",
+      "publishedAt": "2026-12-14",
+      "level": "standard",
+      "category": "Water Resources",
+      "summaryZh": "USGS 推出主要含水层互动地图，把含水层边界、地理空间数据和相关资料整合在一起，方便居民、科学家和水资源管理者了解地下水。",
+      "license": "U.S. public domain; USGS-authored or produced information",
+      "rightsNote": "USGS 说明其自撰或制作的信息属于美国公共领域，并请求注明来源；署名 U.S. Geological Survey。未复制地图、图片或原文链接。",
+      "body": [
+        "More than 130 million Americans rely on groundwater for drinking water, much of it supplied by principal aquifers. A new U.S. Geological Survey interactive map application, the Principal Aquifer Viewer, provides an intuitive way to explore the Nation's principal aquifers.",
+        "An aquifer is a geologic formation, a group of formations, or a part of a formation that contains sufficient saturated permeable material to yield significant quantities of water to wells and springs. A principal aquifer is a regionally extensive aquifer or aquifer system that has the potential to be used as a source of potable (drinkable) water. For study or mapping purposes, aquifers are often combined into aquifer systems. Information about principal aquifers has historically been spread across numerous publications, reports, and data releases. While the Ground Water Atlas of the United States established the foundational mapping of principal aquifer extents, finding related geospatial products and supporting resources often required searching multiple sources.",
+        "The new USGS Principal Aquifer Viewer brings together principal aquifer boundaries, aquifer framework datasets, and associated USGS information within a single interactive application. Users can identify principal aquifers in their area, explore aquifer extents across the Nation, and navigate directly to linked datasets and supporting resources.",
+        "The viewer provides valuable information for scientists, water managers, GIS professionals, educators, and anyone interested in learning more about the groundwater systems that supply water for communities, agriculture, industry, and ecosystems. By connecting users to groundwater datasets and geospatial products through an intuitive interface, the application helps improve discovery, access, and understanding of the Nation's major aquifer systems.",
+        "Exploring the Nation's principal aquifers",
+        "A key feature of the viewer is the ability to visualize principal aquifer boundaries derived from the Ground Water Atlas of the United States, explore aquifer identifiers, and quickly navigate to related datasets and supporting information.",
+        "This approach makes it easier to locate groundwater information that was previously spread across multiple publications and data releases. By bringing related resources together, the application helps users better understand the geologic and hydrologic framework of major groundwater systems.",
+        "Connecting users to aquifer framework datasets",
+        "The viewer also highlights aquifer framework datasets developed through the National Hydrologic Geospatial Fabric (NHGF). These standardized geospatial products provide additional context beyond the original Atlas boundaries and support groundwater investigations, water-availability assessments, and geospatial analyses.",
+        "By integrating aquifer boundaries with framework products and associated publications, the viewer helps users discover resources that support scientific investigations and water-resource management.",
+        "Building a growing gateway to groundwater information",
+        "As additional datasets and spatial products are developed through ongoing NHGF efforts, they will be incorporated into the application. This flexible design allows the viewer to expand over time, improving access to groundwater information and strengthening connections among related USGS products.",
+        "Supporting groundwater science and resource management",
+        "By bringing together aquifer boundaries, framework products, and supporting resources, the Principal Aquifer Viewer helps scientists, resource managers, and other stakeholders better understand groundwater systems across the United States. The application's national perspective supports ongoing efforts to advance groundwater science, inform water-resource assessments, and improve awareness of available USGS data and products."
+      ],
+      "vocabulary": [
+        {
+          "term": "aquifer",
+          "meaning": "含水层",
+          "context": "principal aquifers supply groundwater"
+        },
+        {
+          "term": "permeable",
+          "meaning": "可渗透的",
+          "context": "saturated permeable material"
+        },
+        {
+          "term": "potable",
+          "meaning": "可饮用的",
+          "context": "a source of potable water"
+        },
+        {
+          "term": "framework",
+          "meaning": "框架；基础结构",
+          "context": "aquifer framework datasets"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A principal aquifer is a regionally extensive aquifer or aquifer system that has the potential to be used as a source of potable water.",
+          "structure": "that 引导定语从句修饰 aquifer system；to be used 为被动不定式。",
+          "translation": "主要含水层是区域范围广、具有作为饮用水水源潜力的含水层或含水系统。"
+        },
+        {
+          "text": "By bringing related resources together, the application helps users better understand the geologic and hydrologic framework of major groundwater systems.",
+          "structure": "By doing 表示方式；help 后接宾语和不带 to 的不定式。",
+          "translation": "通过汇集相关资源，该应用帮助用户更好地理解主要地下水系统的地质与水文框架。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "rely on",
+          "meaning": "依赖；依靠"
+        },
+        {
+          "phrase": "bring together",
+          "meaning": "汇集；整合"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What problem does the Principal Aquifer Viewer address?",
+          "answer": "Groundwater boundaries, datasets, and supporting information had been scattered across many publications and releases.",
+          "explanation": "新工具把分散的资料集中在一个互动应用中。"
+        },
+        {
+          "question": "Who can use the viewer?",
+          "answer": "Scientists, water managers, GIS professionals, educators, and anyone interested in groundwater systems.",
+          "explanation": "文章列出了专业与公众用户。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-nih-teen-survey",
+      "date": "2026-12-19",
+      "title": "U.S. Teens Continue to Abstain From Drug Use at Historically High Levels, Annual Survey Finds",
+      "titleZh": "调查显示美国青少年戒除药物使用仍处历史高位",
+      "author": "National Institutes of Health (NIH)",
+      "publisher": "NIH",
+      "publishedAt": "2026-12-11",
+      "level": "standard",
+      "category": "Health",
+      "summaryZh": "一项 NIH 支持的全国调查显示，青少年酒精、大麻和尼古丁使用率仍处低位；与此同时，各年级学生每天饮用能量饮料的比例五年来有所上升。",
+      "license": "Public domain NIH.gov text unless otherwise noted",
+      "rightsNote": "NIH 网站政策说明，NIH.gov 内容通常属于公共领域，除非页面另有标注；署名 NIH。只保留新闻稿正文，未复制图片或原文链接。",
+      "body": [
+        "Survey also shows teen use of energy drinks on the rise.",
+        "According to a nationally representative survey supported by the National Institutes of Health (NIH), abstention from substance use among teenagers remains at historically high levels, continuing a trend seen since 2021. These findings come from the 2026 Monitoring the Future study, an annual survey of drug use behaviors, attitudes, and beliefs among eighth, 10th, and 12th graders. Surveys have been carried out annually since 1975 by researchers at the University of Michigan, Ann Arbor.",
+        "Abstention from substance use is indicated by no use of alcohol, cannabis, or nicotine. Compared to last year, current (past 30-day) and lifetime abstinence remained stable at or near all-time highs for all grades. There was also a statistically significant five-year increase in both current and lifetime abstinence among 10th and 12th graders.",
+        "A sharp decline in most substance use had been observed starting in 2021, largely attributed to pandemic-era shutdowns during which teens had less contact with peers, greater parental oversight, and less access to substances. Substance use showed little to no sign of a post-pandemic rebound in 2026.",
+        "The survey also examined youth behaviors beyond substance use. Students across all grades reported an increase in daily use of energy drinks over the last five years. In addition, gambling among 12th graders in the past 12 months, which was assessed for the first time in 2025, showed statistically significant declines in 2026.",
+        "“It’s extremely encouraging that teen drug use has remained at the low levels established in 2021,” said Nora D. Volkow, M.D., director of NIH’s National Institute on Drug Abuse (NIDA). “At the same time, this survey underscores how important it is to keep learning about changes in teen behavior and what they mean for young people’s health and well-being so interventions can be developed before they’re needed.”",
+        "The goal of the survey is to study changes in beliefs, attitudes, and behaviors of young people in the U.S. over time. Students self-report substance use over various timeframes, including the past 30 days, past 12 months, and their lifetimes. The study also monitors students’ perception of risk, perception of availability, and disapproval of use for a range of different substances.",
+        "The researchers collected surveys from 21,368 students enrolled across 269 public and private schools nationwide in the spring of 2026. Students took the web-based survey in school on a tablet or computer.",
+        "Key findings from the 2026 survey include:",
+        "• Abstaining from, or not using, marijuana, alcohol, and nicotine remained stable at or near all-time highs for all grades. Current abstinence was reported by 91% of eighth graders, 83% of 10th graders, and 70% of 12th graders, and lifetime abstinence was reported by 75%, 63%, and 46% of eighth, 10th, and 12th graders, respectively.",
+        "• Alcohol use significantly decreased among 10th graders, with 20% reporting they had used it in the past 12 months. Reported use among eighth graders and 12th graders remained stable, with 10% of eighth graders and 38% of 12th graders reporting use in the past 12 months.",
+        "• Cannabis use significantly decreased among 12th graders, with 21% reporting use in the past 12 months. Reported use among eighth and 10th graders remained stable, with 8% of eighth graders and 14% of 10th graders reporting use in the past 12 months. Of note, 2% of eighth graders, 4% of 10th graders (a decrease from last year), and 7% of 12th graders reported use of cannabis products made from hemp, which include intoxicating products such as delta-8-tetrahydrocannabinol, in the past 12 months.",
+        "• Cannabis vaping remained stable among all grades, with 5% of eighth graders, 9% of 10th graders, and 14% of 12th graders reporting use in the past 12 months.",
+        "• Nicotine vaping remained stable among all grades, with 8% of eighth graders, 13% of 10th graders, and 18% of 12th graders reporting use in the past 12 months.",
+        "• Nicotine pouch use remained stable among all grades, with 1% of eighth graders, 4% of 10th graders, and 5% of 12th graders reporting use in the past 12 months.",
+        "• Cigarette smoking in the past 12 months remained stable among all grades, with 2% of eighth graders, 3% of 10th graders, and 9% of 12th graders reporting use in the past 12 months.",
+        "• Daily use of energy drinks or shots increased for students in all grades over the last five years, with 19% of eighth graders, 22% of 10th graders, and 23% of 12th graders reporting drinking one or more daily.",
+        "• Among 12th graders in 2026, 16% reported gambling for money in the last 12 months, and 4% reported internet sports betting at least twice per month in the last 12 months. Both were significant declines from 2025.",
+        "“The five-year rise in use of energy drinks is worth noting, and we will continue to monitor that,” said Richard A. Miech, Ph.D., who leads the survey research team at the University of Michigan. “The record-high levels of abstinence in 2026 lay the foundation for a healthier generation. Adolescents who avoid substance use during these formative years are much better positioned to enter adulthood free from addiction and to remain so throughout their lives.”",
+        "The 2026 survey results are available online from the University of Michigan."
+      ],
+      "vocabulary": [
+        {
+          "term": "abstention",
+          "meaning": "戒除；不参与",
+          "context": "abstention from substance use"
+        },
+        {
+          "term": "nationally representative",
+          "meaning": "具有全国代表性的",
+          "context": "a nationally representative survey"
+        },
+        {
+          "term": "oversight",
+          "meaning": "监督；监管",
+          "context": "greater parental oversight"
+        },
+        {
+          "term": "statistically significant",
+          "meaning": "具有统计学显著性的",
+          "context": "statistically significant declines"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Compared to last year, current and lifetime abstinence remained stable at or near all-time highs for all grades.",
+          "structure": "Compared to 为过去分词短语作状语；主语为两个并列名词短语。",
+          "translation": "与去年相比，各年级当前和终身戒除比例保持稳定，接近或达到历史最高水平。"
+        },
+        {
+          "text": "Students self-report substance use over various timeframes, including the past 30 days, past 12 months, and their lifetimes.",
+          "structure": "主句一般现在时；including 引出举例。",
+          "translation": "学生会自我报告不同时间范围内的物质使用情况，包括过去 30 天、过去 12 个月和终身情况。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "at or near an all-time high",
+          "meaning": "处于或接近历史最高水平"
+        },
+        {
+          "phrase": "show little sign of",
+          "meaning": "几乎没有……的迹象"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What trend did the survey find in teen substance use?",
+          "answer": "Abstinence from alcohol, cannabis, and nicotine remained near record highs, and use showed little sign of a post-pandemic rebound.",
+          "explanation": "文章强调总体低使用率持续稳定。"
+        },
+        {
+          "question": "Which daily behavior increased over five years?",
+          "answer": "Daily energy-drink use increased among students in all three grade levels.",
+          "explanation": "这是调查中与戒除趋势并列的一项发现。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-cdc-measles-definition",
+      "date": "2026-12-19",
+      "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
+      "titleZh": "CDC 为麻疹相关死亡采用全国统一定义",
+      "author": "CDC Media Relations",
+      "publisher": "Centers for Disease Control and Prevention",
+      "publishedAt": "2026-12-11",
+      "level": "standard",
+      "category": "Public Health",
+      "summaryZh": "CDC 宣布采用标准化的麻疹相关死亡定义，并将 2026 年相关死亡统计从 13 例更新为 17 例，以改善各州监测口径的一致性。",
+      "license": "Public domain CDC website material unless otherwise noted",
+      "rightsNote": "CDC 说明其网站大部分信息属于公共领域；注明 CDC 为来源，并注明该材料可在 CDC 网站免费获取。只保留发布正文，未复制媒体联系人或原文链接。",
+      "body": [
+        "ATLANTA — CDC today announced the implementation of a standardized national definition for measles-associated deaths, advancing its efforts to strengthen the accuracy, consistency, and transparency of measles surveillance across the U.S.",
+        "“When I learned there was no national definition for measles-associated deaths, I asked CSTE to develop one. I wanted every state and jurisdiction to have a common and transparent standard,” said CDC Director Dr. Erica Schwartz. “I thank the epidemiologists who did the work to develop it. Secretary Kennedy and I remain committed to stopping these outbreaks, protecting families, and restoring U.S. measles elimination status.”",
+        "CDC updated its 2026 count of measles-associated deaths from 13 to 17 after states reaffirmed that all 17 deaths met the criteria.",
+        "The standardized approach will support measles response efforts by:",
+        "• helping public health officials identify and review deaths using shared criteria,",
+        "• maintaining a more consistent surveillance database, and",
+        "• communicating mortality information more clearly to public health partners, policymakers, healthcare providers, and the public.",
+        "The full Council of State and Territorial Epidemiologists (CSTE) definition can be found here."
+      ],
+      "vocabulary": [
+        {
+          "term": "standardized",
+          "meaning": "标准化的；统一的",
+          "context": "a standardized national definition"
+        },
+        {
+          "term": "surveillance",
+          "meaning": "监测；监督",
+          "context": "measles surveillance across the U.S."
+        },
+        {
+          "term": "reaffirm",
+          "meaning": "再次确认；重申",
+          "context": "states reaffirmed that all 17 deaths met the criteria"
+        },
+        {
+          "term": "criteria",
+          "meaning": "标准；准则",
+          "context": "using shared criteria"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "CDC updated its 2026 count of measles-associated deaths from 13 to 17 after states reaffirmed that all 17 deaths met the criteria.",
+          "structure": "after 引导时间状语从句；that 引导 reaffirmed 的宾语从句。",
+          "translation": "各州再次确认 17 例死亡均符合标准后，CDC 将 2026 年麻疹相关死亡统计从 13 例更新为 17 例。"
+        },
+        {
+          "text": "The standardized approach will support measles response efforts by helping public health officials identify and review deaths using shared criteria.",
+          "structure": "by doing 表示方式；using 短语作方式状语。",
+          "translation": "这一标准化方法将通过帮助公共卫生官员按统一标准识别和审查死亡病例来支持麻疹应对工作。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "meet the criteria",
+          "meaning": "符合标准"
+        },
+        {
+          "phrase": "advance efforts to",
+          "meaning": "推动……方面的工作"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why did CDC introduce a national definition?",
+          "answer": "A shared definition can make death reviews, surveillance records, and public communication more accurate and consistent.",
+          "explanation": "这是建立统一口径的主要目的。"
+        },
+        {
+          "question": "What changed in the 2026 count?",
+          "answer": "The count increased from 13 to 17 after states confirmed all 17 met the criteria.",
+          "explanation": "更新来自州级复核确认。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-usda-wyoming-drought",
+      "date": "2026-12-19",
+      "title": "USDA Offers Disaster Assistance to Agricultural Producers in Wyoming Impacted by Drought",
+      "titleZh": "美国农业部为受旱灾影响的怀俄明州农业生产者提供援助",
+      "author": "Farm Service Agency, U.S. Department of Agriculture",
+      "publisher": "U.S. Department of Agriculture",
+      "publishedAt": "2026-12-15",
+      "level": "standard",
+      "category": "Agriculture",
+      "summaryZh": "美国农业部介绍了怀俄明州干旱后可申请的牧草、蜂业、树木、贷款、风险管理和土地恢复项目，并提醒生产者关注申请期限和损失申报。",
+      "license": "U.S. Government work; USDA/FSA agency-authored release, public domain in the United States",
+      "rightsNote": "署名 USDA Farm Service Agency。该稿为联邦农业部门新闻稿；美国农业部说明员工履职作品属于公共领域。项目链接文字保留为纯文本，未复制链接地址。",
+      "body": [
+        "Agricultural operations in Wyoming have been significantly impacted by recent drought. The U.S. Department of Agriculture (USDA) has technical and financial assistance available to help farmers and livestock producers recover from this adverse weather event.",
+        "“USDA has a suite of programs to support farmers and ranchers as they recover from natural disasters,” said Farm Production and Conservation Under Secretary Richard Fordyce. “I encourage impacted producers to contact their local USDA Service Center to report losses and learn more about program options available to assist in their recovery from crop, land, infrastructure, and livestock losses and damages.”",
+        "USDA Disaster Assistance",
+        "Livestock producers who suffered grazing losses for covered livestock due to drought on privately owned or cash leased land may be eligible for the 2026 Livestock Forage Disaster Program (LFP). To participate in LFP, producers must own, cash or share lease, or contract grow eligible livestock; provide pasture or grazing land to eligible livestock on the beginning date of the qualifying drought; and certify that they suffered a grazing loss due to drought. USDA’s Farm Service Agency (FSA) maintains a list of counties eligible for LFP and makes updates each Thursday.",
+        "Producers who have a risk in the pasture or hay crop must have an acreage report for all grazing land for which a grazing loss is claimed. The next deadline for annual acreage reporting in Wyoming is July 15, 2027. LFP applicants who lease acres must be able to support their application with either a written lease or an Annual Lease Certification (form CCC-855).",
+        "Producers must submit an LFP application for payment and supporting documentation no later than March 1, 2027, for 2026 losses.",
+        "Meanwhile, the Emergency Assistance for Livestock, Honeybees, and Farm-Raised Fish Program (ELAP) provides eligible producers with compensation for feed and grazing losses. ELAP can also help offset the above normal economic impacts of transporting livestock to feed or hauling feed and water to sustain livestock through these disaster conditions.",
+        "ELAP also assists commercial apiarists who experience a loss of feed due to drought conditions that may need to purchase short-term feed to sustain the honeybees until additional natural feedstock becomes available. For ELAP, producers are required to complete a notice of loss and submit an application for payment to their local FSA office no later than March 1, 2027, for 2026 calendar year losses.",
+        "Additionally, eligible orchardists and nursery tree growers may be eligible for cost-share assistance through the Tree Assistance Program (TAP) to replant or rehabilitate eligible trees, bushes or vines.",
+        "TAP complements the Noninsured Crop Disaster Assistance Program (NAP) or crop insurance coverage, which covers the crop but not the plants or trees in all cases. For TAP, a program application must be filed within 90 days of the disaster event or the date when the loss of the trees, bushes or vines is apparent.",
+        "“Impacted producers should timely report all crop, livestock and farm infrastructure damages and losses to their local FSA county office as soon as possible,” said Jodene Johnson, Deputy State Executive Director for FSA in Wyoming. “As you evaluate your operation, take time to gather important documents you may need to get assistance, including farm records, herd inventory, receipts and pictures of damages or losses.”",
+        "FSA also offers a variety of direct and guaranteed farm loans, including operating and emergency farm loans, to producers unable to secure commercial financing. Producers in counties with a primary or contiguous disaster designation may be eligible for low interest emergency loans to help them recover from production and physical losses.",
+        "Loans can help producers replace essential property, purchase inputs like livestock, equipment, feed and seed, cover family living expenses or refinance farm-related debts and other needs.",
+        "Additionally, FSA offers several loan servicing options available for borrowers who are unable to make scheduled payments on their farm loan programs debt to the agency because of reasons beyond their control.",
+        "Risk Management",
+        "Producers with NAP coverage, including native grass for grazing, should report crop damage to their local FSA office and must file a Notice of Loss (CCC-576) within 15 days of the loss becoming apparent, except for hand-harvested crops, which should be reported within 72 hours.",
+        "Producers with risk protection through Federal Crop Insurance should report crop damage to their crop insurance agent within 72 hours of discovering damage and be sure to follow up in writing within 15 days.",
+        "“Crop insurance and other USDA risk management options are offered to help producers manage risk because we never know what nature has in store for the future,” said Pat Swanson, USDA’s Risk Management Agency (RMA) Administrator. “Disasters can be trying for producers, and they should stay in close contact with their crop insurance agent. Producers can be assured that the Approved Insurance Providers, loss adjusters and agents are experienced and well-trained in handling these types of events.”",
+        "Conservation",
+        "For drought recovery, FSA’s Emergency Conservation Program (ECP) can help farmers and ranchers implement emergency water conservation measures including watering systems for livestock and existing irrigation systems for orchards and vineyards. Emergency Forest Restoration Program (EFRP) can assist landowners and nonindustrial private forest stewards with financial assistance to restore nonindustrial private forests.",
+        "For both ECP and EFRP, farmers and ranchers should check with their local FSA office to find out about sign-up periods, which are set by the FSA County Committee.",
+        "Outside of the primary nesting season, emergency and non-emergency haying and grazing of Conservation Reserve Program (CRP) acres may be authorized to provide relief to livestock producers in areas affected by a severe drought.",
+        "During the primary nesting season, emergency grazing of CRP is authorized at a 50% reduction of normal carrying capacity when a county triggers for the Livestock Forage Disaster Program (LFP) due to a qualifying drought. Additionally, non-emergency grazing can also be requested during the primary nesting season. Producers interested in haying or grazing of CRP acres should contact their county FSA office to determine eligibility.",
+        "USDA’s Natural Resources Conservation Service (NRCS) can help farmers make their operation more resilient in the face of drought in future years. Through conservation planning and practices that will improve soil health and water conservation, farmers can reduce future crop loss due to drought and enhance resiliency. Financial help for implementing conservation practices may be available through the Environmental Quality Incentives Program.",
+        "Long-term damage from drought can include forage production loss in pastures and fields and increased wind erosion on crop fields not protected with soil health practices. Producers can visit their local USDA Service Center to learn more about these impacts, potential recovery tactics and how to take steps to make their land more resilient to drought in the future.",
+        "“At USDA, we serve as a partner to help landowners with their resiliency and recovery efforts,” said Hans Hunt, NRCS Assistant Chief for the West Region, which includes Wyoming. “Our staff will work one-on-one with landowners to make assessments of the damages and the means for effective recovery of the land and resources.”",
+        "U.S. Drought Monitor",
+        "The U.S. Drought Monitor (USDM) is an online, weekly map showing the location, extent, and severity of drought across the United States. The USDM provides producers with the latest information about drought conditions where they live, enabling producers to best respond and react to a drought as it develops or lingers.",
+        "USDA uses the Drought Monitor to determine a producer’s eligibility for certain drought assistance programs, like LFP and Emergency Haying or Grazing on CRP acres. Additionally, FSA uses the Drought Monitor to trigger and “fast track” Secretarial Disaster Designations, providing producers impacted by drought access to emergency loans to assist with credit needs.",
+        "The USDM incorporates varying data including rain, snow, temperature, streamflow, reservoir levels, soil moisture, etc. as well as first-hand information submitted from on-the-ground sources such as photos, descriptions and experiences.",
+        "More Information",
+        "Additional USDA disaster assistance information can be found on farmers.gov, including USDA resources specifically for producers impacted by drought. Those resources include the Disaster Assistance Discovery Tool, Disaster-at-a-Glance fact sheet, Loan Assistance Tool, and Natural Disasters and Crop Insurance fact sheet. For FSA and NRCS programs, producers should contact their local USDA Service Center.",
+        "For assistance with a crop insurance claim, producers and landowners should contact their crop insurance agent."
+      ],
+      "vocabulary": [
+        {
+          "term": "eligible",
+          "meaning": "符合资格的",
+          "context": "eligible producers with compensation"
+        },
+        {
+          "term": "grazing",
+          "meaning": "放牧；牧草采食",
+          "context": "grazing losses due to drought"
+        },
+        {
+          "term": "contiguous",
+          "meaning": "相邻的；接壤的",
+          "context": "a primary or contiguous disaster designation"
+        },
+        {
+          "term": "resiliency",
+          "meaning": "恢复力；韧性",
+          "context": "resiliency and recovery efforts"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Producers in counties with a primary or contiguous disaster designation may be eligible for low interest emergency loans.",
+          "structure": "with 短语作后置定语修饰 counties；may be eligible 表示可能符合资格。",
+          "translation": "被列为主要受灾县或相邻受灾县的生产者，可能有资格申请低息紧急贷款。"
+        },
+        {
+          "text": "Through conservation planning and practices that will improve soil health and water conservation, farmers can reduce future crop loss.",
+          "structure": "Through 短语表示方式；that 引导定语从句修饰 practices。",
+          "translation": "通过保护规划和改善土壤健康及水资源保护的做法，农民可以减少未来的作物损失。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "be eligible for",
+          "meaning": "有资格获得"
+        },
+        {
+          "phrase": "file a notice of loss",
+          "meaning": "提交损失申报"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What kinds of help does the USDA release describe?",
+          "answer": "It describes disaster payments, farm loans, crop-risk reporting, conservation programs, and long-term drought recovery support.",
+          "explanation": "文章涵盖短期救济和长期土地恢复。"
+        },
+        {
+          "question": "What deadline applies to 2026 Livestock Forage Disaster Program claims?",
+          "answer": "Applications and supporting documents are due by March 1, 2027.",
+          "explanation": "这是文中对 2026 年损失列出的申请期限。"
         }
       ]
     },
@@ -178,492 +706,6 @@
           "question": "Why can DraGNS use passive cooling?",
           "answer": "Titan is so cold that convection can cool its high-purity germanium detectors without an electromechanical cryocooler.",
           "explanation": "土卫六接近零下 179 摄氏度，低温帮助设备简化冷却系统。"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-hubble-supernova",
-      "date": "2026-12-19",
-      "title": "NASA’s Hubble Catches an Exploding Star",
-      "titleZh": "哈勃望远镜捕捉到一颗爆炸恒星",
-      "author": "NASA Hubble Mission Team",
-      "publisher": "NASA Science",
-      "publishedAt": "2026-12-16",
-      "level": "standard",
-      "category": "Astronomy",
-      "summaryZh": "哈勃望远镜重新观测了超新星 2023ONO 所在的螺旋星系。通过比较爆发前后图像，研究人员希望更准确地测量超新星亮度，并改进对宇宙膨胀速度的估算。",
-      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
-      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
-      "body": [
-        "This new image from NASA’s Hubble Space Telescope builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-        "The observation is part of General Observer Program 17410, which takes advantage of the multiwavelength coverage of Hubble’s instruments to look at exploding stars in different types of light. Called Type Ia supernovae, these exploding stars serve as reliable distance markers (or “standard candles”) that astronomers use to measure the Hubble Constant.",
-        "Because scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far away it is.",
-        "In this program, Hubble is observing 100 supernovae in ultraviolet, visible, and infrared light to help astronomers separate the effects of the galaxy’s dust from the true color, and in turn, true brightness, of the supernova. The goal is to make these stellar explosions more reliable tools for measuring the expansion of the universe.",
-        "This image shows an edge-on view of spiral galaxy ESO 480-G11 with Type Ia supernova 2023ONO—the small blue dot below the galaxy’s bright center. Hubble revisited the galaxy after the supernova faded, providing a reference image that lets astronomers subtract the galaxy’s light from the supernova and measure its true color."
-      ],
-      "vocabulary": [
-        {
-          "term": "expansion rate",
-          "meaning": "膨胀速率",
-          "context": "measuring the expansion rate of the universe"
-        },
-        {
-          "term": "supernova",
-          "meaning": "超新星",
-          "context": "Type Ia supernovae serve as reliable distance markers"
-        },
-        {
-          "term": "apparent brightness",
-          "meaning": "视亮度；观测到的亮度",
-          "context": "compare actual brightness to apparent brightness"
-        },
-        {
-          "term": "reference image",
-          "meaning": "参照图像",
-          "context": "providing a reference image after the supernova faded"
-        }
-      ],
-      "sentences": [
-        {
-          "text": "Because scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far away it is.",
-          "structure": "Because 引导原因状语从句；主句含 compare A to B 和 to measure 目的状语。",
-          "translation": "由于科学家知道这类超新星的实际亮度，他们可以将其与图像中的视亮度比较，从而测量它有多远。"
-        },
-        {
-          "text": "Hubble revisited the galaxy after the supernova faded, providing a reference image that lets astronomers subtract the galaxy’s light from the supernova and measure its true color.",
-          "structure": "after 引导时间状语从句；providing 为结果状语；that 引导定语从句。",
-          "translation": "超新星变暗后，哈勃再次观测了这个星系，提供了参照图像，使天文学家能够扣除星系本身的光并测量超新星的真实颜色。"
-        }
-      ],
-      "expressions": [
-        {
-          "phrase": "build on a legacy",
-          "meaning": "在长期积累的成果基础上继续发展"
-        },
-        {
-          "phrase": "serve as a standard candle",
-          "meaning": "充当标准烛光（用已知亮度测距的天体）"
-        }
-      ],
-      "questions": [
-        {
-          "question": "Why are Type Ia supernovae useful to astronomers?",
-          "answer": "Their known actual brightness lets astronomers compare it with apparent brightness to estimate distance.",
-          "explanation": "亮度差异可以帮助确定天体距离。"
-        },
-        {
-          "question": "Why did Hubble revisit the galaxy after the supernova faded?",
-          "answer": "The later image provides a reference for separating the galaxy’s light from the supernova’s light.",
-          "explanation": "扣除星系背景光有助于测量超新星的真实颜色和亮度。"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-hubble-galactic-bulge",
-      "date": "2026-12-19",
-      "title": "NASA’s Hubble Views Ocean of Stars in Groundwork for Roman",
-      "titleZh": "哈勃拍摄银河中心星海，为罗曼望远镜观测做准备",
-      "author": "NASA Hubble Mission Team",
-      "publisher": "NASA Science",
-      "publishedAt": "2026-11-25",
-      "level": "advanced",
-      "category": "Astronomy",
-      "summaryZh": "哈勃对银河系中央隆起区域进行高分辨率观测，为即将开展的罗曼望远镜巡天建立参照。两台望远镜的数据可帮助研究者识别恒星、寻找系外行星，并理解银河系的演化。",
-      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
-      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
-      "body": [
-        "An expanse of stars gleams in a rainbow of colors in these NASA Hubble Space Telescope images of the Milky Way. The images focus on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations as they seek to characterize the stars and search for exoplanets in this busy region of our galaxy.",
-        "Astronomers study the Milky Way’s galactic bulge because it holds nearly a quarter of the galaxy’s stellar mass, and its proximity allows them to examine the region in greater detail. Although we can see the glow from these crowded spheres of stars in other galaxies, they are too jam-packed and far away to resolve individual stars. By studying the Milky Way’s galactic bulge, researchers hope to find new planets and better understand how galaxies form, evolve, and interact over billions of years.",
-        "Hubble views the universe primarily in ultraviolet, visible, and near-infrared light, while Roman collects data in near-infrared light and some visible light. Because researchers wish to compare Hubble’s observations to future Roman observations, Hubble looked at the region in wavelengths that overlap with Roman’s areas of sensitivity, the red end of the visible spectrum and near-infrared wavelengths.",
-        "Hubble’s high resolution allows its instruments to collect data on the brightness, ages, composition, and motion of stars over time. With this knowledge, astronomers can search for potential exoplanets, determine the location of black holes or dark matter, and better understand our galaxy’s environment and evolution.",
-        "A key component of Roman’s future observations is the search for exoplanets by capturing microlensing events, a type of gravitational lensing that occurs when light from a more distant object is magnified and distorted by the mass of a closer object along the line of sight. The way light from the distant star is distorted and magnified can reveal clues to the nature of the foreground star and any planets it may have.",
-        "Hubble's observations will help characterize stars in the region before they undergo a lensing event. Months or years in the future, when Roman captures a microlensing event, researchers can compare Hubble data to Roman data of the event, making it easier to interpret. These microlensing events are on a much smaller scale, that of stars and planets, than larger gravitational lenses that occur around galaxies and galaxy clusters.",
-        "Over Hubble’s lifetime, it has observed our galaxy’s central bulge many times. These legacy surveys include the WFC3 Galactic Bulge Treasury Program that used Hubble’s Wide Field Camera 3 to study the brightness, precise positions, and motions of stars in this congested part of our galaxy. It also includes the Sagittarius Window Eclipsing Extrasolar Planet Search (SWEEPS) that used Hubble’s Advanced Camera for Surveys to look at 180,000 stars in the bulge of our galaxy. These new observations come from an observing program designed to aid Roman in its search for exoplanets, black holes, neutron stars, and more. The data also adds to Hubble’s continuing legacy of high-precision observations of stars in the galactic bulge."
-      ],
-      "vocabulary": [
-        {
-          "term": "galactic bulge",
-          "meaning": "银河系中央隆起",
-          "context": "a densely packed, spherical region of stars"
-        },
-        {
-          "term": "resolve",
-          "meaning": "分辨；解析",
-          "context": "too far away to resolve individual stars"
-        },
-        {
-          "term": "microlensing",
-          "meaning": "微引力透镜效应",
-          "context": "search for exoplanets by capturing microlensing events"
-        },
-        {
-          "term": "foreground",
-          "meaning": "前景的；位于较近处的",
-          "context": "the nature of the foreground star"
-        }
-      ],
-      "sentences": [
-        {
-          "text": "Although we can see the glow from these crowded spheres of stars in other galaxies, they are too jam-packed and far away to resolve individual stars.",
-          "structure": "Although 让步状语从句；too...to... 表示“太……以至于不能……”。",
-          "translation": "虽然我们能看到其他星系中这些密集恒星群发出的光，但它们过于拥挤且距离太远，无法分辨单颗恒星。"
-        },
-        {
-          "text": "The way light from the distant star is distorted and magnified can reveal clues to the nature of the foreground star and any planets it may have.",
-          "structure": "The way 作主语；is distorted and magnified 为并列被动；can reveal 谓语。",
-          "translation": "远处恒星的光被扭曲和放大的方式，可以揭示前景恒星及其可能拥有的行星的特征。"
-        }
-      ],
-      "expressions": [
-        {
-          "phrase": "in greater detail",
-          "meaning": "更详细地"
-        },
-        {
-          "phrase": "lay the groundwork for",
-          "meaning": "为……打基础"
-        }
-      ],
-      "questions": [
-        {
-          "question": "Why are Hubble’s observations useful for Roman’s future survey?",
-          "answer": "They provide high-resolution measurements of stars in the same region, helping researchers interpret Roman’s later observations.",
-          "explanation": "先建立恒星特征参照，后续更容易解释罗曼望远镜发现的变化。"
-        },
-        {
-          "question": "How can a microlensing event help reveal an exoplanet?",
-          "answer": "A foreground object magnifies and distorts light from a more distant star, and the pattern can reveal clues about the foreground star and its planets.",
-          "explanation": "文章解释了微引力透镜如何让行星线索体现在光线变化中。"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-nasa-citizen-science-authors",
-      "date": "2026-12-19",
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "titleZh": "超过一千名 NASA 志愿者参与署名科学论文",
-      "author": "NASA Science Editorial Team",
-      "publisher": "NASA Science",
-      "publishedAt": "2026-12-10",
-      "level": "standard",
-      "category": "Citizen Science",
-      "summaryZh": "NASA 统计显示，超过一千名公民科学项目志愿者与研究团队共同发表了同行评审论文。文章介绍了参与 NASA 公民科学、与研究人员合作并逐步参与论文写作的方法。",
-      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
-      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
-      "body": [
-        "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like:",
-        "Spotting comets, gamma-ray bursts, and brown dwarfs in data collected by space telescopes.",
-        "Observing auroras, sprites, and noctilucent clouds from here on Earth.",
-        "Using their backyard telescopes to gather data on exoplanets or their cell phones to report mosquito breeding habitat.",
-        "Using their ham radios to study Earth’s ionosphere.",
-        "And all of them saw their passion and dedication translated into lasting contributions to the scientific literature that will inform generations of researchers to come.",
-        "Explore these frequently asked questions and discover how you, too, can be a part of scientific discovery and become a co-author.",
-        "Why do peer-reviewed research papers matter?",
-        "When scientists make a discovery, they write up the details of their research and its results in a manuscript and submit it to a scientific journal. The journal’s editors subject the manuscript to the ‘peer-review’ process, in which they invite other scientists to verify and validate the methods used and the novelty and importance of the results. Peer-reviewed research papers are the primary way scientists document what they discover or learn and share it with each other and the world.",
-        "Once a paper passes the peer-review process, it is published where other scientists can read it, criticize it, and build on it.",
-        "Contributing to published scientific literature is an important and celebrated part of a scientific career – for PhD scientists and citizen scientists alike. A list of published papers is the core of any scientist’s resume, and any budding scientist’s first publication is widely considered a milestone worth celebrating. Three cheers for each and every one of the over 1000 published citizen science project volunteers!",
-        "How can I get involved in writing a scientific paper through NASA citizen science?",
-        "Don't email NASA directly to ask for help writing a paper. We're already flooded with requests. There's a better way.",
-        "First, find a project that interests you. In the words of citizen scientist Michael Primm, “pick one or more projects that appeal to you, and try them out for size. If you don’t like them, try other ones.” Once you have a project you like, do the task frequently enough to get comfortable and confident. Read all the project material you can, including any frequently asked questions and blog posts the team may have written.",
-        "Many of the extraordinary breakthroughs in these projects come from participants noticing patterns in the data that are unusual – you can’t do this unless you’ve developed a good sense of what’s “normal.”",
-        "“Find a project where you can communicate directly with the scientists involved,” said Marc Kuchner, citizen science officer, NASA Headquarters in Washington. “That way, you can get the coaching and mentorship you need to learn the paper-writing process.” A good place to start is with the projects listed on NASA’s publications by citizen scientists page, since these projects have track records of involving volunteers in papers.",
-        "“After you’ve followed the instructions and participated in a project, it’s all about asking questions!” said Kuchner. “Ask other participants first, and read the project’s FAQ and Research pages. Dig into scientific journal articles, if you can. Before long, you’ll find yourself with a novel and meaningful question nobody knows the answer to. Then you’ll have an excellent reason to start a conversation with the science team.”",
-        "Second, look for ways to interact with project scientists and teams and stay informed and involved. Many NASA citizen science project teams have regular calls or meetings with participants. They also sometimes give participants the option to sign up for an email list, through which they share additional opportunities to interact with the scientists leading the projects.",
-        "“Don’t be afraid to ask for help, either from your fellow citizen scientists or even the pros of the project you're working on,” said citizen scientist Les Hamlet, co-author of three papers and counting.",
-        "NASA partner SciStarter also hosts a series of Do NASA Science Live virtual events, which offer another way to meet scientists. These events, held roughly once a month, feature experts from NASA citizen science projects who are eager to interact with volunteers. NASA-hosted citizen-science projects also have virtual bulletin boards that can facilitate discussions with the science team. You can reach out to a science team by finding its team page; remember that teams are busy, so do your homework first by reading the project materials.",
-        "NASA volunteer Michiharu Hyogo offered some tips to help others get started on the journey toward becoming a published author. There are also numerous online resources and guides for anyone new to writing scientific papers.",
-        "What if I’m still a student? Can I get involved in writing a paper?",
-        "Yes, the same advice above applies to students. There’s no better way to explore whether or not you’d like to pursue a career in science or a new scientific field of study than to do the work of a scientist and get involved in the process of publishing your findings. If you become a published co-author, you’ll also have the added advantage of listing your publication on your resume for internship, undergraduate, or graduate school applications.",
-        "Several high school students and many undergraduate or graduate students have written papers with NASA citizen-science project teams, including Matteo Kimura, Emily Burns-Kaurin, Darcy Wenn, and Michaela B. Allen.",
-        "Ride the rollercoaster!",
-        "Science can be unpredictable, which can make writing papers feel like a roller-coaster ride at times. “Don't give up if your first try was not successful,” said published citizen scientist Michael Hunnekuhl. Most projects take years to produce results. Sometimes, nature doesn’t cooperate, and a science team must change directions instead of writing the paper they initially imagined. With 42 citizen-science projects online, NASA has plenty of room for your science ambitions.",
-        "Go to NASA Citizen Science, pick a project, and start your science journey today."
-      ],
-      "vocabulary": [
-        {
-          "term": "peer-reviewed",
-          "meaning": "经过同行评审的",
-          "context": "peer-reviewed research papers"
-        },
-        {
-          "term": "co-author",
-          "meaning": "共同署名作者",
-          "context": "volunteers have co-authored research papers"
-        },
-        {
-          "term": "novelty",
-          "meaning": "新颖性",
-          "context": "verify the methods and the novelty of the results"
-        },
-        {
-          "term": "mentor",
-          "meaning": "指导；辅导",
-          "context": "coaching and mentorship for the paper-writing process"
-        }
-      ],
-      "sentences": [
-        {
-          "text": "The journal’s editors subject the manuscript to the peer-review process, in which they invite other scientists to verify and validate the methods used and the novelty and importance of the results.",
-          "structure": "subject A to B 表示“使 A 经历 B”；in which 引导定语从句。",
-          "translation": "期刊编辑会让稿件接受同行评审，在这一过程中，他们邀请其他科学家核查所用方法以及研究结果的新颖性和重要性。"
-        },
-        {
-          "text": "There’s no better way to explore whether or not you’d like to pursue a career in science than to do the work of a scientist and get involved in the process of publishing your findings.",
-          "structure": "There’s no better way...than... 比较结构；whether or not 引导宾语从句。",
-          "translation": "要探索自己是否想从事科学事业，没有比亲自做科学研究并参与发表成果更好的方法。"
-        }
-      ],
-      "expressions": [
-        {
-          "phrase": "try it out for size",
-          "meaning": "先试试看是否适合自己"
-        },
-        {
-          "phrase": "build on",
-          "meaning": "在……基础上继续发展"
-        }
-      ],
-      "questions": [
-        {
-          "question": "What kinds of work have NASA citizen-science volunteers contributed to?",
-          "answer": "They have spotted objects in telescope data, observed atmospheric phenomena, collected exoplanet data, and used radios to study Earth’s ionosphere.",
-          "explanation": "文章开头列出志愿者参与研究的多种方式。"
-        },
-        {
-          "question": "What does the article recommend before contacting a project’s science team?",
-          "answer": "Read the project materials, FAQs, research pages, and related journal articles first, then ask focused questions.",
-          "explanation": "提前熟悉项目背景能帮助志愿者提出有价值的问题。"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-perseverance-radio",
-      "date": "2026-12-19",
-      "title": "NASA’s Perseverance Returns to Normal Radio Operations",
-      "titleZh": "NASA 毅力号火星车恢复正常无线电运行",
-      "author": "NASA Science Editorial Team",
-      "publisher": "NASA Science",
-      "publishedAt": "2026-12-11",
-      "level": "standard",
-      "category": "Space Exploration",
-      "summaryZh": "毅力号火星车的主 UHF 无线电经过检查和中继测试后于 12 月 9 日恢复正常使用。科学团队正准备分析新的岩石目标，备用电台仍可在需要时使用。",
-      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
-      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
-      "body": [
-        "After resuming use of its primary UHF radio, NASA’s Perseverance Mars rover now is planning new science activities.",
-        "Perseverance’s science operations were paused when its primary UHF radio, which sends data to Mars orbiters to relay to Earth, did not send the usual series of electronic ping “heartbeats” to its main computer. Following late-November checkouts, the backup UHF radio was cleared for limited use, allowing science operations to resume on Dec. 1. Limited use of the primary UHF resumed after engineers executed a full relay test with the primary UHF and NASA’s Mars Reconnaissance Orbiter on Dec. 3. Normal use began on Dec. 9.",
-        "The science team is preparing to grind away a small patch of the surface of a new rock target to analyze its composition. Scientists use these patches to study a rock’s mineral makeup and geological history before deciding whether to drill a core sample. The rover’s backup UHF radio, which it used in the interim, will still be available if needed.",
-        "Perseverance also received a command to send a symbolic message on Dec. 8 to NASA’s 2001 Mars Odyssey spacecraft, thanking it for more than 25 years of Mars exploration after the orbiter ceased operations the previous day."
-      ],
-      "vocabulary": [
-        {
-          "term": "relay",
-          "meaning": "转发；中继",
-          "context": "Mars orbiters relay data to Earth"
-        },
-        {
-          "term": "checkout",
-          "meaning": "检查；测试",
-          "context": "Following late-November checkouts"
-        },
-        {
-          "term": "composition",
-          "meaning": "组成；成分",
-          "context": "analyze a rock target’s composition"
-        },
-        {
-          "term": "interim",
-          "meaning": "过渡期间",
-          "context": "the backup UHF radio, which it used in the interim"
-        }
-      ],
-      "sentences": [
-        {
-          "text": "Following late-November checkouts, the backup UHF radio was cleared for limited use, allowing science operations to resume on Dec. 1.",
-          "structure": "Following 为介词，表示“在……之后”；allowing 为结果状语。",
-          "translation": "在 11 月下旬完成检查后，备用 UHF 无线电获准有限使用，使科学观测于 12 月 1 日恢复。"
-        },
-        {
-          "text": "Scientists use these patches to study a rock’s mineral makeup and geological history before deciding whether to drill a core sample.",
-          "structure": "before 引导时间状语；whether 引导 deciding 的宾语从句。",
-          "translation": "科学家利用这些磨蚀小块研究岩石的矿物组成和地质历史，然后再决定是否钻取岩芯样本。"
-        }
-      ],
-      "expressions": [
-        {
-          "phrase": "return to normal operations",
-          "meaning": "恢复正常运行"
-        },
-        {
-          "phrase": "in the interim",
-          "meaning": "在此期间；在过渡阶段"
-        }
-      ],
-      "questions": [
-        {
-          "question": "Why were Perseverance’s science operations paused?",
-          "answer": "Its primary UHF radio stopped sending the expected electronic heartbeat signals to the rover’s main computer.",
-          "explanation": "主无线电异常后，火星车切换到备用系统并暂停非必要活动。"
-        },
-        {
-          "question": "What will the science team do next?",
-          "answer": "It plans to abrade a small patch on a new rock target and study the rock before deciding whether to drill a core sample.",
-          "explanation": "分析磨出的表面区域有助于确定岩石成分和地质历史。"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-skyfall-wind-tunnel",
-      "date": "2026-12-19",
-      "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing",
-      "titleZh": "NASA SkyFall 火星直升机完成首轮风洞旋翼测试",
-      "author": "NASA Science Editorial Team",
-      "publisher": "NASA Science",
-      "publishedAt": "2026-12-16",
-      "level": "advanced",
-      "category": "Space Technology",
-      "summaryZh": "SkyFall 团队在低压风洞中测试火星直升机旋翼，模拟下降、悬停和前飞条件。未来三架飞行器计划在进入火星大气层时空中释放，自主寻找安全着陆点并勘察地下冰。",
-      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
-      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
-      "body": [
-        "Demonstrating new capabilities for autonomous aerial exploration on Mars, NASA’s SkyFall mission has entered its next phase of development. Over the course of several weeks in October and November, a multi-institutional team of engineers and technicians performed critical rotorcraft wind-tunnel testing inside the Transonic Dynamics Tunnel at NASA’s Langley Research Center in Hampton, Virginia. These tests mark a major milestone for the Mars helicopter mission, which will deploy Ingenuity-class rotorcraft during atmospheric descent for the first time.",
-        "This series of tests represents SkyFall’s first opportunity to evaluate its rotor design in the full set of intended Mars flight conditions. The results will help validate the mission’s aerial-release strategy and ensure safe, controlled landings for the three rotorcraft when they arrive at Mars.",
-        "SkyFall represents an evolution of Mars rotorcraft technology first introduced by Ingenuity, but with a new approach. Instead of being delivered to the Martian surface by a lander, SkyFall’s three helicopters will be released during their entry into Mars’ atmosphere and autonomously navigate to the planet’s surface. During this maneuver, the helicopters will fly at a significantly wider range of aerodynamic conditions than Ingenuity, requiring extensive wind tunnel testing to ensure the mission’s success.",
-        "Phase 1 wind tunnel testing measured rotor performance and control authority at the high-speed descent conditions necessary to execute the mid-air deployment maneuver, as well as hover and forward flight conditions. The tunnel’s ability to generate wind at extremely low pressures makes it uniquely suited for getting close to replicating the thin Martian atmosphere — an essential requirement for validating SkyFall’s descent and landing approach.",
-        "Jointly developed by NASA’s Jet Propulsion Laboratory and AeroVironment of Arlington, Virginia, SkyFall’s trio of rotorcraft will scout Martian subsurface ice, map terrain, and assess weather patterns. The mission will also demonstrate the ability to identify safe and resource-rich targets for future astronaut explorers.",
-        "A second series of wind tunnel testing at NASA Langley is planned for 2027. These efforts will refine the mission’s aerodynamic models and deliver essential data to finalize SkyFall’s autonomous-flight algorithms."
-      ],
-      "vocabulary": [
-        {
-          "term": "autonomous",
-          "meaning": "自主的；自动运行的",
-          "context": "autonomously navigate to the planet’s surface"
-        },
-        {
-          "term": "descent",
-          "meaning": "下降；下行",
-          "context": "high-speed descent conditions"
-        },
-        {
-          "term": "control authority",
-          "meaning": "控制能力；控制效能",
-          "context": "measured rotor performance and control authority"
-        },
-        {
-          "term": "aerodynamic",
-          "meaning": "空气动力学的",
-          "context": "a wider range of aerodynamic conditions"
-        }
-      ],
-      "sentences": [
-        {
-          "text": "Instead of being delivered to the Martian surface by a lander, SkyFall’s three helicopters will be released during their entry into Mars’ atmosphere and autonomously navigate to the planet’s surface.",
-          "structure": "Instead of + 动名词；will be released 为被动语态；and 连接并列谓语。",
-          "translation": "SkyFall 的三架直升机不会由着陆器送到火星表面，而会在进入火星大气层时释放，并自主飞向地表。"
-        },
-        {
-          "text": "The tunnel’s ability to generate wind at extremely low pressures makes it uniquely suited for getting close to replicating the thin Martian atmosphere.",
-          "structure": "主语 ability + makes + 宾语 + 形容词；for 引出用途。",
-          "translation": "风洞能够在极低压力下制造气流，这使它特别适合近似模拟稀薄的火星大气。"
-        }
-      ],
-      "expressions": [
-        {
-          "phrase": "enter the next phase",
-          "meaning": "进入下一阶段"
-        },
-        {
-          "phrase": "be uniquely suited for",
-          "meaning": "特别适合于"
-        }
-      ],
-      "questions": [
-        {
-          "question": "Why does SkyFall require extensive wind-tunnel testing?",
-          "answer": "Its helicopters will be released in the Martian atmosphere and must fly under a wider range of aerodynamic conditions than Ingenuity.",
-          "explanation": "空中释放与自主着陆方式带来了新的飞行条件。"
-        },
-        {
-          "question": "What are SkyFall’s rotorcraft expected to investigate?",
-          "answer": "They will scout subsurface ice, map terrain, assess weather, and identify safe, resource-rich targets.",
-          "explanation": "这些数据可为未来火星探索和宇航员任务提供准备。"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-parker-30th-encounter",
-      "date": "2026-12-19",
-      "title": "NASA’s Parker Solar Probe Marks 30th Solar Encounter",
-      "titleZh": "NASA 帕克太阳探测器完成第三十次近太阳飞掠",
-      "author": "NASA Science Editorial Team",
-      "publisher": "NASA Science",
-      "publishedAt": "2026-12-09",
-      "level": "standard",
-      "category": "Solar Science",
-      "summaryZh": "帕克太阳探测器完成第 30 次近太阳飞掠，这是它第 9 次接近太阳表面约 380 万英里。探测器在太阳日冕内收集数据，并将在后续数周陆续传回科学观测结果。",
-      "license": "NASA-produced U.S. government content; NASA media use permitted unless otherwise noted",
-      "rightsNote": "NASA 官方署名团队撰写；依据 NASA 媒体使用指南，NASA 自制材料在未标注第三方版权的情况下可再发布。仅同步正文文字，未复制图片、图片说明、媒体联系人或外链。",
-      "body": [
-        "On Dec. 1, NASA’s Parker Solar Probe completed its 30th close approach to the Sun.",
-        "The spacecraft checked in with flight controllers at the Johns Hopkins Applied Physics Laboratory, where Parker Solar Probe was also designed and built, on Dec. 5, transmitting a beacon tone indicating that its systems were operating normally. Zooming around the Sun on a trajectory that limited communications with Earth, Parker had been out of contact and operating autonomously, as planned, for 11 days around closest approach.",
-        "Parker’s orbit brings the spacecraft to within just 3.8 million miles from the solar surface for the ninth time. During the prime phase of the mission, Parker achieved the first four encounters at this distance. With the ninth, the spacecraft has more than doubled the scientifically valuable time it has spent this close to the Sun within 15 months of Parker’s extended mission phase. During this solar encounter, which started Nov. 27 and ended Dec. 6, Parker’s four scientific instrument packages gathered data from inside the Sun’s atmosphere, or corona. Parker began returning detailed spacecraft telemetry on Dec. 7, with science data transmission set for Monday, Jan. 4, through Tuesday, Jan. 26.",
-        "Parker Solar Probe launched in August 2018. At the time, the Sun was near the minimum of its 11-year activity cycle, and in 2024 scientists determined that the Sun had reached its solar maximum period. Parker’s 30 encounters with the Sun reflect this change over time, sampling the Sun’s atmosphere from quiet to very active periods.",
-        "Its mission recently extended through 2029, Parker Solar Probe will remain in this orbit around the Sun and continue making observations into the declining phase of solar activity."
-      ],
-      "vocabulary": [
-        {
-          "term": "close approach",
-          "meaning": "近距离飞掠；最近接近",
-          "context": "completed its 30th close approach to the Sun"
-        },
-        {
-          "term": "autonomously",
-          "meaning": "自主地；自动地",
-          "context": "operating autonomously for 11 days"
-        },
-        {
-          "term": "corona",
-          "meaning": "日冕",
-          "context": "inside the Sun’s atmosphere, or corona"
-        },
-        {
-          "term": "telemetry",
-          "meaning": "遥测数据",
-          "context": "returning detailed spacecraft telemetry"
-        }
-      ],
-      "sentences": [
-        {
-          "text": "Zooming around the Sun on a trajectory that limited communications with Earth, Parker had been out of contact and operating autonomously, as planned, for 11 days around closest approach.",
-          "structure": "现在分词短语作状语；that 引导定语从句；had been out of contact 为过去完成时。",
-          "translation": "帕克沿着限制其与地球通信的轨道绕太阳运行，在最接近太阳前后按计划失去联系并自主运行了 11 天。"
-        },
-        {
-          "text": "Parker’s 30 encounters with the Sun reflect this change over time, sampling the Sun’s atmosphere from quiet to very active periods.",
-          "structure": "reflect 为谓语；sampling 为伴随/结果状语。",
-          "translation": "帕克与太阳的 30 次近距离接触反映了太阳活动随时间的变化，并采集了从平静期到活跃期的太阳大气数据。"
-        }
-      ],
-      "expressions": [
-        {
-          "phrase": "check in with",
-          "meaning": "向……报到；与……确认状态"
-        },
-        {
-          "phrase": "out of contact",
-          "meaning": "失去联络"
-        }
-      ],
-      "questions": [
-        {
-          "question": "How close does Parker Solar Probe get to the Sun?",
-          "answer": "It comes within about 3.8 million miles of the solar surface.",
-          "explanation": "这是探测器第九次达到这一距离。"
-        },
-        {
-          "question": "What does the mission’s 30th encounter help scientists study?",
-          "answer": "It adds observations of the Sun’s corona and helps sample solar conditions across different phases of the Sun’s activity cycle.",
-          "explanation": "不同周期阶段的观测有助于比较太阳活动变化。"
         }
       ]
     }
