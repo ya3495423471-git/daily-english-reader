@@ -1,33 +1,20 @@
 # 晨读 · English Reader
 
-一款可安装到安卓桌面的 PWA 英语阅读器，托管在 GitHub Pages。
+一款可安装到安卓桌面的 PWA 英语阅读器。支持按日期查看历史文章、正文逐词翻译和段落翻译、英式英语朗读、生词本、已读记录、授权图片、字号/深色模式及离线缓存。
 
-## 打开和安装
+## 发布到安卓手机
 
-阅读器地址：<https://ya3495423471-git.github.io/daily-english-reader/>
+将整个文件夹部署到支持 HTTPS 的静态网站托管服务，然后用 Android Chrome 打开站点，在浏览器菜单中选择“安装应用”或“添加到主屏幕”。在电脑本地通过 `file://` 打开不能安装；开发时可使用本机 HTTP 服务。
 
-在 Android 手机上用 Chrome 打开上面的地址，再从浏览器菜单选择“安装应用”或“添加到主屏幕”。需要联网首次打开；安装后支持离线读取已缓存文章。不要从电脑的 `file://` 地址安装。
+## 每日内容同步
 
-## 阅读功能
+阅读器会在启动时请求内容源，网页保持打开时每 15 分钟再检查一次；Android 浏览器支持时也会申请每天一次的后台同步。可在“设置”中填写 JSON 内容源地址；跨域内容源需允许网页通过 CORS 读取。设备离线时会使用已缓存的内容。后台刷新由浏览器和系统决定是否执行，不能保证精确到某一分钟。GitHub Pages 在 `main` 分支有新提交时自动部署。
 
-- 文章列表、搜索、主题分类、难度筛选和历史归档
-- 英文全文、中文概要、词汇卡、句型分析、练习题
-- 朗读、字号与主题设置、阅读进度和书签
-- 本机保存学习进度，离线时读取已缓存内容
-
-## 每日内容和同步
-
-ChatGPT 的“每日英文外刊精读”任务已设为每天运行，并会把合格文章全文和学习资料提交到本仓库的 `data/feed.json`。任务设定为日本时间 08:00（中国时间 07:00）；任务执行和推送可能略有延迟。当前 feed 在首次成功同步前可能为空。
-
-任务只收录明确允许公开全文再发布的公共领域、CC0、开放许可或已授权材料。若许可要求在阅读器显示原文链接，或转载权不明确，该文章会被跳过。阅读器界面不显示原文链接。符合条件的文章少于 8 篇时，任务会报告实际篇数，不会用许可不明的内容凑数。
-
-阅读器打开时会拉取最新 feed；页面保持打开时约每 15 分钟检查一次。浏览器支持时会申请后台同步，但后台执行由浏览器和手机系统决定，不能保证精确到某一分钟。离线时使用已缓存文章。
-
-如果 GitHub 写入需要人工批准，定时任务可能暂停等待授权；只有提交成功后才会报告已同步。
+每日文章由任务写入仓库的 `data/feed.json`；提交后 GitHub Pages 自动发布，阅读器下次同步即可读取。浏览器只会在用户点击翻译时，把相应英文文字发给 MyMemory；译文缓存在本机。
 
 ## 内容格式
 
-`data/feed.json` 是纯 JSON 文件。每篇文章的 `body` 是完整英文正文的段落数组；不要写入原文 URL 或链接字段。
+`data/feed.json` 示例结构如下。`body` 是完整英文正文的段落数组；阅读器不显示原文链接，也不读取 `url` 字段。正文应为原创、公共领域、采用允许转载的许可，或已获得发布授权的内容。图片需单独确认转载权，并保存到 `images/` 目录。
 
 ```json
 {
@@ -45,9 +32,10 @@ ChatGPT 的“每日英文外刊精读”任务已设为每天运行，并会把
       "level": "standard",
       "category": "Science",
       "summaryZh": "中文概要。",
-      "license": "CC0 1.0",
-      "rightsNote": "CC0 1.0; redistribution permitted.",
+      "license": "CC BY 4.0",
+      "rightsNote": "全文按许可条款转载；作者和媒体信息已列于上方。",
       "body": ["First full paragraph.", "Second full paragraph."],
+      "images": [{"src":"./images/example.png","alt":"A public-domain example image","credit":"Publisher / photographer","license":"Public Domain","afterParagraph":1}],
       "vocabulary": [{"term": "resilient", "meaning": "有韧性的", "context": "a resilient system"}],
       "sentences": [{"text": "A sample sentence.", "structure": "主句。", "translation": "示例句子。"}],
       "expressions": [{"phrase": "at scale", "meaning": "大规模地"}],
@@ -57,6 +45,16 @@ ChatGPT 的“每日英文外刊精读”任务已设为每天运行，并会把
 }
 ```
 
-## 发布方式
+## 阅读功能
 
-GitHub Actions 会在 `main` 分支更新时发布静态站点。Pages 已配置为使用 GitHub Actions；部署状态可在仓库的 Actions 页面查看。
+- 点正文中的单词查看中文释义；翻译仅在用户点击时请求 MyMemory，每天免费额度为 5,000 个字符，结果保存在本机。
+- 段落下方提供整段翻译；单词翻译卡片可用英式英语发音并手动加入生词本。
+- 文章末尾可标记已读；文章库按日期保留历史，重复同步会按文章 `id` 更新，不会清空旧日期。
+- 只显示明确标为公共领域、开放许可或已授权的本地图片，并保留署名和许可信息。
+- Android 安装：PWA 已部署到 GitHub Pages，可在 Chrome 中选择“安装应用”或“添加到主屏幕”。
+
+## GitHub Pages 发布
+
+`.github/workflows/pages.yml` 已配置为在 `main` 分支更新时发布静态站点。将本项目放进 GitHub 仓库并推送后，在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。GitHub Pages 会把站点公开到网络；请只放入你愿意公开的文章正文。GitHub Free 账户的 Pages 通常需要公开仓库。
+
+要让现有 ChatGPT 每日任务自动更新 `data/feed.json`，需要在 ChatGPT 中连接并授权目标 GitHub 仓库，然后把每日任务改成提交这个 JSON 文件。ChatGPT 的定时任务可以使用已连接的支持应用，但当前连接没有可访问的仓库。Pages 发布工作流只负责发布站点，不会生成或上传每日文章。`DAILY_TASK_PROMPT.md` 提供了适配阅读器的数据要求。

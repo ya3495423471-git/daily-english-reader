@@ -2,7 +2,8 @@ const STORE = {
   feed: "morning-reader-feed-v1",
   settings: "morning-reader-settings-v1",
   progress: "morning-reader-progress-v1",
-  words: "morning-reader-words-v1"
+  words: "morning-reader-words-v1",
+  translations: "morning-reader-translations-v1"
 };
 const DEFAULT_FEED = new URL("./data/feed.json", location.href).href;
 const state = {
@@ -17,10 +18,12 @@ const state = {
   unreadOnly: false,
   reviewIndex: 0,
   reviewRevealed: false,
+  translationSequence: 0,
   installPrompt: null,
   settings: readStore(STORE.settings, { feedUrl: DEFAULT_FEED, fontSize: 19, dark: false }),
   progress: readStore(STORE.progress, { read: [], bookmarks: [] }),
-  words: readStore(STORE.words, [])
+  words: readStore(STORE.words, []),
+  translations: readStore(STORE.translations, {})
 };
 
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -47,6 +50,17 @@ function toast(message) {
 }
 function normalizeArticle(article) {
   const body = Array.isArray(article.body) ? article.body : String(article.body ?? article.bodyText ?? "").split(/\n\s*\n/).filter(Boolean);
+  const images = Array.isArray(article.images) ? article.images.map(image => {
+    const src = String(image?.src ?? "");
+    if (!/^(?:\.\/)?images\/[A-Za-z0-9._/-]+\.(?:png|jpe?g|webp)$/i.test(src) || src.split("/").includes("..")) return null;
+    return {
+      src: src.startsWith("./") ? src : `./${src}`,
+      alt: String(image?.alt ?? "Article image"),
+      credit: String(image?.credit ?? ""),
+      license: String(image?.license ?? ""),
+      afterParagraph: Math.max(0, Number.parseInt(image?.afterParagraph ?? body.length, 10) || 0)
+    };
+  }).filter(Boolean) : [];
   return {
     id: String(article.id ?? `${article.date ?? ""}-${article.title ?? ""}`),
     date: String(article.date ?? ""),
@@ -61,6 +75,7 @@ function normalizeArticle(article) {
     category: String(article.category ?? "其他"),
     summaryZh: String(article.summaryZh ?? ""),
     body: body.map(part => String(typeof part === "string" ? part : part?.text ?? "")).filter(Boolean),
+    images,
     vocabulary: Array.isArray(article.vocabulary) ? article.vocabulary : [],
     sentences: Array.isArray(article.sentences) ? article.sentences : [],
     expressions: Array.isArray(article.expressions) ? article.expressions : [],
@@ -75,6 +90,15 @@ function validateFeed(payload) {
   }
   return { schemaVersion: 1, updatedAt: String(payload.updatedAt ?? new Date().toISOString()), articles };
 }
+function mergeFeeds(previous, incoming) {
+  const articles = new Map((previous?.articles ?? []).map(article => [article.id, normalizeArticle(article)]));
+  for (const article of incoming.articles) articles.set(article.id, article);
+  return {
+    schemaVersion: 1,
+    updatedAt: incoming.updatedAt,
+    articles: [...articles.values()].sort((a, b) => b.date.localeCompare(a.date))
+  };
+}
 function relativeUpdateTime(value) {
   if (!value) return "";
   const date = new Date(value);
@@ -87,7 +111,7 @@ async function syncFeed({ quiet = false } = {}) {
   try {
     const response = await fetch(url, { cache: "no-store", headers: { Accept: "application/json" } });
     if (!response.ok) throw new Error(`内容源返回 ${response.status}`);
-    const next = validateFeed(await response.json());
+    const next = mergeFeeds(state.feed, validateFeed(await response.json()));
     state.feed = next;
     writeStore(STORE.feed, next);
     setSyncLabel(relativeUpdateTime(next.updatedAt) || "已同步", "good");
@@ -112,7 +136,7 @@ function currentArticles() {
   const query = state.search.trim().toLowerCase();
   const dates = [...new Set(state.feed.articles.map(article => article.date).filter(Boolean))].sort().reverse();
   const latestDate = dates[0] ?? "";
-  return state.feed.articles.filter(article => {
+  return [...state.feed.articles].sort((a, b) => b.date.localeCompare(a.date)).filter(article => {
     if (state.day === "latest" && latestDate && article.date !== latestDate) return false;
     if (state.day !== "latest" && state.day !== "all" && article.date !== state.day) return false;
     if (state.level !== "all" && article.level !== state.level) return false;
@@ -159,10 +183,21 @@ function renderLibrary() {
   if (state.currentArticle && !all.some(article => article.id === state.currentArticle.id)) state.currentArticle = null;
 }
 function renderBody(article) {
-  const paragraphs = article.body.map(text => `<p>${escapeHtml(text)}</p>`).join("");
-  return `<div class="reader-body">${paragraphs}</div>`;
+  const blocks = [];
+  article.body.forEach((text, index) => {
+    const words = text.split(/([A-Za-z]+(?:['’\-][A-Za-z]+)*)/g).map(part => /^[A-Za-z]+(?:['’\-][A-Za-z]+)*$/.test(part)
+      ? `<button class="reader-word" type="button" data-translate-word="${escapeHtml(part)}" aria-label="翻译 ${escapeHtml(part)}">${escapeHtml(part)}</button>`
+      : escapeHtml(part)).join("");
+    blocks.push(`<section class="paragraph-block"><p>${words}</p><button class="paragraph-translate" type="button" data-translate-paragraph>翻译此段</button><div class="translation-result" aria-live="polite" hidden></div></section>`);
+    for (const image of article.images.filter(item => item.afterParagraph === index + 1)) blocks.push(renderArticleImage(image));
+  });
+  for (const image of article.images.filter(item => item.afterParagraph > article.body.length || item.afterParagraph === 0)) blocks.push(renderArticleImage(image));
+  return `<div class="reader-body">${blocks.join("")}</div>`;
 }
-function isWordSaved(articleId, term) { return state.words.some(word => word.articleId === articleId && word.term.toLowerCase() === term.toLowerCase()); }
+function renderArticleImage(image) {
+  return `<figure class="article-image"><img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt)}" loading="lazy" /><figcaption>${escapeHtml(image.alt)}${image.credit || image.license ? `<small>${image.credit ? `图片署名：${escapeHtml(image.credit)}` : ""}${image.credit && image.license ? " · " : ""}${image.license ? `许可：${escapeHtml(image.license)}` : ""}</small>` : ""}</figcaption></figure>`;
+}
+function isWordSaved(articleId, term) { return state.words.some(word => word.term.toLowerCase() === term.toLowerCase()); }
 function renderLearning(article) {
   const vocab = article.vocabulary.length ? `<h2 class="section-title">高阶词汇与表达</h2><div class="word-list">${article.vocabulary.map(item => `<div class="word-row"><div><strong>${escapeHtml(item.term ?? "")}</strong><p>${escapeHtml(item.meaning ?? "")}</p>${item.context ? `<small>${escapeHtml(item.context)}</small>` : ""}</div><button class="word-save ${isWordSaved(article.id, item.term ?? "") ? "selected" : ""}" type="button" data-save-word="${escapeHtml(item.term ?? "")}" aria-label="收藏词汇">${isWordSaved(article.id, item.term ?? "") ? "✓" : "+"}</button></div>`).join("")}</div>` : "";
   const sentences = article.sentences.length ? `<h2 class="section-title">长难句拆解</h2>${article.sentences.map(item => `<div class="sentence-card"><div class="english">${escapeHtml(item.text ?? "")}</div>${item.structure ? `<p><strong>结构：</strong>${escapeHtml(item.structure)}</p>` : ""}${item.translation ? `<p><strong>翻译：</strong>${escapeHtml(item.translation)}</p>` : ""}</div>`).join("")}` : "";
@@ -174,21 +209,23 @@ function renderReader() {
   const article = state.currentArticle;
   if (!article) return;
   const bookmarked = state.progress.bookmarks.includes(article.id);
+  const isRead = state.progress.read.includes(article.id);
   $("#reader-content").innerHTML = `<header class="reader-head">
     <span class="tag level-${article.level}">${difficultyLabel(article.level)}</span> <span class="tag">${escapeHtml(article.category)}</span>
     <h1>${escapeHtml(article.titleZh || article.title)}</h1><p class="reader-en-title">${escapeHtml(article.title)}</p>
     <div class="reader-metadata"><span>${escapeHtml(article.author || "作者信息未提供")}</span><span>${escapeHtml(article.publisher || "")}</span><span>${escapeHtml(article.publishedAt || article.date || "")}</span></div>
   </header>
-  <div class="reader-toolbar"><div class="toolbar-group"><button class="small-button ${bookmarked ? "selected" : ""}" type="button" data-bookmark="${escapeHtml(article.id)}">${bookmarked ? "★ 已收藏" : "☆ 收藏文章"}</button><button id="mark-read-button" class="small-button" type="button">${state.progress.read.includes(article.id) ? "✓ 已读" : "标记已读"}</button></div><div class="toolbar-group"><button id="font-minus" class="small-button" type="button" aria-label="缩小字号">A−</button><button id="font-plus" class="small-button" type="button" aria-label="放大字号">A＋</button><button id="speak-button" class="small-button" type="button">🔊 朗读</button></div></div>
+  <div class="reader-toolbar"><div class="toolbar-group"><button class="small-button ${bookmarked ? "selected" : ""}" type="button" data-bookmark="${escapeHtml(article.id)}">${bookmarked ? "★ 已收藏" : "☆ 收藏文章"}</button></div><div class="toolbar-group"><button id="font-minus" class="small-button" type="button" aria-label="缩小字号">A−</button><button id="font-plus" class="small-button" type="button" aria-label="放大字号">A＋</button><button id="speak-button" class="small-button" type="button">🔊 朗读</button></div></div>
   <div class="reader-tabs"><button class="reader-tab ${state.readerTab === "body" ? "active" : ""}" type="button" data-reader-tab="body">英文正文</button><button class="reader-tab ${state.readerTab === "learning" ? "active" : ""}" type="button" data-reader-tab="learning">学习资料</button></div>
   ${state.readerTab === "body" ? renderBody(article) : renderLearning(article)}
-  <aside class="rights-note"><strong>全文许可</strong><span>${escapeHtml(article.license)}</span>${article.rightsNote ? `<p>${escapeHtml(article.rightsNote)}</p>` : ""}</aside>`;
+  <aside class="rights-note"><strong>全文许可</strong><span>${escapeHtml(article.license)}</span>${article.rightsNote ? `<p>${escapeHtml(article.rightsNote)}</p>` : ""}</aside>
+  <div class="article-end-actions"><p>${isRead ? "这篇文章已记录为已读。" : "读完后，在这里记录进度。"}</p><button class="primary-button" type="button" data-mark-read="${escapeHtml(article.id)}">${isRead ? "✓ 已读 · 取消标记" : "标记为已读"}</button></div>`;
   document.documentElement.style.setProperty("--reader-size", `${state.settings.fontSize || 19}px`);
 }
 function renderVocab() {
   $("#vocab-count").textContent = state.words.length;
   $("#vocab-empty").hidden = state.words.length > 0;
-  $("#vocab-list").innerHTML = state.words.map((word, index) => `<div class="vocab-card"><div><strong>${escapeHtml(word.term)}</strong><p>${escapeHtml(word.meaning || "")}</p>${word.context ? `<small>${escapeHtml(word.context)}</small>` : ""}<small>${escapeHtml(word.articleTitle || "")}</small></div><button class="remove-word" type="button" data-remove-word="${index}">移除</button></div>`).join("");
+  $("#vocab-list").innerHTML = state.words.map((word, index) => `<div class="vocab-card"><div><strong>${escapeHtml(word.term)}</strong><p>${escapeHtml(word.meaning || "")}</p>${word.context ? `<small>${escapeHtml(word.context)}</small>` : ""}<small>${escapeHtml(word.articleTitle || "")}</small></div><div class="vocab-actions"><button class="word-pronounce" type="button" data-speak-word="${escapeHtml(word.term)}" aria-label="英音朗读 ${escapeHtml(word.term)}">🔊</button><button class="remove-word" type="button" data-remove-word="${index}">移除</button></div></div>`).join("");
 }
 function renderStats() {
   const readCount = state.feed.articles.filter(article => state.progress.read.includes(article.id)).length;
@@ -204,7 +241,7 @@ function renderStats() {
     state.reviewIndex %= state.words.length;
     const item = state.words[state.reviewIndex];
     card.hidden = false; reveal.hidden = false; next.hidden = false;
-    card.innerHTML = `<strong>${escapeHtml(item.term)}</strong>${state.reviewRevealed ? `<p>${escapeHtml(item.meaning || "")}</p>${item.context ? `<p>${escapeHtml(item.context)}</p>` : ""}` : "<p>先回想一下释义，再点“显示释义”。</p>"}`;
+    card.innerHTML = `<strong>${escapeHtml(item.term)}</strong><button class="word-pronounce" type="button" data-speak-word="${escapeHtml(item.term)}" aria-label="英音朗读 ${escapeHtml(item.term)}">🔊 英音</button>${state.reviewRevealed ? `<p>${escapeHtml(item.meaning || "")}</p>${item.context ? `<p>${escapeHtml(item.context)}</p>` : ""}` : "<p>先回想一下释义，再点“显示释义”。</p>"}`;
     $("#review-progress").textContent = `第 ${state.reviewIndex + 1} / ${state.words.length} 个词`;
   }
 }
@@ -237,28 +274,102 @@ function toggleBookmark(id) {
   saveProgress();
   toast(list.includes(id) ? "已取消收藏" : "已收藏文章");
 }
-function saveWord(article, term) {
-  const saved = isWordSaved(article.id, term);
-  if (saved) state.words = state.words.filter(word => !(word.articleId === article.id && word.term.toLowerCase() === term.toLowerCase()));
+function saveWord(article, term, meaning = "", context = "") {
+  const cleanTerm = String(term).trim();
+  const saved = isWordSaved(article.id, cleanTerm);
+  if (saved) state.words = state.words.filter(word => word.term.toLowerCase() !== cleanTerm.toLowerCase());
   else {
-    const item = article.vocabulary.find(word => String(word.term).toLowerCase() === term.toLowerCase());
-    state.words.unshift({ term, meaning: item?.meaning ?? "", context: item?.context ?? "", articleId: article.id, articleTitle: article.title });
+    const item = article.vocabulary.find(word => String(word.term).toLowerCase() === cleanTerm.toLowerCase());
+    state.words.unshift({ term: cleanTerm, meaning: meaning || item?.meaning || "", context: context || item?.context || "", articleId: article.id, articleTitle: article.title });
   }
   writeStore(STORE.words, state.words);
   renderReader(); renderVocab(); renderStats();
   toast(saved ? "已从单词本移除" : "已加入单词本");
 }
+function decodeTranslation(value) {
+  const decoder = document.createElement("textarea");
+  decoder.innerHTML = String(value ?? "");
+  return decoder.value;
+}
+function splitTranslationChunks(text, limit = 420) {
+  const sentences = text.match(/[^.!?]+[.!?]?\s*/g) ?? [text];
+  const chunks = [];
+  let current = "";
+  for (const sentence of sentences) {
+    const part = sentence.trim();
+    if (!part) continue;
+    if (part.length > limit) {
+      if (current) chunks.push(current.trim());
+      current = "";
+      let longPart = "";
+      for (const word of part.split(/\s+/)) {
+        if (longPart && longPart.length + word.length + 1 > limit) { chunks.push(longPart); longPart = ""; }
+        longPart += `${longPart ? " " : ""}${word}`;
+      }
+      current = longPart;
+    } else if (current && current.length + part.length + 1 > limit) {
+      chunks.push(current.trim()); current = part;
+    } else current += `${current ? " " : ""}${part}`;
+  }
+  if (current) chunks.push(current.trim());
+  return chunks;
+}
+async function translateText(text) {
+  const source = String(text).trim();
+  const cacheKey = `en-zh:${source}`;
+  if (state.translations[cacheKey]) return state.translations[cacheKey];
+  const pieces = splitTranslationChunks(source);
+  const translated = [];
+  for (const piece of pieces) {
+    const url = new URL("https://api.mymemory.translated.net/get");
+    url.searchParams.set("q", piece);
+    url.searchParams.set("langpair", "en|zh-CN");
+    const response = await fetch(url, { headers: { Accept: "application/json" } });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const result = await response.json();
+    if (Number(result.responseStatus) >= 400 || !result.responseData?.translatedText) throw new Error("translation unavailable");
+    translated.push(decodeTranslation(result.responseData.translatedText));
+  }
+  const value = translated.join(" ");
+  state.translations[cacheKey] = value;
+  const keys = Object.keys(state.translations);
+  if (keys.length > 300) for (const oldKey of keys.slice(0, keys.length - 300)) delete state.translations[oldKey];
+  writeStore(STORE.translations, state.translations);
+  return value;
+}
+async function translateIntoBlock(block, text, term = "") {
+  const panel = $(".translation-result", block);
+  if (!panel) return;
+  const request = String(++state.translationSequence);
+  block.dataset.translationRequest = request;
+  panel.hidden = false;
+  panel.innerHTML = `<span class="translation-loading">正在翻译…</span>`;
+  try {
+    const translation = await translateText(text);
+    if (!block.isConnected || block.dataset.translationRequest !== request) return;
+    const context = term ? $("p", block)?.textContent?.trim().slice(0, 220) ?? "" : "";
+    panel.innerHTML = `<p>${escapeHtml(translation)}</p>${term ? `<div class="translation-actions"><button type="button" class="text-button" data-speak-word="${escapeHtml(term)}">🔊 英音</button><button type="button" class="text-button" data-save-translated-word="${escapeHtml(term)}" data-word-meaning="${escapeHtml(translation)}" data-word-context="${escapeHtml(context)}">${isWordSaved(state.currentArticle?.id, term) ? "✓ 已在生词本" : "+ 加入生词本"}</button></div>` : ""}`;
+  } catch {
+    if (block.isConnected && block.dataset.translationRequest === request) panel.innerHTML = `<p class="translation-error">翻译服务暂不可用或今日免费额度已用完，请稍后再试。</p>`;
+  }
+}
 function updateTheme() {
   document.body.classList.toggle("dark", Boolean(state.settings.dark));
   document.documentElement.style.setProperty("--reader-size", `${state.settings.fontSize || 19}px`);
 }
+function speakEnglish(text, rate = 0.92) {
+  if (!("speechSynthesis" in window)) { toast("此浏览器暂不支持语音朗读"); return; }
+  window.speechSynthesis.cancel();
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = "en-GB"; utterance.rate = rate;
+  const britishVoice = window.speechSynthesis.getVoices().find(voice => /^en-GB(?:-|$)/i.test(voice.lang));
+  if (britishVoice) utterance.voice = britishVoice;
+  window.speechSynthesis.speak(utterance);
+}
 function startSpeech() {
   const article = state.currentArticle;
-  if (!article || !("speechSynthesis" in window)) { toast("此浏览器暂不支持语音朗读"); return; }
-  window.speechSynthesis.cancel();
-  const utterance = new SpeechSynthesisUtterance(article.body.join("\n\n"));
-  utterance.lang = "en-US"; utterance.rate = 0.92;
-  window.speechSynthesis.speak(utterance);
+  if (!article) return;
+  speakEnglish(article.body.join("\n\n"));
 }
 function openSettings() {
   $("#feed-url").value = state.settings.feedUrl || DEFAULT_FEED;
@@ -296,19 +407,46 @@ $("#reader-content").addEventListener("click", event => {
   if (bookmark) { toggleBookmark(bookmark.dataset.bookmark); return; }
   const word = event.target.closest("[data-save-word]");
   if (word && state.currentArticle) { saveWord(state.currentArticle, word.dataset.saveWord); return; }
-  if (event.target.closest("#mark-read-button") && state.currentArticle) {
-    const id = state.currentArticle.id;
+  const translatedWordSave = event.target.closest("[data-save-translated-word]");
+  if (translatedWordSave && state.currentArticle) {
+    saveWord(state.currentArticle, translatedWordSave.dataset.saveTranslatedWord, translatedWordSave.dataset.wordMeaning, translatedWordSave.dataset.wordContext);
+    return;
+  }
+  const wordSpeaker = event.target.closest("[data-speak-word]");
+  if (wordSpeaker) { speakEnglish(wordSpeaker.dataset.speakWord, 0.84); return; }
+  const paragraphButton = event.target.closest("[data-translate-paragraph]");
+  if (paragraphButton) {
+    const block = paragraphButton.closest(".paragraph-block");
+    if (block) translateIntoBlock(block, $("p", block).textContent);
+    return;
+  }
+  const selectedWord = event.target.closest("[data-translate-word]");
+  if (selectedWord) {
+    const block = selectedWord.closest(".paragraph-block");
+    if (block) translateIntoBlock(block, selectedWord.dataset.translateWord, selectedWord.dataset.translateWord);
+    return;
+  }
+  const markRead = event.target.closest("[data-mark-read]");
+  if (markRead) {
+    const id = markRead.dataset.markRead;
     state.progress.read = state.progress.read.includes(id) ? state.progress.read.filter(item => item !== id) : [...state.progress.read, id];
     saveProgress(); toast(state.progress.read.includes(id) ? "已标记为已读" : "已取消已读");
+    return;
   }
   if (event.target.closest("#speak-button")) startSpeech();
   if (event.target.closest("#font-minus")) { state.settings.fontSize = Math.max(16, (state.settings.fontSize || 19) - 1); writeStore(STORE.settings, state.settings); updateTheme(); }
   if (event.target.closest("#font-plus")) { state.settings.fontSize = Math.min(26, (state.settings.fontSize || 19) + 1); writeStore(STORE.settings, state.settings); updateTheme(); }
 });
 $("#vocab-list").addEventListener("click", event => {
+  const speaker = event.target.closest("[data-speak-word]");
+  if (speaker) { speakEnglish(speaker.dataset.speakWord, 0.84); return; }
   const button = event.target.closest("[data-remove-word]");
   if (!button) return;
   state.words.splice(Number(button.dataset.removeWord), 1); writeStore(STORE.words, state.words); renderVocab(); renderStats();
+});
+$("#stats-page").addEventListener("click", event => {
+  const speaker = event.target.closest("[data-speak-word]");
+  if (speaker) speakEnglish(speaker.dataset.speakWord, 0.84);
 });
 $("#reveal-word-button").addEventListener("click", () => { state.reviewRevealed = true; renderStats(); });
 $("#next-word-button").addEventListener("click", () => { state.reviewIndex += 1; state.reviewRevealed = false; renderStats(); });
@@ -360,8 +498,8 @@ if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
           const cachedTime = new Date(cached.updatedAt).getTime();
           const currentTime = new Date(state.feed.updatedAt || 0).getTime();
           if (cached.articles.length && cachedTime > currentTime) {
-            state.feed = cached;
-            writeStore(STORE.feed, cached);
+            state.feed = mergeFeeds(state.feed, cached);
+            writeStore(STORE.feed, state.feed);
             renderCurrentPage();
           }
         } catch { /* Ignore an absent or invalid service-worker cache. */ }
@@ -374,4 +512,3 @@ if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     }
   }).catch(() => setSyncLabel("可阅读 · 离线缓存未启用"));
 }
-

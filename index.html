@@ -8,6 +8,7 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./reader-enhancements.css" />
     <title>晨读 · English Reader</title>
   </head>
   <body>
@@ -72,7 +73,7 @@
         <section id="vocab-page" class="page" hidden>
           <div class="page-heading"><p class="eyebrow">REVIEW YOUR WORDS</p><h1>单词本</h1><p class="muted">收藏的词汇会保存在这台设备上。</p></div>
           <div id="vocab-list" class="vocab-list"></div>
-          <section id="vocab-empty" class="empty-state compact" hidden><div class="empty-icon">词</div><h2>还没有收藏词汇</h2><p>阅读文章时点单词旁边的“＋”，把想复习的表达加进来。</p></section>
+          <section id="vocab-empty" class="empty-state compact" hidden><div class="empty-icon">词</div><h2>还没有收藏词汇</h2><p>阅读文章时点一个英文单词，查看翻译后可加入生词本。</p></section>
         </section>
 
         <section id="stats-page" class="page" hidden>
@@ -99,8 +100,9 @@
         <label class="field-label" for="font-size">正文字号 <span id="font-size-label">18 px</span></label>
         <input id="font-size" type="range" min="16" max="26" step="1" value="19" />
         <label class="toggle-row"><span><strong>深色模式</strong><small>在夜间阅读时降低屏幕亮度感</small></span><input id="dark-mode" type="checkbox" /></label>
-        <label class="toggle-row"><span><strong>朗读英文</strong><small>使用安卓浏览器提供的英语语音</small></span><button id="stop-speech-button" class="text-button" type="button">停止朗读</button></label>
-        <div class="settings-note"><strong>关于自动同步</strong><p>阅读器需要一个持续可访问的内容源。当前每日任务只把结果发到 ChatGPT 对话；还没有把内容发布到这里的接口。</p></div>
+        <label class="toggle-row"><span><strong>朗读英文</strong><small>优先使用设备已安装的英式英语语音</small></span><button id="stop-speech-button" class="text-button" type="button">停止朗读</button></label>
+        <div class="settings-note"><strong>关于自动同步</strong><p>GitHub 内容源更新后，阅读器会在打开时和在线期间每 15 分钟检查一次；支持后台周期同步的安卓浏览器也会申请每天更新。后台时间由浏览器管理。</p></div>
+        <div class="settings-note"><strong>关于段落翻译</strong><p>只有你点“翻译”时，选中的单词或段落才会发送给 MyMemory 翻译服务。免费额度为每天 5,000 个字符；结果会缓存在本机。</p></div>
         <div class="dialog-actions"><button class="secondary-button close-dialog" type="submit">取消</button><button id="save-settings-button" class="primary-button" type="button">保存并同步</button></div>
       </form>
     </dialog>
@@ -109,4 +111,3 @@
     <script src="./app.js" defer></script>
   </body>
 </html>
-

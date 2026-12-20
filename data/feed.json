@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T15:11:49Z",
+  "updatedAt": "2026-12-20T02:34:31Z",
   "articles": [
     {
       "id": "2026-12-19-nih-neuron-circuitry",
@@ -191,7 +191,7 @@
       "category": "Environment",
       "summaryZh": "USGS 与普渡大学研究人员发现，酸性环境和电化学信号介质会影响传感器检测 PFOA 的稳定性，研究有助于开发更快、成本更低的水样筛查工具。",
       "license": "U.S. public domain; USGS-authored or produced information",
-      "rightsNote": "USGS 说明其自撰或制作的信息属于美国公共领域，并请求注明来源；署名 U.S. Geological Survey。未复制媒体图片、说明或原文链接。",
+      "rightsNote": "USGS 将这两张媒体图片标为 Public Domain；图片署名 Mobina Masdari, Purdue University。正文按 USGS 发布内容收录，未加入原文链接。",
       "body": [
         "Detecting per- and polyfluoroalkyl substances (PFAS) in water is a growing challenge for water resource managers across the United States. New USGS-led research found that acidic conditions and the chemicals used to carry electrical signals can affect how well a promising PFAS sensor detects PFOA. The findings could help improve faster, lower-cost tools for screening water samples for PFAS.",
         "New USGS research provide guidance for developing more reliable screening tools for PFAS in environmental waters. PFAS are persistent contaminants that are widespread in the environment and have been detected in water, soil, air, wildlife and people. Because laboratory analysis of PFAS typically relies on liquid chromatography tandem mass spectrometry, a powerful but costly and time-intensive method, researchers are seeking screening technologies that can provide faster, more affordable assessments of water quality.",
@@ -259,6 +259,22 @@
           "answer": "They may allow faster, lower-cost screening so potentially contaminated samples can be prioritized for laboratory analysis.",
           "explanation": "传感器可作为昂贵实验室检测前的快速筛查手段。"
         }
+      ],
+      "images": [
+        {
+          "src": "./images/pfas-lab-team.png",
+          "alt": "Researchers collaborate on PFAS sensor technology in a laboratory.",
+          "credit": "Mobina Masdari, Purdue University",
+          "license": "Public Domain (USGS media page)",
+          "afterParagraph": 2
+        },
+        {
+          "src": "./images/pfas-sensor-setup.png",
+          "alt": "Experimental setup for a PFAS sensor using modified gold working electrodes, a graphite counter electrode and a reference electrode.",
+          "credit": "Mobina Masdari, Purdue University (October 2026)",
+          "license": "Public Domain (USGS media page)",
+          "afterParagraph": 6
+        }
       ]
     },
     {
@@ -273,7 +289,7 @@
       "category": "Water Resources",
       "summaryZh": "USGS 推出主要含水层互动地图，把含水层边界、地理空间数据和相关资料整合在一起，方便居民、科学家和水资源管理者了解地下水。",
       "license": "U.S. public domain; USGS-authored or produced information",
-      "rightsNote": "USGS 说明其自撰或制作的信息属于美国公共领域，并请求注明来源；署名 U.S. Geological Survey。未复制地图、图片或原文链接。",
+      "rightsNote": "此图由 USGS Water Resources Mission Area 发布，USGS 媒体页标为 Public Domain。正文按 USGS 发布内容收录，未加入原文链接。",
       "body": [
         "More than 130 million Americans rely on groundwater for drinking water, much of it supplied by principal aquifers. A new U.S. Geological Survey interactive map application, the Principal Aquifer Viewer, provides an intuitive way to explore the Nation's principal aquifers.",
         "An aquifer is a geologic formation, a group of formations, or a part of a formation that contains sufficient saturated permeable material to yield significant quantities of water to wells and springs. A principal aquifer is a regionally extensive aquifer or aquifer system that has the potential to be used as a source of potable (drinkable) water. For study or mapping purposes, aquifers are often combined into aquifer systems. Information about principal aquifers has historically been spread across numerous publications, reports, and data releases. While the Ground Water Atlas of the United States established the foundational mapping of principal aquifer extents, finding related geospatial products and supporting resources often required searching multiple sources.",
@@ -344,6 +360,15 @@
           "question": "Who can use the viewer?",
           "answer": "Scientists, water managers, GIS professionals, educators, and anyone interested in groundwater systems.",
           "explanation": "文章列出了专业与公众用户。"
+        }
+      ],
+      "images": [
+        {
+          "src": "./images/principal-aquifer-viewer.png",
+          "alt": "Screenshot of the USGS Principal Aquifer Viewer showing aquifer boundaries across the United States.",
+          "credit": "USGS Water Resources Mission Area",
+          "license": "Public Domain (USGS media page)",
+          "afterParagraph": 2
         }
       ]
     },

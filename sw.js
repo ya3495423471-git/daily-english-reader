@@ -1,5 +1,5 @@
-const CACHE_NAME = "morning-reader-shell-v1";
-const SHELL = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.webmanifest", "./icons/icon.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./data/feed.json"];
+const CACHE_NAME = "morning-reader-shell-v2";
+const SHELL = ["./", "./index.html", "./styles.css", "./reader-enhancements.css", "./app.js", "./manifest.webmanifest", "./icons/icon.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./data/feed.json", "./images/pfas-lab-team.png", "./images/pfas-sensor-setup.png", "./images/principal-aquifer-viewer.png"];
 const FEED_CONFIG_URL = new URL("./feed-config.json", self.registration.scope);
 const FEED_CACHE_URL = new URL("./cached-feed.json", self.registration.scope);
 
@@ -71,4 +71,3 @@ self.addEventListener("fetch", event => {
     return response;
   })));
 });
-
