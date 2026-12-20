@@ -423,6 +423,7 @@ $("#reader-content").addEventListener("click", event => {
   const selectedWord = event.target.closest("[data-translate-word]");
   if (selectedWord) {
     const block = selectedWord.closest(".paragraph-block");
+    speakEnglish(selectedWord.dataset.translateWord, 0.84);
     if (block) translateIntoBlock(block, selectedWord.dataset.translateWord, selectedWord.dataset.translateWord);
     return;
   }
