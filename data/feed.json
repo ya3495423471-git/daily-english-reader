@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T02:34:31Z",
+  "updatedAt": "2026-12-21T03:56:23Z",
   "articles": [
     {
       "id": "2026-12-19-nih-neuron-circuitry",
@@ -731,6 +731,714 @@
           "question": "Why can DraGNS use passive cooling?",
           "answer": "Titan is so cold that convection can cool its high-purity germanium detectors without an electromechanical cryocooler.",
           "explanation": "土卫六接近零下 179 摄氏度，低温帮助设备简化冷却系统。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-epa-truck-rule",
+      "date": "2026-12-21",
+      "title": "Trump EPA Finalizes $18 Billion in Savings for American Truckers Through Commonsense Reforms to Biden-era Rule, Rounding Out Historic Year of Deregulation",
+      "titleZh": "美国环保署宣布调整重型卡车规则，称可为运输行业节省成本",
+      "author": "U.S. Environmental Protection Agency Press Office",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "publishedAt": "2026-12-18",
+      "level": "advanced",
+      "category": "Business and Environment",
+      "summaryZh": "美国环保署宣布调整重型柴油发动机排放合规规定，包括缩短部分保修期、延后部分要求，并取消新制造柴油设备必须采取的尿素液相关发动机降额措施。",
+      "license": "U.S. EPA website materials; freely usable for non-commercial, scientific, and educational purposes",
+      "rightsNote": "署名 U.S. Environmental Protection Agency。EPA 页面说明相关材料可用于非商业、科学及教育用途；此处仅用于公开英语学习阅读器，未复制图片或原文链接。",
+      "body": [
+        "WASHINGTON - Today, U.S. Environmental Protection Agency (EPA) Administrator Lee Zeldin announced $18 billion in savings for American truckers through final revisions to several unnecessarily burdensome Biden-era heavy-duty truck compliance requirements. American truckers can expect to save up to $6,000 per new vehicle, and all Americans will benefit through lower costs for food, household goods, and other products trucks deliver.",
+        "Additionally, the Trump EPA is delivering on its promise to farmers and truckers to eliminate EPA requirements for diesel exhaust fluid (DEF) engine deratements on newly manufactured diesel engines and equipment.",
+        "Today’s announcement builds on the Trump EPA’s record year of over $1.6 trillion in deregulatory savings. This deregulatory effort has advanced consumer choice and lowered costs on vehicles, energy, and food while maintaining criteria pollutant standards that protect human health and the environment.",
+        "These actions have proven that protecting the environment and growing the economy is not a binary choice, including today’s rule, which will achieve nearly 90 percent of the nitrogen oxides (NOx) emission reductions projected under the 2023 rule at almost half the cost, all of which protects jobs and helps to ensure the industry can comply with the standards in a long-term, sustainable manner.",
+        "“American operators need and deserve equipment they can depend on, not costly government mandates that make their jobs harder,” said EPA Administrator Lee Zeldin. “The Trump EPA listened to the hardworking Americans who manufacture, operate, and maintain these engines, and we are delivering real solutions. By eliminating EPA’s mandated DEF engine deratements, cutting billions in unnecessary regulatory costs, and giving manufacturers greater flexibility, we are keeping America’s trucks and other diesel operators moving, advancing consumer choice, and supporting American jobs all while protecting our environment.”",
+        "Cutting Costs and Delivering Regulatory Relief",
+        "Following a review of the 2023 rule, EPA is finalizing targeted reforms, including scaling back emissions warranty requirements. Shorter warranty periods will retain nearly 90 percent of the projected emission reductions. EPA is also delaying longer regulatory useful-life requirements to model year 2031, giving manufacturers more time to plan and comply.",
+        "Continuing the Trump EPA’s Efforts to Fix DEF and End Disruptive Deratement Mandates",
+        "Today’s action builds on EPA’s August 2025 guidance and eliminates all EPA-mandated DEF-related engine deratements on newly manufactured diesel vehicles and nonroad equipment. Instead, manufacturers will provide audible and visible notifications. EPA says this will reduce disruptions and improve safety.",
+        "Supporting Continued Engine Production",
+        "Manufacturers raised concerns about the 2023 nitrogen oxides standards. EPA is establishing a nonconformance penalty (NCP) program for diesel medium- and heavy-duty engines in model year 2027. The Clean Air Act mechanism allows manufacturers to continue supplying engines while developing compliant products. EPA expects companies to meet the requirements.",
+        "Background",
+        "EPA has taken several steps related to diesel exhaust fluid requirements. In February 2026, the agency requested critical data from 14 manufacturers representing more than 80 percent of vehicles, and received the data. That month, EPA reaffirmed Right to Repair. In March, the agency issued guidance on using NOx sensors instead of urea-quality sensors, and in July issued guidance on Freedom to Fix."
+      ],
+      "vocabulary": [
+        {
+          "term": "deratement",
+          "meaning": "发动机降额；限制发动机功率",
+          "context": "eliminate EPA requirements for diesel exhaust fluid engine deratements"
+        },
+        {
+          "term": "compliance",
+          "meaning": "合规；遵守规定",
+          "context": "heavy-duty truck compliance requirements"
+        },
+        {
+          "term": "projected",
+          "meaning": "预计的；预测的",
+          "context": "the emission reductions projected under the 2023 rule"
+        },
+        {
+          "term": "nonconformance",
+          "meaning": "不符合；不合规",
+          "context": "a nonconformance penalty program"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "These actions have proven that protecting the environment and growing the economy is not a binary choice.",
+          "structure": "that 引导宾语从句；protecting 与 growing 是并列动名词短语作主语。",
+          "translation": "这些行动表明，保护环境与发展经济并非只能二选一。"
+        },
+        {
+          "text": "The Clean Air Act mechanism lets manufacturers continue supplying engines while developing compliant products.",
+          "structure": "let sb. do sth. 表示“让某人做某事”；while 引导时间状语从句。",
+          "translation": "《清洁空气法》机制允许制造商在研发合规产品的同时继续供应发动机。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "build on",
+          "meaning": "在……基础上继续推进"
+        },
+        {
+          "phrase": "give manufacturers greater flexibility",
+          "meaning": "给予制造商更大的灵活性"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What changes did EPA announce for newly manufactured diesel vehicles and equipment?",
+          "answer": "EPA said it would eliminate mandated DEF-related engine deratements and use audible and visible notifications instead.",
+          "explanation": "相关内容出现在关于 DEF 要求的段落中。"
+        },
+        {
+          "question": "How does EPA describe the balance between cost and emissions reductions?",
+          "answer": "The agency says the revised rule will retain nearly 90 percent of projected NOx reductions at almost half the cost.",
+          "explanation": "文章将预计减排比例与规则成本进行比较。"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-21-usda-sd-grasslands",
+      "date": "2026-12-21",
+      "title": "December 2026 South Dakota Grasslands Productivity and Outlook",
+      "titleZh": "南达科他州牧草生产力与冬季放牧展望",
+      "author": "Natural Resources Conservation Service, South Dakota",
+      "publisher": "U.S. Department of Agriculture (USDA), Natural Resources Conservation Service",
+      "publishedAt": "2026-12-17",
+      "level": "advanced",
+      "category": "Nature and Agriculture",
+      "summaryZh": "美国自然资源保护局发布南达科他州草地生产力地图更新，提醒牧场经营者关注降水和局地干旱，并为延长冬季放牧做好休牧安排。",
+      "license": "U.S. federal government work; public domain under 17 U.S.C. § 105",
+      "rightsNote": "署名 USDA Natural Resources Conservation Service。联邦政府职务作品属于公共领域；未复制页面图片或原文链接。",
+      "body": [
+        "Grassland Productivity Map conditions show lower-than-normal precipitation across much of the state with pockets of near-normal precipitation scattered throughout. Locally, drought conditions may persist, depending on whether rain (or snow) make it to your operation or not.",
+        "South Dakota (SD) Grassland Productivity Map conditions have changed across the state since last updated on June 1. These maps, produced through the SD Natural Resources Conservation Service (NRCS) Drought Tool, utilize a two-year weighted average of precipitation data to determine a percent of normal production calculation based on historical clipping data from across the state and the prediction only relates to grassland forage production and will not predict forage quality.",
+        "Producers should consider local conditions when making decisions because the weather stations used to create this map are not evenly distributed across the state’s counties.",
+        "Current conditions show lower-than-normal precipitation across much of the state – with pockets of near-normal precipitation scattered throughout. Locally, drought conditions may persist, depending on whether rain (or snow) make it to your operation or not.",
+        "With the open, relatively warm winter we have been having across the state, grassland managers may leave their livestock out on grass longer than their typical grazing season. Managers are encouraged to make sure that pastures are being given adequate rest from grazing events to allow plants enough time to recover, especially in drought conditions.",
+        "Should grassland managers plan on leaving livestock on the landscape longer this winter, consider management practices such as bale grazing or swath grazing to give pastures rest. Bale grazing does require some initial preparation but can be continued even if it starts to snow. See the SD NRCS YouTube videos on Bale Grazing.",
+        "The forecasted peak production map for SD grasslands looks positive when assuming the time between December and July will have typical precipitation. There is still time for the state to catch up on moisture, but keeping track of local moisture is important as you make decisions.",
+        "Grassland managers are encouraged to review your grazing management plans, trigger dates, and adjust accordingly. More information about grassland events for learners of all ages in your area can be found on the SD Grassland Coalition’s event listing webpage.",
+        "The following resources are also available:",
+        "SD NRCS Range and Pasture page",
+        "South Dakota Grassland Coalition Drought Planning website",
+        "National Drought Mitigation Center",
+        "National Integrated Drought Information System",
+        "U.S. Drought Monitor",
+        "South Dakota State University Extension Drought Resources",
+        "SD Growing Resilience Web page",
+        "SD Grazing Exchange"
+      ],
+      "vocabulary": [
+        {
+          "term": "precipitation",
+          "meaning": "降水；降水量",
+          "context": "lower-than-normal precipitation across much of the state"
+        },
+        {
+          "term": "forage",
+          "meaning": "牧草；饲草",
+          "context": "grassland forage production"
+        },
+        {
+          "term": "adequate",
+          "meaning": "足够的；适当的",
+          "context": "pastures are being given adequate rest"
+        },
+        {
+          "term": "trigger date",
+          "meaning": "触发日期；用于启动行动的日期",
+          "context": "review your grazing management plans, trigger dates"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "These maps utilize a two-year weighted average of precipitation data to determine a percent of normal production calculation.",
+          "structure": "to determine 是目的状语；of precipitation data 修饰 average。",
+          "translation": "这些地图利用两年加权平均降水数据，计算相对于常年水平的产量百分比。"
+        },
+        {
+          "text": "Managers are encouraged to make sure that pastures are being given adequate rest from grazing events.",
+          "structure": "be encouraged to do 表示“受到鼓励去做”；that 引导 make sure 的宾语从句。",
+          "translation": "牧场管理者应确保牧场在每次放牧后获得足够的休养时间。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "lower-than-normal",
+          "meaning": "低于正常水平的"
+        },
+        {
+          "phrase": "catch up on moisture",
+          "meaning": "补充此前缺少的水分"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What does the grassland productivity prediction measure, and what does it not predict?",
+          "answer": "It relates to grassland forage production, but it does not predict forage quality.",
+          "explanation": "地图依据历史剪草数据估算产量，而不评估饲草品质。"
+        },
+        {
+          "question": "What should managers consider if livestock remain on grass longer during winter?",
+          "answer": "They should provide pastures with adequate rest and consider bale or swath grazing to help rest the land.",
+          "explanation": "文章建议利用管理措施给牧场恢复时间。"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-21-usda-swine-reporting",
+      "date": "2026-12-21",
+      "title": "USDA Announces Changes to Producer and Packer Sold Swine Reporting, Increasing Transparency",
+      "titleZh": "美国农业部调整生猪销售报告，以提高市场透明度",
+      "author": "Agricultural Marketing Service, USDA",
+      "publisher": "U.S. Department of Agriculture (USDA), Agricultural Marketing Service",
+      "publishedAt": "2026-12-18",
+      "level": "standard",
+      "category": "Business and Economy",
+      "summaryZh": "美国农业部将合并生猪屠宰报告中生产者销售与包装企业销售类别，并在公式销售报告中加入估算猪肉胴体分割价值，以缓解保密顾虑并增加市场信息。",
+      "license": "U.S. federal government work; public domain under 17 U.S.C. § 105",
+      "rightsNote": "署名 USDA Agricultural Marketing Service。联邦政府职务作品属于公共领域；未复制图片或原文链接。",
+      "body": [
+        "On Jan. 5, 2027, the U.S. Department of Agriculture’s (USDA) Agricultural Marketing Service (AMS) will make changes to reports in its Livestock Mandatory Reporting (LMR) program to provide the industry with additional market information to use in an ever evolving and competitive marketplace.",
+        "The reports include the National Daily Direct Hog Prior Day Report - Slaughtered Swine, National Daily Direct Hog Prior Day Report - Average Net Price And Weight Distribution, Weekly National Direct Swine Report, National Weekly Pork Report FOB Plant - Formula Sales and National Weekly Pork Report FOB Omaha - Formula Sales.",
+        "At the request of the pork industry, AMS will combine the producer and packer sold sections in swine slaughter reporting. The combination of these categories will make reporting consistent across purchase and slaughter reports and increase transparency by alleviating some confidentiality concerns. AMS will also be adding an estimated pork carcass cut-out to the Formula Sales reports.",
+        "The newly combined Producer and Packer Sold data and new Formula Cut-Out Values will be available while maintaining the historical data using AMS’s various platforms such as DataMart, LMR Web Service, and LMR API.",
+        "For more information on LMR, visit the AMS LMR resources or contact Robert Eaton, Livestock, Poultry, and Grain Market News Director, at 202-690-3145; or Brittany Koop, Field Chief, at 515-284-4460."
+      ],
+      "vocabulary": [
+        {
+          "term": "mandatory",
+          "meaning": "强制性的；必须履行的",
+          "context": "Livestock Mandatory Reporting program"
+        },
+        {
+          "term": "alleviate",
+          "meaning": "缓解；减轻",
+          "context": "increase transparency by alleviating some confidentiality concerns"
+        },
+        {
+          "term": "carcass",
+          "meaning": "胴体；屠体",
+          "context": "an estimated pork carcass cut-out"
+        },
+        {
+          "term": "historical data",
+          "meaning": "历史数据",
+          "context": "while maintaining the historical data"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "The changes will provide the industry with additional market information to use in an ever evolving and competitive marketplace.",
+          "structure": "to use 是后置不定式，修饰 information；with 表示“提供……”。",
+          "translation": "这些调整将为行业提供额外市场信息，供其在不断变化且竞争激烈的市场中使用。"
+        },
+        {
+          "text": "The combination of these categories will make reporting consistent across purchase and slaughter reports.",
+          "structure": "make + 宾语 + 形容词，表示“使……变得……”；across 表示覆盖多个类别。",
+          "translation": "合并这些类别将使采购报告与屠宰报告的统计方式保持一致。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "at the request of",
+          "meaning": "应……的请求"
+        },
+        {
+          "phrase": "increase transparency",
+          "meaning": "提高透明度"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What two reporting changes will AMS make?",
+          "answer": "It will combine producer-sold and packer-sold sections in swine slaughter reporting and add an estimated pork carcass cut-out to Formula Sales reports.",
+          "explanation": "两项变更分别涉及生猪销售分类和胴体分割价值。"
+        },
+        {
+          "question": "When are the changes scheduled to take effect?",
+          "answer": "They are scheduled to begin on January 5, 2027.",
+          "explanation": "发布日期段落给出了生效日期。"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-21-nps-glacier-operations",
+      "date": "2026-12-21",
+      "title": "Glacier National Park Announces 2027 Summer Operations",
+      "titleZh": "冰川国家公园公布2027年夏季交通安排",
+      "author": "Glacier National Park",
+      "publisher": "National Park Service (NPS)",
+      "publishedAt": "2026-12-18",
+      "level": "standard",
+      "category": "Travel and Nature",
+      "summaryZh": "冰川国家公园宣布2027年无需车辆预约，但洛根山口将继续实行限时停车和预约接驳车；公园还公布接驳车售票时间及其他区域的容量管理安排。",
+      "license": "NPS-created material; public domain unless otherwise noted",
+      "rightsNote": "署名 Glacier National Park / National Park Service。NPS 网站材料除另有标注外通常为公共领域；未复制图片或原文链接。",
+      "body": [
+        "WEST GLACIER, Mont. – Vehicle reservations will not be required anywhere in Glacier National Park during the 2027 summer season. Building on its 2026 operations, the park will continue ticketed-only shuttle service to Logan Pass and enforce a three-hour parking limit for private vehicles at Logan Pass.",
+        "“The operational measures implemented last year provided valuable insights into visitor access and transportation needs at Logan Pass,” said Glacier National Park Superintendent Dave Roemer. “For example, we are shifting our shuttle season to provide more service in September, a month when trails are reliably open and visitors continue to seek quality experiences in the park’s alpine areas. Continuing these efforts in 2027 will help improve access to one of the park’s most popular destinations while protecting park resources and enhancing the visitor experience.”",
+        "Logan Pass Parking",
+        "In 2027, the park will continue a three-hour parking limit for private vehicles at Logan Pass when the shuttle is running, July 7 through Sept. 12, 2027. The three-hour parking limit improves access to Logan Pass by increasing parking turnover, allowing more visitors to find parking and access trails, facilities, and visitor services. In 2026, between July 1 and Sept. 7, an average of 1,269 free parking permits were issued daily, with each parking space turning over more than five-and-a-half times per day.",
+        "The park will continue to encourage vehicle turnover in the Logan Pass parking lot to improve the reliability of access.",
+        "Overnight parking will not be permitted at Logan Pass except for permitted backcountry users and registered guests of Granite Park Chalet.",
+        "Logan Pass Shuttle Service",
+        "The Logan Pass Shuttle will continue operating as a ticketed-only service in 2027, providing access to Logan Pass from both the west and east sides of the park. As in 2026, shuttles to Logan Pass will not stop at Avalanche Creek or board passengers without shuttle tickets.",
+        "The Logan Pass Shuttle System will include early morning service to Logan Pass from both Apgar and St. Mary, providing expanded access for visitors seeking to begin hikes and other alpine activities earlier in the day. Visitors planning longer hikes that begin at Logan Pass, including the Highline Trail to Granite Park Chalet or to the Loop Trailhead, are encouraged to utilize the Logan Pass Shuttle.",
+        "Shuttle tickets will be released during two booking windows:",
+        "Beginning June 7, 2027, at 8 a.m. MDT, a portion of advance tickets will be available each day for trips in the next 30 days on a rolling basis.",
+        "Beginning July 6, 2027, next-day tickets will be released each day at 7 p.m. MDT.",
+        "Each passenger using the Logan Pass Shuttle system must have a ticket. Tickets are available on a first-come, first-served basis through Recreation.gov or the Recreation.gov call center at (877) 444-6777. A Recreation.gov account is required. Each ticket carries a $1 processing fee. Tickets are not sold inside the park, are dated, and are valid for one day.",
+        "Children age two and older must have their own seat and shuttle ticket. Infants under two years old may ride the shuttle on the lap of a ticketed adult passenger. Tickets are nontransferable.",
+        "Visitors should print or save a digital copy of their ticket before arrival, as cell service is unreliable in the park. Tickets will be validated before boarding, and a photo ID may be requested. Additional information, including shuttle operations, route maps, and schedules, will be available on the park’s website.",
+        "Many Glacier, Two Medicine, and North Fork Access",
+        "Vehicle reservations will not be required in Many Glacier, Two Medicine, or the North Fork in 2027. However, vehicles may be temporarily diverted when areas reach capacity. Visitors with lodging, camping, boat tour, horseback ride, guided hike, or backcountry reservations will be permitted entry during temporary restrictions but may experience delays."
+      ],
+      "vocabulary": [
+        {
+          "term": "turnover",
+          "meaning": "周转；轮换",
+          "context": "increasing parking turnover"
+        },
+        {
+          "term": "alpine",
+          "meaning": "高山的；高山地区的",
+          "context": "the park’s alpine areas"
+        },
+        {
+          "term": "rolling basis",
+          "meaning": "滚动方式；按连续周期",
+          "context": "available each day for trips in the next 30 days on a rolling basis"
+        },
+        {
+          "term": "temporarily diverted",
+          "meaning": "暂时改道；临时疏导",
+          "context": "vehicles may be temporarily diverted when areas reach capacity"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Continuing these efforts in 2027 will help improve access to one of the park’s most popular destinations while protecting park resources.",
+          "structure": "动名词短语 Continuing these efforts 作主语；while 引导伴随状语。",
+          "translation": "2027年继续这些措施，将有助于改善游客前往公园热门目的地的通行，同时保护公园资源。"
+        },
+        {
+          "text": "Visitors planning longer hikes that begin at Logan Pass are encouraged to utilize the Logan Pass Shuttle.",
+          "structure": "planning longer hikes 是现在分词短语修饰 Visitors；that 引导定语从句修饰 hikes。",
+          "translation": "计划从洛根山口开始较长徒步行程的游客，建议使用洛根山口接驳车。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "on a rolling basis",
+          "meaning": "以滚动方式；分批持续开放"
+        },
+        {
+          "phrase": "first-come, first-served",
+          "meaning": "先到先得"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Will visitors need vehicle reservations for Glacier National Park in summer 2027?",
+          "answer": "No. Vehicle reservations will not be required anywhere in the park, though the Logan Pass shuttle will require tickets and private vehicles will have a three-hour parking limit there.",
+          "explanation": "公园不再要求车辆预约，但洛根山口仍有独立安排。"
+        },
+        {
+          "question": "How will advance shuttle tickets be released?",
+          "answer": "A portion will become available daily from June 7 for trips within the next 30 days, followed by next-day ticket releases beginning July 6.",
+          "explanation": "公园设置了两个预约窗口。"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-21-nps-teton-grooming",
+      "date": "2026-12-21",
+      "title": "Winter Grooming to begin on Teton Park Road",
+      "titleZh": "大提顿国家公园将开始冬季雪道维护",
+      "author": "Grand Teton National Park",
+      "publisher": "National Park Service (NPS)",
+      "publishedAt": "2026-12-18",
+      "level": "standard",
+      "category": "Nature and Outdoor Recreation",
+      "summaryZh": "大提顿国家公园将从12月22日起视天气情况维护泰顿公园路，为越野滑雪、雪鞋健行和步行开放；公告也介绍停车、施工影响和冬季野生动物注意事项。",
+      "license": "NPS-created material; public domain unless otherwise noted",
+      "rightsNote": "署名 Grand Teton National Park / National Park Service。NPS 网站材料除另有标注外通常为公共领域；未复制图片或原文链接。",
+      "body": [
+        "MOOSE, Wyo. — Teton Park Road will be groomed between Taggart Lake Trailhead parking and Signal Mountain Lodge, Tuesday, Dec. 22 through mid-March, as conditions allow. The road will be groomed on Tuesdays, Fridays, and Sundays for classic cross-country skiing and skate skiing, as well as snowshoeing and walking.",
+        "Parking is available at Taggart Lake Trailhead and at the gate at the north end of the Teton Park Road near Signal Mountain Lodge. The Taggart lot fills quickly, especially on weekends and days with favorable weather. Visitors can find additional parking at Signal Mountain Lodge.",
+        "Construction materials will be stored at Cottonwood Creek picnic area and parking will not be available there or along Teton Park Road north of Taggart parking. Construction materials also remain stored at the Death Canyon winter parking area and parking there may be limited during busy weekends.",
+        "Visitors are encouraged to carpool, use rideshare services, or park in Moose when possible.",
+        "Grooming is made possible through financial support from Grand Teton National Park Foundation, sponsored by the Wyoming State Trails Program through the Recreational Trails Program of the Federal Highway Administration.",
+        "Additional Winter Recreation Activities and Information:",
+        "Limited services and seasonal closures make a winter in Grand Teton visit very different from a summer experience. Before coming to the park, plan ahead, check conditions, be flexible, and pack food, water and extra layers of clothing.",
+        "Snowshoe with a Ranger programs are offered Tuesdays and Fridays from January 5 to March 11. Reservations are required. Call 307-739-3399 to make a reservation.",
+        "Winter activities at Colter Bay include cross-country skiing, snowshoeing, and ice fishing on Jackson Lake. Primitive winter camping is allowed in the Colter Bay Visitor Center parking lot from December 1 through April 15, with a $5 per night fee, which can be paid at the Moran Entrance Station.",
+        "Always check the avalanche forecast from Bridger-Teton Avalanche Center before heading into the backcountry. Use careful snowpack assessment and good terrain choices to keep yourself safe.",
+        "Fat tire bikes and e-bikes are only allowed on roads open to motor vehicles.",
+        "Leashed dogs are welcome to recreate alongside their owners on the Teton Park Road but are not allowed in the backcountry. Please pick up after pets and dispose of pet waste in trash cans. Dog sledding and skijoring are prohibited in Grand Teton National Park and the John D. Rockefeller, Jr. Memorial Parkway.",
+        "Be a steward for bighorn sheep and other wildlife who survive brutal winter conditions in the Tetons. Stress from human disturbances like skiing and snowboarding can push these iconic animals towards starvation. Protect wildlife by observing closures, avoiding bighorn sheep winter zones and giving all wildlife plenty of space (at least 100 yards from bears and wolves and 25 yards from all other wildlife.)"
+      ],
+      "vocabulary": [
+        {
+          "term": "groom",
+          "meaning": "维护雪道；整理积雪表面",
+          "context": "Teton Park Road will be groomed"
+        },
+        {
+          "term": "seasonal closure",
+          "meaning": "季节性关闭",
+          "context": "Limited services and seasonal closures"
+        },
+        {
+          "term": "avalanche",
+          "meaning": "雪崩",
+          "context": "check the avalanche forecast"
+        },
+        {
+          "term": "steward",
+          "meaning": "守护者；负责任地照料",
+          "context": "Be a steward for bighorn sheep"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Teton Park Road will be groomed between Taggart Lake Trailhead parking and Signal Mountain Lodge, Tuesday, Dec. 22 through mid-March, as conditions allow.",
+          "structure": "will be groomed 是一般将来时被动语态；as conditions allow 表示“视条件允许”。",
+          "translation": "视天气和路况而定，泰顿公园路从塔加特湖步道停车场到信号山旅馆的路段将于12月22日起维护至3月中旬。"
+        },
+        {
+          "text": "Stress from human disturbances like skiing and snowboarding can push these iconic animals towards starvation.",
+          "structure": "from 引出压力来源；like 引出举例；push sb. toward 表示“使某人走向……”。",
+          "translation": "滑雪和单板滑雪等人为干扰带来的压力，可能使这些标志性动物濒临饥饿。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "as conditions allow",
+          "meaning": "视条件允许而定"
+        },
+        {
+          "phrase": "plan ahead",
+          "meaning": "提前规划"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Which activities will the groomed road support?",
+          "answer": "It will support classic and skate cross-country skiing, snowshoeing, and walking.",
+          "explanation": "公告首段列出了道路维护后可进行的活动。"
+        },
+        {
+          "question": "What wildlife distance guidance does the park give?",
+          "answer": "Stay at least 100 yards from bears and wolves and 25 yards from other wildlife.",
+          "explanation": "公告提醒游客与动物保持相应距离。"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-21-cdc-tgs-expansion",
+      "date": "2026-12-21",
+      "title": "CDC Announces Expansion Updates to Traveler-based Genomic Surveillance Program",
+      "titleZh": "美国疾控中心扩大旅客基因组监测项目",
+      "author": "CDC Media Relations",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "publishedAt": "2026-12-18",
+      "level": "advanced",
+      "category": "Health and Science",
+      "summaryZh": "美国疾控中心将旅客基因组监测扩展至更多国际机场，增加病原体检测能力，并更新公共数据看板，以更早发现与国际旅行相关的新发传染病风险。",
+      "license": "U.S. Government public domain; CDC materials may be reproduced unless otherwise marked",
+      "rightsNote": "署名 Centers for Disease Control and Prevention。CDC 政策说明多数机构材料为公共领域，页面未标注第三方版权；未复制图片或原文链接。",
+      "body": [
+        "ATLANTA —CDC today announced an expansion of its Traveler-based Genomic Surveillance (TGS) program, strengthening the nation's ability to detect emerging infectious disease threats associated with international travel. This expansion includes operations at additional major U.S. international airports, enhanced laboratory capabilities to detect a broader range of pathogens, and improved public access to surveillance data.",
+        "CDC has added operations at Hartsfield-Jackson Atlanta International Airport (ATL) and Dallas Fort Worth International Airport (DFW), with sampling operations at Chicago O'Hare International Airport (ORD) expected to begin in the coming weeks.",
+        "With these additions, TGS will operate at 11 major international gateway airports, increasing coverage of global travel routes, and strengthening the nation's ability to identify emerging infectious diseases before they become widespread in U.S. communities.",
+        "“Early detection is critical to protecting the health and safety of the American people,” said CDC Director Dr. Erica Schwartz. “By expanding our Traveler-based Genomic Surveillance program at major international airports, CDC is strengthening our nation's ability to identify emerging infectious disease threats, respond sooner, and better protect American communities.”",
+        "At the newly added airports, nasal swab samples will be collected from international travelers arriving in the United States. Participation is voluntary, anonymous, and takes less than 5 minutes to complete. At ORD, the program will also collect airplane wastewater samples. Together, these complementary surveillance methods provide critical early insight into pathogens circulating globally.",
+        "CDC has also expanded TGS laboratory capabilities through incorporation of hybrid-capture metagenomic sequencing. This capability helps CDC detect a wider range of pathogens of public health concern, expanding testing to over 300 targets across multiple viral, bacterial, and fungal families.",
+        "In addition to expanding airport operations and laboratory capacity, CDC has updated its public TGS data dashboard. The webpage now summarizes the current surveillance levels for multiple pathogens of public health interest, including SARS-CoV-2, influenza A and B viruses, respiratory syncytial virus (RSV), and norovirus GI and GII, as well as providing genomic sequencing results for SARS-CoV-2 and influenza viruses.",
+        "The program is developing additional dashboards to share directly with state and local health departments via CDC's One Data Platform (1CDP).",
+        "“Air travel connects the world, and we can use that same network as an early warning system for public health,” said Dr. Rachel Eidex, chief of CDC's Travelers' Health Branch. “This global aviation network provides a unique opportunity to identify emerging infectious diseases sooner, respond faster, and protect communities while keeping travel moving. Expanding TGS to these strategic transportation hubs will strengthen our national early warning capabilities.”",
+        "The TGS program complements domestic and international surveillance systems by providing information on pathogens circulating globally, especially where testing and genomic sequencing are limited. TGS is a part of the Biothreat Radar initiative and designed to help CDC See Earlier, Understand Faster, Communicate Clearly, and Act Sooner to strengthen global surveillance, accelerate public health action, and enhance U.S. preparedness.",
+        "Learn more about the TGS Program, including participating airports and capabilities."
+      ],
+      "vocabulary": [
+        {
+          "term": "surveillance",
+          "meaning": "监测；监控",
+          "context": "Traveler-based Genomic Surveillance program"
+        },
+        {
+          "term": "pathogen",
+          "meaning": "病原体",
+          "context": "detect a broader range of pathogens"
+        },
+        {
+          "term": "metagenomic sequencing",
+          "meaning": "宏基因组测序",
+          "context": "hybrid-capture metagenomic sequencing"
+        },
+        {
+          "term": "complementary",
+          "meaning": "互补的；相辅相成的",
+          "context": "these complementary surveillance methods"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Together, these complementary surveillance methods provide critical early insight into pathogens circulating globally.",
+          "structure": "Together 作句首状语；circulating globally 是现在分词短语修饰 pathogens。",
+          "translation": "这些互补的监测方法共同提供有关全球流行病原体的重要早期信息。"
+        },
+        {
+          "text": "The program is developing additional dashboards to share directly with state and local health departments.",
+          "structure": "to share 是目的状语；directly 修饰 share。",
+          "translation": "该项目正在开发额外的数据看板，以便直接与州和地方卫生部门共享。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "early warning system",
+          "meaning": "预警系统"
+        },
+        {
+          "phrase": "in the coming weeks",
+          "meaning": "在接下来的几周内"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What new airport sites are included in this expansion?",
+          "answer": "The program added Atlanta and Dallas Fort Worth, and sampling at Chicago O'Hare is expected to start in the coming weeks.",
+          "explanation": "第二段列出已新增和即将开展采样的机场。"
+        },
+        {
+          "question": "How many pathogen targets can the expanded testing cover?",
+          "answer": "It can test more than 300 targets across viral, bacterial, and fungal families.",
+          "explanation": "实验室能力段落给出了目标数量和类别。"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-21-cdc-measles-definition",
+      "date": "2026-12-21",
+      "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
+      "titleZh": "美国疾控中心采用麻疹相关死亡的全国统一定义",
+      "author": "CDC Media Relations",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "publishedAt": "2026-12-11",
+      "level": "standard",
+      "category": "Health",
+      "summaryZh": "CDC采用全国统一的麻疹相关死亡定义，帮助各州以共同标准识别和复核死亡病例；各州确认2026年符合标准的病例总数为17例。",
+      "license": "U.S. Government public domain; CDC materials may be reproduced unless otherwise marked",
+      "rightsNote": "署名 Centers for Disease Control and Prevention。CDC 政策说明多数机构材料为公共领域，页面未标注第三方版权；未复制图片或原文链接。",
+      "body": [
+        "ATLANTA —CDC today announced the implementation of a standardized national definition for measles-associated deaths, advancing its efforts to strengthen the accuracy, consistency, and transparency of measles surveillance across the U.S.",
+        "“When I learned there was no national definition for measles-associated deaths, I asked CSTE to develop one. I wanted every state and jurisdiction to have a common and transparent standard,” said CDC Director Dr. Erica Schwartz. “I thank the epidemiologists who did the work to develop it. Secretary Kennedy and I remain committed to stopping these outbreaks, protecting families, and restoring U.S. measles elimination status.”",
+        "CDC updated its 2026 count of measles-associated deaths from 13 to 17 after states reaffirmed that all 17 deaths met the criteria.",
+        "The standardized approach will support measles response efforts by:",
+        "helping public health officials identify and review deaths using shared criteria,",
+        "maintaining a more consistent surveillance database, and",
+        "communicating mortality information more clearly to public health partners, policymakers, healthcare providers, and the public.",
+        "The full Council of State and Territorial Epidemiologists (CSTE) definition can be found here."
+      ],
+      "vocabulary": [
+        {
+          "term": "standardized",
+          "meaning": "标准化的；统一的",
+          "context": "a standardized national definition"
+        },
+        {
+          "term": "jurisdiction",
+          "meaning": "管辖区域；司法辖区",
+          "context": "every state and jurisdiction"
+        },
+        {
+          "term": "reaffirm",
+          "meaning": "再次确认；重申",
+          "context": "states reaffirmed that all 17 deaths met the criteria"
+        },
+        {
+          "term": "mortality",
+          "meaning": "死亡率；死亡情况",
+          "context": "communicating mortality information"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "CDC updated its 2026 count of measles-associated deaths from 13 to 17 after states reaffirmed that all 17 deaths met the criteria.",
+          "structure": "after 引导时间状语从句；that 引导 reaffirmed 的宾语从句。",
+          "translation": "各州再次确认17例死亡均符合标准后，CDC将2026年麻疹相关死亡统计从13例更新为17例。"
+        },
+        {
+          "text": "The standardized approach will support measles response efforts by helping public health officials identify and review deaths using shared criteria.",
+          "structure": "by 引导方式状语；using shared criteria 是现在分词短语，表示采用的方式。",
+          "translation": "统一标准将通过帮助公共卫生官员依据共同标准识别和复核死亡病例，支持麻疹应对工作。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "meet the criteria",
+          "meaning": "符合标准"
+        },
+        {
+          "phrase": "be committed to",
+          "meaning": "致力于；承诺做……"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why did CDC adopt a standardized national definition?",
+          "answer": "It aims to improve the accuracy, consistency, and transparency of measles surveillance across the United States.",
+          "explanation": "公告首段直接说明制定统一定义的目标。"
+        },
+        {
+          "question": "What is the updated number of measles-associated deaths in 2026?",
+          "answer": "The updated count is 17 after states confirmed that all 17 met the criteria.",
+          "explanation": "第三段说明了更新后的数字和确认过程。"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-21-usgs-hawaii-nlcd",
+      "date": "2026-12-21",
+      "title": "Annual NLCD Reveals How Hawaii’s Landscape is Changing",
+      "titleZh": "年度土地覆盖数据库展示夏威夷景观变化",
+      "author": "Earth Resources Observation and Science (EROS) Center",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "publishedAt": "2026-12-17",
+      "level": "advanced",
+      "category": "Science and Nature",
+      "summaryZh": "美国地质调查局将年度国家土地覆盖数据库扩展至夏威夷，提供2000至2025年的土地覆盖和变化资料，并以基拉韦厄火山喷发及城市扩张为例说明数据用途。",
+      "license": "U.S. Geological Survey-authored material and figures; Public Domain",
+      "rightsNote": "署名 U.S. Geological Survey, Earth Resources Observation and Science (EROS) Center。USGS 制作的信息和本条明确标为 Public Domain 的配图可转载；两张地图已存入仓库 images/，未保留原文链接。",
+      "body": [
+        "The U.S. Geological Survey (USGS) has expanded the Annual National Land Cover Database (NLCD) to include Hawaii, providing land cover and land cover change information for the Hawaiian Islands from 2000 through 2025.",
+        "Annual NLCD offers annual land cover and land change science products for the conterminous U.S. from 1985–2025 and now for Hawaii from 2000-2025.",
+        "Land cover, which can range from wetlands and forests to cropland and buildings, is foundational information for planning and monitoring efforts. Increasing lava fields and expanding cities are just a couple of examples of land cover change in Hawaii that affect how and where people live, respond to disasters and manage resources. Annual NLCD helps evaluate those changes’ short-term and extended effects on the landscape.",
+        "Annual NLCD land cover maps show dramatic changes near Kapoho and Vacationland between 2017 and 2021 following Kīlauea's 2018 eruption. Green indicates evergreen forest, pink and red indicates developed areas, and gray indicates barren land representing lava flows. The eruption buried much of Vactionland and created new land along the coastline, expanding the island's footprint.",
+        "“Long-term records of annual land cover enable tracking both sudden and gradual changes across landscapes and can provide insights into the processes driving those changes,” said Chris Barber, a USGS research physical scientist.",
+        "“Understanding these processes improves policy decisions and planning related to land use and infrastructure, agricultural monitoring, hazard risks, water management and conservation,” he said. “Expanding Annual NLCD to Hawaii provides policymakers and land managers with the same land cover monitoring capability available across the conterminous United States.”",
+        "Produced at the USGS Earth Resources Observation and Science (EROS) center, Annual NLCD is built from decades of Landsat observations. The Landsat program’s continuous record of Earth’s surface provides the foundation for mapping land cover and land cover change year after year.",
+        "Reference and Validation Data Available, Too",
+        "Reference and validation data are being released simultaneously with the Hawaii land cover and land cover change data. The reference and validation data provide immediate access to a statistical accuracy assessment of land use and land cover change data, as well as the source reference data. This information helps data users understand how reliable Annual NLCD data is and supports better decisions in research, land use planning and resource management.",
+        "To create the Hawaii reference dataset, a team of expert image interpreters reviewed Landsat time series imagery, along with other remote sensing data, to assign land cover classifications to 1,000 30-by-30-meter plot locations for every year between 1999 and 2025.",
+        "Hawaii Land Cover Characteristics in a Suite of Six Products",
+        "The six Annual NLCD product images above show land cover characteristics from 2025 and very small areas of change from 2024 to 2025 for the area of Hilo, Hawaii (at the top of the images) and south, on the eastern side of the Big Island. The gray area (Barren Land classification) is volcanic rock. The Kilauea and Mauna Loa volcanoes are located on the southern part of the island. The graphic’s scale is in meters.",
+        "The scale on the right image is for all images; the scale on the lower left is for the background image.",
+        "Consistent with previous Annual NLCD releases, Hawaii data include a suite of six raster-based land use and land cover science products for 2000 through 2025:",
+        "1. Land Cover – This dataset provides 16 land cover classifications such as deciduous and evergreen forest, grassland, cultivated crops and developed.",
+        "2. Land Cover Change – These data represent annual land cover changes from one year to the next.",
+        "3. Land Cover Confidence – This layer provides confidence levels for the land cover classifications.",
+        "4. Fractional Impervious Surface – This component provides the proportion of land covered by developed surfaces, such as roads and rooftops.",
+        "5. Impervious Descriptor – This feature offers additional information about impervious surfaces by distinguishing between roads and other built surfaces.",
+        "6. Spectral Change Day of Year – This attribute captures the specific day of the year when significant changes in surface reflectance occurred.",
+        "Data Access",
+        "Hawaii’s Annual NLCD products are available for download on the EarthExplorer website, the MRLC Web Viewer, the MRLC Mosaic Download website, ScienceBase, Annual NLCD web services and through USGS AWS S3 (Oregon us-west-2 region).",
+        "For quick and easy change analyses, try out the NLCD Enhanced Visualization and Analysis (EVA) tool.",
+        "See more information on the Annual NLCD data access page.",
+        "NLCD supports thousands of applications in the private, public and academic sectors. It has been used to assess ecosystem status and health, examine spatial patterns of biodiversity and develop land management policies. It also serves as a critical data layer in national assessments of surface and ground water quality, wildfire monitoring and modeling, biodiversity conservation efforts and more."
+      ],
+      "vocabulary": [
+        {
+          "term": "conterminous",
+          "meaning": "本土连片的；不包括离岛的",
+          "context": "the conterminous U.S."
+        },
+        {
+          "term": "land cover",
+          "meaning": "土地覆盖类型",
+          "context": "land cover and land cover change information"
+        },
+        {
+          "term": "impervious",
+          "meaning": "不透水的",
+          "context": "Fractional Impervious Surface"
+        },
+        {
+          "term": "validation",
+          "meaning": "验证；有效性核验",
+          "context": "Reference and Validation Data"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Annual NLCD helps evaluate those changes’ short-term and extended effects on the landscape.",
+          "structure": "help + 动词原形；those changes’ 是名词所有格，修饰 effects。",
+          "translation": "年度国家土地覆盖数据库有助于评估这些变化对景观产生的短期和长期影响。"
+        },
+        {
+          "text": "To create the Hawaii reference dataset, a team of expert image interpreters reviewed Landsat time series imagery.",
+          "structure": "To create 是目的状语；reviewed 是句子谓语。",
+          "translation": "为创建夏威夷参考数据集，一组图像判读专家查看了 Landsat 时间序列影像。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "year after year",
+          "meaning": "年复一年；逐年"
+        },
+        {
+          "phrase": "provide insights into",
+          "meaning": "帮助理解；提供有关……的见解"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What time span does Annual NLCD now cover for Hawaii?",
+          "answer": "It provides Hawaii land-cover and land-cover-change information from 2000 through 2025.",
+          "explanation": "文章开头说明了新扩展的数据年份范围。"
+        },
+        {
+          "question": "What are two examples of land-cover change mentioned in the article?",
+          "answer": "The article mentions expanding lava fields and growing cities, including changes around Kapoho after the 2018 Kīlauea eruption.",
+          "explanation": "文中把火山熔岩扩展和城市发展作为例子。"
+        }
+      ],
+      "images": [
+        {
+          "src": "./images/hawaii-land-cover-2017.png",
+          "alt": "Annual NLCD land-cover map near Kapoho, Hawaii, showing conditions in 2017 before the 2018 Kīlauea eruption.",
+          "credit": "U.S. Geological Survey, Earth Resources Observation and Science (EROS) Center",
+          "license": "Public Domain",
+          "afterParagraph": 3
+        },
+        {
+          "src": "./images/hawaii-land-cover-2021.png",
+          "alt": "Annual NLCD land-cover map near Kapoho, Hawaii, showing conditions in 2021 after the 2018 Kīlauea eruption.",
+          "credit": "U.S. Geological Survey, Earth Resources Observation and Science (EROS) Center",
+          "license": "Public Domain",
+          "afterParagraph": 3
         }
       ]
     }
