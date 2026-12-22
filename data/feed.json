@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T04:01:00Z",
+  "updatedAt": "2026-12-22T23:05:00Z",
   "articles": [
     {
       "id": "2026-12-19-nih-neuron-circuitry",
@@ -1438,6 +1438,605 @@
           "credit": "U.S. Geological Survey, Earth Resources Observation and Science (EROS) Center",
           "license": "Public Domain",
           "afterParagraph": 3
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-epa-midwest-ozone-comment",
+      "date": "2026-12-23",
+      "title": "Trump EPA Restores Transparency, Opens Public Comment Period on 2024 Midwest Ozone Nonattainment Decision",
+      "titleZh": "美国环保署重启中西部臭氧未达标决定的公众评论",
+      "author": "EPA Press Office",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "publishedAt": "2026-12-22",
+      "level": "advanced",
+      "category": "Environment and Public Policy",
+      "summaryZh": "美国环保署为四个中西部州臭氧未达标区域的重新分类决定开启30天公众评论期，表示将评估社区、企业和州政府的意见。",
+      "license": "U.S. EPA material; free distribution for non-commercial scientific and educational purposes",
+      "rightsNote": "署名 U.S. Environmental Protection Agency (EPA)。依据 EPA 对非商业科学及教育用途的转载政策；只收录 EPA 撰写的正文，未复制图片或原文链接。",
+      "body": [
+        "CHICAGO (December 22, 2026) – U.S. Environmental Protection Agency (EPA) is seeking public comment on a Biden-Harris administration action that reclassified areas in Indiana, Illinois, Michigan, and Wisconsin to a higher ozone nonattainment status without providing stakeholders and the public the opportunity to weigh in beforehand. By reopening the public comment process, EPA is ensuring affected communities, businesses, and state partners have a chance to be heard before the agency determines whether the Biden-era decision should be reconsidered.",
+        "“Communities, businesses, and state partners deserve a meaningful opportunity to provide input on decisions that affect them,” said EPA Region 5 Administrator Anne Vogel. “This proposal gives stakeholders across the Midwest a chance to have their voices heard as EPA reviews this action.”",
+        "Since the Trump administration took over, EPA has heard significant feedback and concerns from stakeholders across these four states about the unfairness of the process and overly burdensome requirements that were imposed by the Biden-Harris administration without public input and participation. The Trump EPA, in line with our commitment to total transparency and full public participation, is giving stakeholders and the public an opportunity to submit the formal feedback the previous administration denied them. Once the public comment period is closed, the agency will evaluate this new information against the 2024 reclassification decision.",
+        "Under the Clean Air Act, areas that fail to attain the federal ozone air quality standards by their attainment date are reclassified to a higher nonattainment level, which triggers more stringent permitting and regulatory requirements.",
+        "Under Administrator Zeldin’s leadership and his Powering the Great American Comeback initiative, EPA is committed to cooperative federalism and looks forward to continuing to work with states to ensure they meet their statutory obligations and provide clean air for their citizens.",
+        "EPA will hold a 30-day public comment period.",
+        "Background:",
+        "EPA has agreed to reconsider its determination that areas in Northwest Indiana, Illinois, Michigan and Wisconsin did not attain the 2015 Ozone NAAQS in a timely manner, and the resulting reclassification of the area from “Moderate” to “Serious” nonattainment.",
+        "EPA established the 2015 Ozone NAAQS standards at 70 parts per billion to protect public health and the environment."
+      ],
+      "images": [],
+      "vocabulary": [
+        {
+          "term": "nonattainment",
+          "meaning": "未达标；未达到法定标准",
+          "context": "a higher ozone nonattainment status"
+        },
+        {
+          "term": "stakeholder",
+          "meaning": "利益相关方；相关群体",
+          "context": "stakeholders across these four states"
+        },
+        {
+          "term": "reclassification",
+          "meaning": "重新分类；等级调整",
+          "context": "the 2024 reclassification decision"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "By reopening the public comment process, EPA is ensuring affected communities, businesses, and state partners have a chance to be heard.",
+          "structure": "By + 动名词短语作方式状语；ensure 后接省略 that 的宾语从句。",
+          "translation": "通过重新开放公众评论程序，环保署正确保受影响的社区、企业和州合作方有机会表达意见。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "weigh in",
+          "meaning": "发表意见；参与讨论"
+        },
+        {
+          "phrase": "attain a standard",
+          "meaning": "达到标准"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Which states are included in the reopened comment process?",
+          "answer": "Indiana, Illinois, Michigan, and Wisconsin.",
+          "explanation": "公告首段列出了受影响的四个州。"
+        },
+        {
+          "question": "How long will the public comment period last?",
+          "answer": "It will last 30 days.",
+          "explanation": "EPA states the comment period duration directly."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-cdc-measles-elimination-plan",
+      "date": "2026-12-23",
+      "title": "CDC Releases Plan to Regain U.S. Measles Elimination Status",
+      "titleZh": "美国疾控中心发布重获麻疹消除地位的计划",
+      "author": "CDC Media Relations",
+      "publisher": "Centers for Disease Control and Prevention (CDC)",
+      "publishedAt": "2026-12-22",
+      "level": "standard",
+      "category": "Public Health",
+      "summaryZh": "CDC发布重获并维持美国麻疹消除地位的战略框架，围绕监测、社区信任、疫情响应、疫苗接种和全球预防设置五项重点。",
+      "license": "U.S. Government work (CDC); Public Domain unless otherwise noted",
+      "rightsNote": "署名 Centers for Disease Control and Prevention。CDC 页面未标注第三方版权；仅收录 CDC 正文，未复制图片或原文链接。",
+      "body": [
+        "The Centers for Disease Control and Prevention (CDC) today released its plan to regain and sustain measles elimination status in the United States.",
+        "CDC developed the plan at the direction of Director Dr. Erica Schwartz, with input from public health partners.",
+        "“We eliminated measles in the United States once before, and we can do it again,” said CDC Director Dr. Erica Schwartz. “Secretary Kennedy and I are committed to making this an all-out effort to stop outbreaks, prevent illness, and protect American families. But regaining elimination status will take more than work at CDC — it will take sustained partnership with local health departments, healthcare providers, and the communities we serve.”",
+        "The plan provides a strategic framework for achieving this goal. It is organized around five pillars, each supported by corresponding strategies and activities:",
+        "Detect and Characterize: Strengthen surveillance, diagnostic and laboratory capacity, genomic sequencing, and research to identify measles cases earlier and better understand transmission, severity, and long-term health effects.",
+        "Community Engagement and Earning Trust: Build trusted partnerships that support informed decision-making, improve access to care and vaccination, and strengthen relationships between communities and public health before, during, and between outbreaks.",
+        "Preparedness and Outbreak Response: Strengthen the public health workforce, infrastructure, coordination, and tools needed to prevent, detect, and respond quickly to measles outbreaks.",
+        "Rebuild Population Immunity: Expand access to routine, catch-up, and outbreak vaccination, with a focus on communities and populations where vaccination coverage is low or access is limited.",
+        "Global Prevention and Control: Support country-led measles detection, response, and vaccination efforts in areas where measles circulation poses a high-risk of introducing cases into the United States.",
+        "The plan builds on work already underway. At the request of states, CDC has sent disease detectives to help local health officials investigate outbreaks, trace exposures, and guide targeted vaccination efforts. Since August 2026, CDC has also provided approximately $100 million in additional funding to help states prevent and respond to measles and other vaccine-preventable diseases.",
+        "In February, CDC will release a detailed action plan that translates this strategic framework into specific actions, with clear milestones and measurable indicators of short-, medium-, and long-term progress. CDC will regularly communicate progress and any changes to the plan to the American public."
+      ],
+      "images": [],
+      "vocabulary": [
+        {
+          "term": "sustain",
+          "meaning": "维持；使持续",
+          "context": "regain and sustain measles elimination status"
+        },
+        {
+          "term": "surveillance",
+          "meaning": "监测；监控",
+          "context": "strengthen surveillance and diagnostic capacity"
+        },
+        {
+          "term": "milestone",
+          "meaning": "阶段性目标；里程碑",
+          "context": "clear milestones and measurable indicators"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "The plan provides a strategic framework for achieving this goal.",
+          "structure": "provide A for doing 表示“为做某事提供……”。",
+          "translation": "该计划为实现这一目标提供了战略框架。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "catch-up vaccination",
+          "meaning": "补种疫苗"
+        },
+        {
+          "phrase": "trace exposures",
+          "meaning": "追踪接触史或暴露情况"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What are the five pillars of the CDC plan?",
+          "answer": "Detection and characterization; community engagement and trust; preparedness and outbreak response; rebuilding population immunity; and global prevention and control.",
+          "explanation": "这五项内容在计划框架段落中逐一列出。"
+        },
+        {
+          "question": "When will CDC publish a detailed action plan?",
+          "answer": "In February.",
+          "explanation": "公告末段给出了发布时间。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-fws-cibola-mosquito-plan",
+      "date": "2026-12-23",
+      "title": "Cibola National Wildlife Refuge Releases Draft Compatibility Determination for Mosquito Management",
+      "titleZh": "奇博拉国家野生动物保护区公布蚊虫管理草案",
+      "author": "Southwest Region Public Affairs",
+      "publisher": "U.S. Fish and Wildlife Service (FWS)",
+      "publishedAt": "2026-12-22",
+      "level": "standard",
+      "category": "Wildlife and Public Health",
+      "summaryZh": "美国鱼类及野生动物管理局就奇博拉保护区的蚊虫管理草案征求意见，计划在达到行动阈值时结合监测、栖息地管理和经批准的杀虫剂措施控制健康风险。",
+      "license": "U.S. Government work (U.S. Fish and Wildlife Service); Public Domain unless otherwise noted",
+      "rightsNote": "署名 U.S. Fish and Wildlife Service, Southwest Region Public Affairs。只收录机构撰写的公告正文；未复制照片或原文链接。",
+      "body": [
+        "CIBOLA, Ariz. – The U.S. Fish and Wildlife Service is seeking public comment on a draft Compatibility Determination for Mosquito Management at Cibola National Wildlife Refuge. This draft CD evaluates whether the actions outlined in the refuge’s Mosquito Management Plan are compatible with the purposes for which the refuge was established.",
+        "The public can access the draft CD, Mosquito Management Plan, and associated environmental assessment. Public comments on the draft Compatibility Determination are being accepted from Dec. 22, 2026, through Jan. 13, 2027.",
+        "The proposed implementation of mosquito management at the refuge is designed to reduce public health risks associated with mosquito-borne illnesses such as West Nile virus, which was detected in a mosquito trap on the refuge in late spring 2026.",
+        "Developed closely with experts using the best available scientific information, the actions outlined in the Mosquito Management Plan are designed to effectively manage mosquito populations when established action thresholds are met. The plan outlines monitoring and reporting efforts, as well as targeted control measures designed to reduce public health risks from mosquito-borne diseases while maintaining the refuge’s biological integrity. Management activities could include habitat management practices such as vegetation and water management, and the targeted use of approved pesticide treatments.",
+        "Copies of these documents can also be found at the Refuge Visitor Center at 66600 Cibola Lake Road, Cibola, AZ 85328. All comments can be sent by mail to the refuge address or emailed to swaz@fws.gov for more information."
+      ],
+      "images": [],
+      "vocabulary": [
+        {
+          "term": "compatibility determination",
+          "meaning": "兼容性评估；用途相容性认定",
+          "context": "a draft Compatibility Determination for Mosquito Management"
+        },
+        {
+          "term": "action threshold",
+          "meaning": "行动阈值；触发措施的界限",
+          "context": "when established action thresholds are met"
+        },
+        {
+          "term": "biological integrity",
+          "meaning": "生物完整性；生态系统完整性",
+          "context": "while maintaining the refuge’s biological integrity"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "The plan outlines monitoring and reporting efforts, as well as targeted control measures designed to reduce public health risks.",
+          "structure": "designed to reduce 是过去分词短语，修饰 targeted control measures。",
+          "translation": "该计划概述了监测和报告工作，以及旨在降低公共健康风险的针对性控制措施。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "be associated with",
+          "meaning": "与……有关"
+        },
+        {
+          "phrase": "be accepted through",
+          "meaning": "在……之前均可提交/受理"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What public health concern led to the proposed mosquito management?",
+          "answer": "West Nile virus was detected in a mosquito trap at the refuge in late spring 2026.",
+          "explanation": "第三段说明了当地检测到病毒的情况。"
+        },
+        {
+          "question": "What measures could the plan include?",
+          "answer": "Monitoring, reporting, vegetation and water management, and targeted use of approved pesticide treatments.",
+          "explanation": "公告列出了计划可能采取的管理措施。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-aphis-hawaii-persian-lime",
+      "date": "2026-12-23",
+      "title": "APHIS Authorizes the Interstate Movement of Fresh Persian Lime Fruit from Hawaii Under a Systems Approach",
+      "titleZh": "美国农业部批准夏威夷鲜青柠采用综合措施运往美国本土",
+      "author": "Animal and Plant Health Inspection Service (APHIS)",
+      "publisher": "U.S. Department of Agriculture (USDA), Animal and Plant Health Inspection Service",
+      "publishedAt": "2026-12-22",
+      "level": "standard",
+      "category": "Agriculture and Food",
+      "summaryZh": "美国农业部动植物卫生检验局允许夏威夷产波斯青柠在满足综合植物检疫措施后运往美国本土，措施包括防虫处理和相关风险控制要求。",
+      "license": "U.S. Government work (USDA APHIS); Public Domain unless otherwise noted",
+      "rightsNote": "署名 USDA Animal and Plant Health Inspection Service (APHIS)。仅同步机构正文，未复制图片或原文链接。",
+      "body": [
+        "The U.S. Department of Agriculture’s Animal and Plant Health Inspection Service (APHIS) is authorizing the interstate movement of fresh Persian lime (Citrus latifolia) fruit under a systems approach from Hawaii to the continental United States.",
+        "Persian lime fruit moved interstate from Hawaii into the continental United States is allowed if treated with forced hot air or irradiation. Hawaii requested that APHIS also approve shipment of Persian lime fruit under a systems approach. A systems approach is a holistic, multi-measure approach to addressing plant pests.",
+        "APHIS prepared a pest risk analysis (PRA) that identified the systems approach measures required to safely move Persian limes interstate from Hawaii. These requirements will be available in the APHIS Hawaii Manual, and shipments may begin once all phytosanitary requirements are met.",
+        "APHIS is making the PRA available with this notice. To view the documents, visit www.regulations.gov and enter APHIS-2025-0034 in the search field.",
+        "The final notice will be effective upon publication in the Federal Register on December 23, 2026."
+      ],
+      "images": [],
+      "vocabulary": [
+        {
+          "term": "interstate",
+          "meaning": "州际的；跨州的",
+          "context": "the interstate movement of fresh Persian lime"
+        },
+        {
+          "term": "systems approach",
+          "meaning": "综合防控方案；多措施体系",
+          "context": "a holistic, multi-measure approach to addressing plant pests"
+        },
+        {
+          "term": "phytosanitary",
+          "meaning": "植物检疫的；植物卫生的",
+          "context": "all phytosanitary requirements are met"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A systems approach is a holistic, multi-measure approach to addressing plant pests.",
+          "structure": "第二个 approach 后接 to + 动名词；holistic 与 multi-measure 并列修饰 approach。",
+          "translation": "综合措施是一种整体性方案，通过多项措施应对植物害虫。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "move interstate",
+          "meaning": "在州际间运输"
+        },
+        {
+          "phrase": "meet requirements",
+          "meaning": "满足要求"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What treatment is currently allowed for Persian limes moved from Hawaii?",
+          "answer": "Forced hot air or irradiation.",
+          "explanation": "第二段列出了两种处理方式。"
+        },
+        {
+          "question": "What must happen before shipments can begin under the systems approach?",
+          "answer": "All required phytosanitary measures must be met.",
+          "explanation": "APHIS说明必须先满足植物检疫要求。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-usda-organic-cost-share-dairy-survey",
+      "date": "2026-12-23",
+      "title": "USDA Announces State Organic Certification Cost Share Application Deadline, Proposes Mandatory Dairy Manufacturing Cost Survey",
+      "titleZh": "美国农业部延长有机认证补助申请期限并提出乳品制造成本调查",
+      "author": "Farm Service Agency and Agricultural Marketing Service",
+      "publisher": "U.S. Department of Agriculture (USDA)",
+      "publishedAt": "2026-12-22",
+      "level": "advanced",
+      "category": "Agriculture and Business",
+      "summaryZh": "USDA把有机认证费用分担计划的申请期限延长至2027年3月31日，同时提出强制性乳品制造成本调查规则，并说明州级补助和调查数据将如何处理。",
+      "license": "U.S. Government work (USDA); Public Domain unless otherwise noted",
+      "rightsNote": "署名 U.S. Department of Agriculture, Farm Service Agency (FSA) and Agricultural Marketing Service (AMS)。只收录 USDA 新闻稿文字，未复制人物照片或原文链接。",
+      "body": [
+        "(Washington, D.C., December 22, 2026) — The U.S. Department of Agriculture (USDA) announced two actions to support America’s farmers, ranchers, and processors under the Working Families Tax Cuts Act (Pub. L. No. 119-21). USDA is extending the deadline for organic producers and handlers to apply for the Organic Certification Cost Share Program (OCCSP) to March 31, 2027, and opening grant applications for states to help administer the program.",
+        "USDA is also issuing a proposed rule to establish the Dairy Products Mandatory Cost of Manufacturing Survey.",
+        "“Organic certification opens the door to valuable markets for our farmers and ranchers,” said Secretary of Agriculture Brooke L. Rollins. “By extending this deadline, we are giving them more time to apply for relief for both 2025 and 2026. At USDA, we are putting Farmers First, and I encourage every eligible operation to contact their local FSA county office or state grant recipient to apply.”",
+        "Organic Certification Cost Share Program",
+        "As part of USDA’s efforts to put Farmers First and Make America Healthy Again, USDA’s Farm Service Agency (FSA) is accepting OCCSP applications for the 2025 and 2026 program years. Producers and handlers may receive up to 75% of their eligible certification costs, up to $750 for each of the following scopes: crops, wild crops, livestock, processing/handing and state organic program fees. They must apply by March 31, 2027, for both program years.",
+        "“The Organic Certification Cost Share Program is an important tool in helping American agricultural producers and handlers offset the costs of organic certification, maintain access to valuable markets and strengthen the long-term viability of their operations,” said FSA Administrator Bill Beam. “Our state grant recipients will be essential partners in the successful implementation of this program. Their local expertise and established relationships with the agricultural community help ensure eligible producers and handlers have access to financial assistance and resources they need to succeed in organic agriculture.”",
+        "State Grant Applications",
+        "States may also now submit grant applications to USDA to administer the program and provide OCCSP assistance within their states. Eligible applicants include the 50 states, the District of Columbia, and five U.S. territories: the Commonwealth of Puerto Rico, Guam, American Samoa, the U.S. Virgin Islands, and the Commonwealth of the Northern Mariana Islands.",
+        "Participating state agencies will provide reimbursements to certified organic operators for 75% of a certified operation's total allowable certification costs, up to a maximum of $750 per eligible scope per program year.",
+        "The deadline for states to submit applications through grants.gov is January 20, 2027.",
+        "If a state agency chooses to participate in OCCSP, both the state agency and FSA county offices in that state will accept OCCSP applications and make payments to eligible certified operations. However, producers and handlers may not receive OCCSP payments for the same scope through both the state agency and their FSA county office.",
+        "OSSCP Producer Participation",
+        "To be eligible for OCCSP, a producer or handler must have their USDA organic certification for the applicable program year at the time of application and must have paid fees or expenses related to the initial certification or renewal from a certifying agent during the program year. For program year 2025, they must have possessed a USDA organic certification at any time during the program year.",
+        "There are four USDA organic regulation recognized scopes that must be individually inspected and certified: crops, livestock, wild crops and handling. The scopes must be listed on the producer or handler's organic certificate to be eligible for OCCSP.",
+        "Eligible costs include:",
+        "Application and administrative fees for USDA organic certification;",
+        "Inspection fees for USDA organic certification, including travel and per diem costs for organic inspectors;",
+        "USDA organic certification costs, including fees necessary to access international markets with which AMS has equivalency agreements or arrangements;",
+        "State organic program fees; and",
+        "User and sale assessments.",
+        "Producers and handlers should contact their local USDA Service Center or participating state agency to apply for OCCSP assistance. To find the nearest FSA county office, visit www.fsa.usda.gov/fsa-office-locator.",
+        "FSA will make payments as applications are received on a first-come, first-served basis until available funds are depleted.",
+        "For more information visit fsa.usda.gov/occsp. OCCSP helps offset certification costs for organic producers and handlers and supports continued participation in organic markets by reducing the financial burden associated with certification and renewal. USDA encourages eligible producers, handlers, and state agencies to take advantage of this opportunity to support organic agriculture.",
+        "Dairy Products Mandatory Cost of Manufacturing Survey",
+        "The Working Families Tax Cuts Act authorized USDA to conduct annual, mandatory surveys of dairy product manufacturing costs and related yield information, and to publish the results every two years. USDA’s Agricultural Marketing Service (AMS) proposed rule would put that survey into action.",
+        "“Strong dairy markets depend on accurate information,” said Secretary of Agriculture Brooke L. Rollins. “This proposed rule will move us closer to collecting consistent dairy manufacturing cost data to support not only transparency and informed decision-making but also a more competitive dairy industry and long-term opportunities for America’s dairy farmers, processors and rural communities.”",
+        "The proposed rule would allow AMS to collect manufacturing cost data for all products produced at plants required to report price information under the Dairy Products Mandatory Reporting Program (DPMRP). Collection of manufacturing costs of all products produced at a plant would ensure the DPMRP commodities assume an accurate proportion of costs.",
+        "AMS would only collect related yield information for the applicable dairy products reported under the DPMRP, which are currently: butter, cheddar cheese (40-pound blocks), dry whey, and nonfat dry milk. As proposed, AMS would verify, analyze, and aggregate survey results and publish a Manufacturing Cost and Product Yield Report, providing cost and yield information for the four DPMRP reportable commodities, every two years.",
+        "The proposed rule will be published on Dec. 23, 2026, and open for public comment. Comments may be submitted through the Federal eRulemaking portal. Written comments may be submitted via mail to USDA/AMS/Dairy Program, Stop 0231-Room 2530, 1400 Independence Avenue, SW, Washington, DC 20250-0231. All comments should reference the docket number and the date and page number of this issue of the Federal Register.",
+        "All comments submitted in response to this notice, including the identity of the individuals or entities submitting the comments, will be included in the record and made available to the public. All comments must be received by Feb. 6, 2027."
+      ],
+      "images": [],
+      "vocabulary": [
+        {
+          "term": "cost share",
+          "meaning": "费用分担；成本补助",
+          "context": "the Organic Certification Cost Share Program"
+        },
+        {
+          "term": "eligible",
+          "meaning": "符合资格的",
+          "context": "eligible certification costs"
+        },
+        {
+          "term": "aggregate",
+          "meaning": "汇总；合计",
+          "context": "verify, analyze, and aggregate survey results"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Producers and handlers may receive up to 75% of their eligible certification costs, up to $750 for each of the following scopes.",
+          "structure": "may receive 表示可能获得；两个 up to 短语分别表示比例和金额上限。",
+          "translation": "生产者和经营者可获补助，最高覆盖符合条件认证费用的75%，每个类别最多750美元。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "first-come, first-served",
+          "meaning": "先到先得"
+        },
+        {
+          "phrase": "offset the costs",
+          "meaning": "抵消部分费用"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What is the deadline for OCCSP applications for the 2025 and 2026 program years?",
+          "answer": "March 31, 2027.",
+          "explanation": "公告说明两个项目年度的申请均延长到该日期。"
+        },
+        {
+          "question": "Which dairy products would have yield data collected under the proposed survey?",
+          "answer": "Butter, 40-pound-block cheddar cheese, dry whey, and nonfat dry milk.",
+          "explanation": "公告列出了目前纳入报告的四类乳制品。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-bls-work-experience-2025",
+      "date": "2026-12-23",
+      "title": "Work Experience Summary: 2025",
+      "titleZh": "美国人口2025年工作经历概况",
+      "author": "U.S. Bureau of Labor Statistics",
+      "publisher": "U.S. Department of Labor, Bureau of Labor Statistics (BLS)",
+      "publishedAt": "2026-12-18",
+      "level": "advanced",
+      "category": "Economy and Employment",
+      "summaryZh": "BLS根据年度人口调查统计2025年就业经历：约1.742亿人曾工作，全年工作比例略降，而全年失业经历比例降至8.0%。",
+      "license": "U.S. Government work (BLS); Public Domain",
+      "rightsNote": "署名 U.S. Bureau of Labor Statistics。新闻稿由联邦机构发布；仅收录文字摘要部分，不含统计表格或图片，也未加入原文链接。",
+      "body": [
+        "A total of 174.2 million people worked at some point in 2025, the U.S. Bureau of Labor Statistics reported today. The proportion of the civilian noninstitutional population age 16 and over who worked at some time during the year decreased by 0.5 percentage point to 63.4 percent. The number of people who experienced some unemployment during 2025 edged down by 520,000 to 14.2 million.",
+        "These data are based on information collected in the Annual Social and Economic Supplement (ASEC) to the Current Population Survey (CPS). The CPS is a monthly survey conducted by the U.S. Census Bureau for the U.S. Bureau of Labor Statistics. The ASEC collects information on employment and unemployment experienced during the prior calendar year. Additional information about the CPS and the ASEC, including concepts and definitions, is provided in the Technical Note.",
+        "Highlights from the 2025 data:",
+        "A total of 174.2 million people worked at some point in 2025, little changed from the prior year.",
+        "The proportion of workers who worked full time, year-round (working 50 to 52 weeks) in 2025 was 70.7 percent, up 0.9 percentage point from the prior year.",
+        "The “work-experience unemployment rate”—defined as the number of people unemployed at some time during the year as a proportion of the number of people who worked or looked for work during the year—edged down by 0.3 percentage point to 8.0 percent in 2025.",
+        "In 2025, the number of people who looked for a job but did not work at all increased by 267,000 to 2.9 million.",
+        "People with Employment",
+        "The share of the population who worked at some time during 2025 was 63.4 percent, a decrease of 0.5 percentage point from the prior year. The percentage of women who worked in 2025 decreased by 0.7 percentage point to 58.7 percent, while the percentage of men who worked was little changed over the year at 68.4 percent. Men continued to be more likely to work at some point during the year than women.",
+        "People who are Hispanic (67.5 percent) and people who are Asian (67.2 percent) were more likely to have worked in 2025 than people who are White (63.2 percent) or Black (61.8 percent). Among people who are White, the proportion who worked at some time during the year decreased by 0.6 percentage point from the prior year. The proportions who worked in 2025 were little changed over the year among the other major race and ethnicity groups.",
+        "Among those with work experience in 2025, 80.7 percent usually worked full time, unchanged from a year earlier. Men (86.0 percent) remained more likely to work full time than women (75.0 percent).",
+        "Among the major race and ethnicity groups, Asian (83.6 percent), Black (82.3 percent), and Hispanic (81.2 percent) workers were more likely to work full time than White workers (80.4 percent). The share of workers who worked full time in 2025 was little changed for all major groups from the prior year.",
+        "The proportion of workers who worked full time, year-round (working 50 to 52 weeks) in 2025 was 70.7 percent, up 0.9 percentage point from the prior year. The share of men who worked full time, year-round rose 1.1 percentage points to 75.5 percent, while the corresponding share of women increased by 0.8 percentage point to 65.5 percent. By race and ethnicity, the share of individuals who worked full time, year-round rose by 0.8 percentage point for people who are White (to 70.6 percent) and edged up for people who are Black (to 71.2 percent). The shares were little changed over the year among Asian workers (74.0 percent) and Hispanic workers (69.8 percent).",
+        "People with Unemployment",
+        "Overall, 177.1 million people worked or looked for work in 2025, little changed from the prior year. The number who experienced some unemployment edged down by 520,000 to 14.2 million. The work-experience unemployment rate (those unemployed during the year as a percentage of those who worked or looked for work during the year) also edged down by 0.3 percentage point to 8.0 percent. In 2025, men continued to have a higher work-experience unemployment rate than women (8.3 percent and 7.6 percent, respectively).",
+        "Among the major race and ethnicity groups, the work-experience unemployment rate for White workers (7.3 percent) decreased in 2025, while the rates for Black workers (11.3 percent), Hispanic workers (9.5 percent), and Asian workers (7.0 percent) changed little. The rate for men was higher than the rate for women among people who are White or Black, while the work-experience unemployment rates for men and women were little different from each other among people who are Asian or Hispanic.",
+        "The number of individuals who both worked and experienced unemployment in 2025 was 11.3 million, a decrease of 787,000 from the previous year. Among these workers, 22.6 percent looked for work for 27 weeks or more and 18.5 percent had two or more spells of unemployment, both little different from 2024. The number of people who looked for a job but did not work at all increased by 267,000 over the year to 2.9 million in 2025."
+      ],
+      "images": [],
+      "vocabulary": [
+        {
+          "term": "civilian noninstitutional population",
+          "meaning": "非机构化平民人口",
+          "context": "the civilian noninstitutional population age 16 and over"
+        },
+        {
+          "term": "year-round",
+          "meaning": "全年；全年持续的",
+          "context": "worked full time, year-round"
+        },
+        {
+          "term": "spell of unemployment",
+          "meaning": "一段失业期",
+          "context": "two or more spells of unemployment"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "The work-experience unemployment rate edged down by 0.3 percentage point to 8.0 percent in 2025.",
+          "structure": "edge down 表示小幅下降；to 引出变化后的水平。",
+          "translation": "2025年工作经历失业率小幅下降0.3个百分点，至8.0%。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "at some point during the year",
+          "meaning": "在一年中的某个时间"
+        },
+        {
+          "phrase": "little changed from",
+          "meaning": "与……相比变化不大"
+        }
+      ],
+      "questions": [
+        {
+          "question": "How many people worked at some point during 2025?",
+          "answer": "174.2 million.",
+          "explanation": "BLS在首段报告了全年曾经工作的人数。"
+        },
+        {
+          "question": "What was the work-experience unemployment rate in 2025?",
+          "answer": "8.0 percent, down 0.3 percentage point from the prior year.",
+          "explanation": "该指标按一年中失业过的人数占工作或求职人群的比例计算。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-doe-refinery-investment",
+      "date": "2026-12-23",
+      "title": "Energy Department to Use Defense Production Act Funding to Expand Capacity at Seven Refineries Across Five States",
+      "titleZh": "美国能源部拨款支持五州七家炼油厂扩产",
+      "author": "U.S. Department of Energy",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "publishedAt": "2026-12-21",
+      "level": "advanced",
+      "category": "Energy and Business",
+      "summaryZh": "美国能源部宣布提供超过2600万美元国防生产法资金，并由企业配套1.04亿美元，用于升级五个州的七家炼油厂，预计投产后每日炼油能力增加约4万桶。",
+      "license": "U.S. Government work (Department of Energy); Public Domain unless otherwise noted",
+      "rightsNote": "署名 U.S. Department of Energy。仅转载 DOE 撰写的文字；页面所含图片未复制，未包含文章原文链接。",
+      "body": [
+        "WASHINGTON—The U.S. Department of Energy (DOE) today announced more than $26 million in Defense Production Act (DPA) Title III funding to modernize and expand seven refineries across five states. The funding will accelerate the expansion of domestic refining capacity, strengthen America’s fuel supply for national security purposes, and advance the Trump Administration’s commitment to delivering affordable, reliable, and secure energy for American families and businesses.",
+        "As part of President Trump’s previous announcement to invest up to $150 million to expand American refining capacity, the seven projects combine more than $26 million in DPA funding with $104 million in private-sector cost sharing, representing a total investment of over $130 million in domestic refining infrastructure. Once operational, the projects are expected to increase U.S. refining output by approximately 40,000 barrels per day.",
+        "The selected projects will upgrade existing refinery infrastructure, address production bottlenecks, improve operational efficiency, and return idled processing equipment to service to increase domestic production of refined petroleum products. By using DPA authorities, DOE is expanding domestic gasoline, diesel and jet fuel production essential for American military installations and national security.",
+        "“President Trump understands that American energy dominance and national security require more than just producing oil—we must also have the capacity to turn those resources into the fuels that power our economy and protect our nation,” said U.S. Secretary of Energy Chris Wright. “By investing in American refineries, we’re maximizing the potential of our existing energy infrastructure, increasing America’s ability to meet its own fuel needs, and supporting a more affordable and dependable fuel supply for the American people.”",
+        "DOE’s investments complement the Bipartisan American Affordability and Jobs Act (S. 5653), historic permitting reform legislation, which was signed into law by President Trump, that will cut red tape, accelerate critical energy infrastructure development, and unlock private-sector investment. Presidential Determination No. 2026-11 identifies domestic petroleum production, refining, and logistics capacity as essential to national defense.",
+        "The seven selected projects span Arkansas, California, Louisiana, New Jersey, and Texas."
+      ],
+      "images": [],
+      "vocabulary": [
+        {
+          "term": "refining capacity",
+          "meaning": "炼油能力",
+          "context": "the expansion of domestic refining capacity"
+        },
+        {
+          "term": "cost sharing",
+          "meaning": "共同分担费用；配套出资",
+          "context": "$104 million in private-sector cost sharing"
+        },
+        {
+          "term": "bottleneck",
+          "meaning": "瓶颈；限制产能的环节",
+          "context": "address production bottlenecks"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Once operational, the projects are expected to increase U.S. refining output by approximately 40,000 barrels per day.",
+          "structure": "Once operational 是省略的时间状语从句；be expected to 表示预计将。",
+          "translation": "这些项目投入运营后，预计美国炼油产量将每天增加约4万桶。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "return equipment to service",
+          "meaning": "让设备重新投入使用"
+        },
+        {
+          "phrase": "unlock private-sector investment",
+          "meaning": "带动私人部门投资"
+        }
+      ],
+      "questions": [
+        {
+          "question": "How much total investment do the seven refinery projects represent?",
+          "answer": "More than $130 million, including DOE funding and private-sector cost sharing.",
+          "explanation": "第二段给出了总投资和两部分资金来源。"
+        },
+        {
+          "question": "What increase in refining output is expected once the projects are operational?",
+          "answer": "Approximately 40,000 barrels per day.",
+          "explanation": "该数值出现在第二段。"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-dot-drone-inspection-grant",
+      "date": "2026-12-23",
+      "title": "Trump’s Transportation Department Launches Drone Program to Modernize Infrastructure Inspections",
+      "titleZh": "美国交通部启动无人机基础设施检查资助项目",
+      "author": "U.S. Department of Transportation",
+      "publisher": "U.S. Department of Transportation (USDOT)",
+      "publishedAt": "2026-12-22",
+      "level": "standard",
+      "category": "Technology and Infrastructure",
+      "summaryZh": "美国交通部启动900万美元无人机基础设施检查资助项目，支持政府单位用无人机检查高处结构、灾后受损区域及偏远基础设施，并要求联邦资金不超过项目成本的一半。",
+      "license": "U.S. Government work (Department of Transportation); Public Domain unless otherwise noted",
+      "rightsNote": "署名 U.S. Department of Transportation。机构新闻稿正文为联邦政府作品；未复制图片，正文中只保留资金申请入口名称，不列新闻稿链接。",
+      "body": [
+        "The program will support drone deployments to help construct and repair infrastructure safely and efficiently.",
+        "WASHINGTON, D.C. — The U.S. Department of Transportation today launched the Drone Infrastructure Inspection Grant (DIIG) Program, a program in which Unmanned Aircraft Systems (UAS) can be used to speed up construction and repairs of critical infrastructure. The Department is investing $9 million to launch the initiative and government entities, including state and local governments, are eligible to apply.",
+        "This investment builds on the Trump Administration’s push to unleash next-generation aviation technology to make everyday life safer and more efficient for Americans.",
+        "Drones can be utilized across three use cases:",
+        "Hard-to-reach inspections: Capture imagery and sensor data on bridge undersides and tall structures before sending inspectors into confined or elevated areas.",
+        "Post-storm assessments: Survey damaged or cut-off sites first so crews can plan safer, more targeted responses.",
+        "Wide-area monitoring: Scan miles of remote infrastructure to flag trouble spots without requiring crews to physically access every location first.",
+        "“Under President Trump, America is innovating again. We’re unleashing new technologies to make building in America safer, faster, and more efficient than ever before,” said U.S. Transportation Secretary Sean P. Duffy. “Breakthroughs in aviation technology will reshape the future of American flight, manufacturing, and connectivity.”",
+        "“Deploying drone technology gives infrastructure professionals the real-time data they need to work smarter, prioritize repairs, and keep crews out of harm’s way,” said USDOT Assistant Secretary for Research and Technology Seval Oz. “By backing practical UAS applications across the country, the DIIG Program is turning innovation into measurable safety and efficiency gains for our nation’s critical infrastructure.”",
+        "Additional Information:",
+        "Government entities are eligible for DIIG funding to support the use of drones for the inspection, operation, construction, maintenance, and repair of critical infrastructure. The federal share of any project funded under the program may not exceed 50 percent of total project costs.",
+        "The full Notice of Funding Opportunity (NOFO), including eligibility requirements and application instructions, is available at simpler.grants.gov."
+      ],
+      "images": [],
+      "vocabulary": [
+        {
+          "term": "unmanned aircraft system",
+          "meaning": "无人机系统",
+          "context": "Unmanned Aircraft Systems can be used to speed up inspections"
+        },
+        {
+          "term": "confined",
+          "meaning": "狭窄封闭的；受限的",
+          "context": "inspectors into confined or elevated areas"
+        },
+        {
+          "term": "federal share",
+          "meaning": "联邦资金承担比例",
+          "context": "the federal share may not exceed 50 percent"
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Drones can be utilized across three use cases.",
+          "structure": "can be utilized 是情态动词加被动语态；across 在此表示“应用于”。",
+          "translation": "无人机可用于三类场景。"
+        }
+      ],
+      "expressions": [
+        {
+          "phrase": "flag trouble spots",
+          "meaning": "标记问题区域"
+        },
+        {
+          "phrase": "keep crews out of harm’s way",
+          "meaning": "让作业人员避开危险"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What are the three drone use cases listed?",
+          "answer": "Hard-to-reach inspections, post-storm assessments, and wide-area monitoring.",
+          "explanation": "新闻稿按三类使用场景逐项说明。"
+        },
+        {
+          "question": "What is the maximum federal share of a funded project?",
+          "answer": "It may not exceed 50 percent of total project costs.",
+          "explanation": "资助条款明确规定联邦分担上限。"
         }
       ]
     }
